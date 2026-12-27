@@ -14,8 +14,8 @@ Designed to plug directly into a static-first **Next.js (App Router)** site host
 - `src/lib/load-data.ts` — Typed filesystem loaders (`getAllTopics`, `getTopicBySlug`, `getTopicsByCategory`, `getDatasetById`, `getDatasetManifest`) ready for Next.js Server Components and `generateStaticParams`.
 - `scripts/sync-datasets.ts` — Fetches live CSV + metadata JSON from open-data providers, normalizes and validates them, and writes snapshots + SHA-256 `manifest.json` into `data/datasets/`.
 - `scripts/validate-content.ts` — CI / pre-build check validating all dataset checksums, topic schemas, and cross-references between topic charts/metrics and dataset entities/series.
-- `data/datasets/` — 11 live-synced CC BY open datasets (~540 KB total, well within Vercel Hobby static limits).
-- `data/topics/` — 5 curated flagship topics spanning Food & Animal Welfare, Fashion & Labor, Tech & Electronics, and Plastics & Packaging.
+- `data/datasets/` — 19 live-synced CC BY open datasets (~1.14 MB total, well within Vercel Hobby static limits).
+- `data/topics/` — 10 curated flagship topics spanning Food & Animal Welfare, Fashion & Labor, Tech & Electronics, and Plastics & Packaging.
 
 ## Commands
 
@@ -47,6 +47,14 @@ pnpm check
 | `ewaste-recycling-rate` | `tech` | UNSD & UNEP (2010–2022) |
 | `global-plastics-production` | `plastics` | Geyer et al. (2017) & OECD (2022) |
 | `plastic-waste-fate-share` | `plastics` | OECD Global Plastics Outlook (2000–2019) |
+| `environmental-footprint-milks` | `food` | Poore & Nemecek (2018), *Science* |
+| `milk-production-tonnes` | `food` | UN FAO (1961–2024) |
+| `cocoa-bean-production` | `food` | UN FAO (1961–2024) |
+| `coffee-bean-production` | `food` | UN FAO (1961–2024) |
+| `palm-oil-production` | `food` | UN FAO (1961–2023) |
+| `deforestation-by-commodity` | `food` | Singh & Persson (2026) (2001–2023) |
+| `fish-stocks-status` | `food` | UN FAO (1974–2023) |
+| `capture-vs-aquaculture` | `food` | UN FAO via World Bank (1960–2024) |
 
 ## Adding a New Dataset or Topic
 

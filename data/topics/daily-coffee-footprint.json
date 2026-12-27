@@ -1,0 +1,177 @@
+{
+  "slug": "daily-coffee-footprint",
+  "title": "Everyday Coffee",
+  "everydayObject": "A daily cup of coffee, espresso, or single-serve pod",
+  "category": "food",
+  "tags": ["coffee", "deforestation", "smallholders", "emissions"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "A harmless, energizing daily ritual",
+    "summary": "Coffee shops and grocery aisles celebrate artisanal roasts and cozy morning routines, hiding how land-intensive and geographically fragile global coffee cultivation really is.",
+    "commonPerceptions": [
+      "Coffee is just a roasted plant bean, so its climate footprint is negligible.",
+      "Paying $5 for a cafe drink means the coffee farmer earns a healthy profit.",
+      "Most coffee grows naturally under intact shade-grown forest canopies."
+    ]
+  },
+  "reality": {
+    "headline": "High per-kilogram emissions, sun-grown forest clearing, and squeezed smallholder farmers",
+    "summary": "Industrialized coffee relies heavily on nitrogen fertilizers, energy-intensive roasting and waste, and expansion into biodiverse tropical highlands—while millions of smallholder farmers absorb volatile global prices and worsening heatwaves.",
+    "keyFacts": [
+      {
+        "statement": "Coffee emits 28.5 kg CO2eq per kilogram across its supply chain—higher than cheese (23.9 kg), pork (12.3 kg), and poultry (9.9 kg)—driven by farm fertilizers, land-use change, and consumer/retail losses.",
+        "citationId": "owid-food-ghg"
+      },
+      {
+        "statement": "Global green coffee production reached 11.28 million tonnes in 2024, with nearly half (47.9%) concentrated in just Brazil (3.39M tonnes) and Vietnam (2.02M tonnes).",
+        "citationId": "owid-coffee-production"
+      },
+      {
+        "statement": "Combined cocoa and coffee cultivation drove 3.98 million hectares of tropical forest loss between 2001 and 2023, including 117,592 hectares in 2023 alone.",
+        "citationId": "owid-deforestation"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "coffee-ghg-per-kg",
+      "label": "Coffee supply-chain emissions",
+      "value": "28.5",
+      "unit": "kg CO2eq per kg",
+      "context": "Includes 10.8 kg on-farm, 3.8 kg land-use change, and 11.5 kg in losses/waste across the chain.",
+      "citationId": "owid-food-ghg",
+      "datasetId": "food-emissions-supply-chain"
+    },
+    {
+      "id": "global-coffee-2024",
+      "label": "Global green coffee produced (2024)",
+      "value": "11.3M",
+      "unit": "tonnes / year",
+      "context": "Brazil (30.0%) and Vietnam (17.9%) together supply nearly half of the world's coffee beans.",
+      "citationId": "owid-coffee-production",
+      "datasetId": "coffee-bean-production"
+    },
+    {
+      "id": "cocoa-coffee-deforestation-2023",
+      "label": "Cocoa & coffee forest loss (2023)",
+      "value": "117.6k",
+      "unit": "hectares / year",
+      "context": "Tropical forest cleared in 2023 alone as plantations expand into biodiverse ecosystems.",
+      "citationId": "owid-deforestation",
+      "datasetId": "deforestation-by-commodity"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Tropical Cultivation & Harvesting",
+      "locationHint": "Brazil, Vietnam, Colombia, Indonesia, Ethiopia",
+      "whatHappens": "Coffee cherries are grown on full-sun estates or highland smallholder plots and harvested largely by hand.",
+      "hiddenCost": "Shift from traditional shade-grown agroforestry to full-sun monocultures accelerates deforestation, heavy fertilizer runoff, and biodiversity loss; seasonal harvesters frequently face low piece-rate pay.",
+      "citationId": "owid-deforestation"
+    },
+    {
+      "order": 2,
+      "stage": "Wet/Dry Processing & Commodity Trading",
+      "locationHint": "Origin washing stations & global commodity exchanges",
+      "whatHappens": "Cherries are pulped, fermented, washed, dried into green beans, and priced against volatile global futures markets.",
+      "hiddenCost": "Wastewater from wet processing pollutes local streams while price swings leave farmers struggling to cover production costs.",
+      "citationId": "owid-coffee-production"
+    },
+    {
+      "order": 3,
+      "stage": "Roasting, Single-Use Packaging & Brewing Waste",
+      "locationHint": "Consumer markets & cafes",
+      "whatHappens": "Beans are roasted, sealed into foil bags or disposable pods, and brewed with significant leftover liquid and grounds waste.",
+      "hiddenCost": "Brewing losses and single-use cups/pods amplify coffee's lifecycle footprint—and adding cow's milk often exceeds the footprint of the coffee beans themselves.",
+      "citationId": "owid-food-ghg"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "coffee-bean-production",
+      "title": "Global Green Coffee Production by Leading Nations (1961–2024)",
+      "subtitle": "Annual output in tonnes highlights massive expansion in Brazil and Vietnam.",
+      "recommendedChart": "line",
+      "defaultEntities": [
+        "World",
+        "Brazil",
+        "Vietnam",
+        "Colombia",
+        "Indonesia",
+        "Ethiopia"
+      ],
+      "seriesKeys": ["coffeeTonnes"]
+    },
+    {
+      "datasetId": "food-emissions-supply-chain",
+      "title": "Where Coffee's Carbon Footprint Comes From vs. Other Foods",
+      "subtitle": "Per-kilogram emissions broken down by supply-chain stage.",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": [
+        "Dark Chocolate",
+        "Coffee",
+        "Cheese",
+        "Poultry Meat",
+        "Milk",
+        "Soy milk"
+      ],
+      "seriesKeys": [
+        "landUseChange",
+        "farm",
+        "processing",
+        "transport",
+        "packaging",
+        "losses"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Brew only what you drink and skip disposable pods",
+      "description": "Because losses and packaging account for a large share of coffee's emissions, measuring accurately and using reusable filters immediately cuts waste.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Look for shade-grown, transparent direct-trade roasters",
+      "description": "Shade-grown agroforestry preserves bird and insect habitats while transparent farmgate pricing helps smallholders adapt to climate shifts.",
+      "impactLevel": "community",
+      "learnMoreUrl": "https://ourworldindata.org/environmental-impacts-of-food"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-food-ghg",
+      "title": "Food: greenhouse gas emissions across the supply chain",
+      "publisher": "Poore & Nemecek (2018), Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-coffee-production",
+      "title": "Green coffee production (1961–2024)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/coffee-bean-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-deforestation",
+      "title": "Drivers of deforestation by commodity (2001–2023)",
+      "publisher": "Singh & Persson (2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/drivers-deforestation-commodity",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

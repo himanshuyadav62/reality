@@ -1,0 +1,4648 @@
+{
+  "id": "cocoa-bean-production",
+  "title": "Global Cocoa Bean Production",
+  "description": "Annual cocoa bean production in tonnes worldwide and across leading West African, Latin American, and Southeast Asian producing nations.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/cocoa-bean-production",
+    "dataUrl": "https://ourworldindata.org/grapher/cocoa-bean-production.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/cocoa-bean-production.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Food and Agriculture Organization of the United Nations (2025)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:28:57.521Z",
+    "sourceLastUpdated": "2026-11-23"
+  },
+  "yearRange": {
+    "min": 1961,
+    "max": 2024
+  },
+  "entities": [
+    "Brazil",
+    "Cameroon",
+    "Cote d'Ivoire",
+    "Ecuador",
+    "Ghana",
+    "Indonesia",
+    "Nigeria",
+    "Peru",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "cocoaTonnes",
+      "label": "Cocoa bean production",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 155901
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 140363
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 143495
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 153685
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 160823
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 172900
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 194692
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 149338
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 211162
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 197061
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 218701
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 221469
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 195916
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 242400
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 281887
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 231796
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 249755
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 284490
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 336326
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 319141
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 335625
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 351149
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 380256
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 329903
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 430789
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 459477
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 328740
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 374491
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 392184
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 256246
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 320967
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 328518
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 340885
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 330577
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 296705
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 256777
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 277966
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 280801
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 205003
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 196788
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 185662
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 174796
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 170004
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 196005
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 208620
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 212270
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 201651
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 202030
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 218487
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 235389
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 248524
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 253211
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 256186
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 273793
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 278299
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 213871
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 235809
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 239318
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 259451
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 269740
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 302126
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 301026
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 296114
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 297509
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 75100
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 76000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 85000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 91200
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 78800
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 86500
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 93000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 102000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 108186
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 133770
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 138775
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 126780
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 132245
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 120014
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 96000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 82500
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 107000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 110865
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 123179
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 117053
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 118344
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 105153
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 108900
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 120894
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 118320
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 123090
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 132800
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 129400
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 125700
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 115000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 105000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 97835
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 99000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 107000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 134000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 125726
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 126807
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 125000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 116000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 122600
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 122100
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 125000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 154965
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 166754
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 140000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 164553
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 212619
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 229203
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 235500
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 264077
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 240000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 268941
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 275000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 269228
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 310000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 344752
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 322247.8
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 317530.3
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 301255.2
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 310077
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 295000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 295000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 300000
+      }
+    },
+    {
+      "entity": "Cameroon",
+      "code": "CMR",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 320000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 85000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 110000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 115000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 139069
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 121772
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 149662
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 146640
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 144476
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 180706
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 179156
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 225814
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 185445
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 208522
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 241511
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 231136
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 232330
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 303621
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 318381
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 397759
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 417222
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 464751
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 360445
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 411081
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 565042
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 555115
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 610680
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 664031
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 832177
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 780521
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 807501
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 764708
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 813009
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 803799
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 808662
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 1120000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 1235300
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 1119110
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 1201119
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 1163025
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 1401101
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 1212428
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 1264708
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 1351546
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 1407213
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 1286330
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 1408854
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 1229908
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 1382441
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 1223153
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 1301347
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 1511255
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 1485882
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 1448992
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 1637777.5
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 1796000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 1634000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 2034000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 2113189
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 2235043
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 2200000
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 2228459
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 2358991
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 1822441
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 1890442
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 44100
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 44300
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 44300
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 37800
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 49900
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 50764
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 61236
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 81724
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 47993
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 53584
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 70806
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 67784
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 63374
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 91039
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 75272
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 65192
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 72120
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 72085
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 77407
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 91215
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 80460
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 96941
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 45000
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 77000
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 130772
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 89913
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 57529
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 85110
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 82880
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 96722
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 90403
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 93999
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 82729
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 81163
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 85505
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 89928
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 90870
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 35006
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 94687
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 64991
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 76030
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 60268
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 88263
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 89680
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 93658
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 87561
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 85891
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 94300
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 120581
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 132099
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 163151.73
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 133322.98
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 128446
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 156215.97
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 180192.38
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 177551.3
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 205955
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 235182
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 283679.56
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 327902.56
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 302093.9
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 337149.4
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 375719.12
+      }
+    },
+    {
+      "entity": "Ecuador",
+      "code": "ECU",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 403698.84
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 415200
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 428100
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 427800
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 580500
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 415800
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 381100
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 423500
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 327000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 414300
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 406000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 470000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 415700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 343000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 385100
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 397300
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 326700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 277400
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 268200
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 280800
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 277200
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 246500
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 202500
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 168100
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 166700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 194400
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 226400
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 188170
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 246700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 295052
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 293355
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 241796
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 312122
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 254652
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 288075
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 403900
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 403000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 322490
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 409360
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 434200
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 436600
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 389591
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 340562
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 497000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 737000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 740000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 734000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 614500
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 680781
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 710638
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 632037.4
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 700020
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 879348
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 835466
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 858720
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 858720
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 858720
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 969300
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 904700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 811700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 800000
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 1047385
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 683300
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 653700
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 530000
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 1031
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 897
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 824
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 945
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 1110
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 1172
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 1233
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 1204
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 1763
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 1738
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 2009
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 1801
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 1813
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 3191
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 3921
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 3909
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 4816
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 5496
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 8632
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 10284
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 13137
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 17260
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 19640
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 26502
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 33798
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 34327
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 50199
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 79335
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 110509
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 142347
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 174899
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 207147
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 258059
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 241701
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 278400
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 350800
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 329700
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 456499
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 367475
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 421142
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 536804
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 619192
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 695361
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 691704
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 748827
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 769386
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 740006
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 803593
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 809583
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 844626
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 712200
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 740500
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 720900
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 728400
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 593331
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 656817
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 590684
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 767280
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 734795
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 720660
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 650611.7
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 650611.7
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 632117
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 632702
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 197000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 182000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 223000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 298300
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 184600
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 267200
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 238000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 191800
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 220800
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 304800
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 256600
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 241100
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 215000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 214000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 216000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 181000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 193000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 157000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 151000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 153000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 174000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 156000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 140000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 160800
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 160000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 148000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 150000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 253000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 256000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 244000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 268000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 292000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 306000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 323000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 203000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 323000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 318000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 370000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 225000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 338000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 340000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 362000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 385000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 412000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 441000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 485000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 360570
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 367020
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 363510
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 399200
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 391000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 383000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 367000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 329870
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 302066
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 298029
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 250000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 270000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 250000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 357608.25
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 280000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 300000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 350000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 350000
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 2688
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 2464
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 2670
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 2674
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 1836
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 2149
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 2301
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 1795
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 2412
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 2107
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 2173
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 2231
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 2406
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 2545
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 2658
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 2607
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 3998
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 4039
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 4262
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 4420
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 5312
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 6045
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 6145
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 6501
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 8033
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 11082
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 14080
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 16658
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 17813
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 14796
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 15473
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 15000
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 14970
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 13446
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 22704
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 22867
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 19504
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 22134
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 20964
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 25049
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 23652
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 24219
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 24214
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 25921
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 25257
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 31676
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 31387
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 34003
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 36803
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 46613
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 56499
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 62491.58
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 71175.41
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 81651
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 92592
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 107921.51
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 121814
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 134675.73
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 141775.25
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 158943.58
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 160521.55
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 172705.33
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 166935.88
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 157252.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1961,
+      "values": {
+        "cocoaTonnes": 1186344
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1962,
+      "values": {
+        "cocoaTonnes": 1213517
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1963,
+      "values": {
+        "cocoaTonnes": 1280491
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1964,
+      "values": {
+        "cocoaTonnes": 1544590
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1965,
+      "values": {
+        "cocoaTonnes": 1229159
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1966,
+      "values": {
+        "cocoaTonnes": 1344376
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1967,
+      "values": {
+        "cocoaTonnes": 1390511
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1968,
+      "values": {
+        "cocoaTonnes": 1246581
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1969,
+      "values": {
+        "cocoaTonnes": 1418863
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1970,
+      "values": {
+        "cocoaTonnes": 1543399
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1971,
+      "values": {
+        "cocoaTonnes": 1638853
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1972,
+      "values": {
+        "cocoaTonnes": 1510723
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1973,
+      "values": {
+        "cocoaTonnes": 1402063
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1974,
+      "values": {
+        "cocoaTonnes": 1556439
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1975,
+      "values": {
+        "cocoaTonnes": 1561625
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1976,
+      "values": {
+        "cocoaTonnes": 1366511
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1977,
+      "values": {
+        "cocoaTonnes": 1452505
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1978,
+      "values": {
+        "cocoaTonnes": 1495374
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1979,
+      "values": {
+        "cocoaTonnes": 1659869
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1980,
+      "values": {
+        "cocoaTonnes": 1670637
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1981,
+      "values": {
+        "cocoaTonnes": 1735254
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1982,
+      "values": {
+        "cocoaTonnes": 1615319
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1983,
+      "values": {
+        "cocoaTonnes": 1604641
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1984,
+      "values": {
+        "cocoaTonnes": 1810579
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1985,
+      "values": {
+        "cocoaTonnes": 2013982
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1986,
+      "values": {
+        "cocoaTonnes": 2118377
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1987,
+      "values": {
+        "cocoaTonnes": 2055901
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1988,
+      "values": {
+        "cocoaTonnes": 2563305
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1989,
+      "values": {
+        "cocoaTonnes": 2640977
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "cocoaTonnes": 2532122
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "cocoaTonnes": 2521945.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "cocoaTonnes": 2677031
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "cocoaTonnes": 2672283.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "cocoaTonnes": 2671268.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "cocoaTonnes": 2985764.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "cocoaTonnes": 3237670.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "cocoaTonnes": 3017083
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "cocoaTonnes": 3302840.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "cocoaTonnes": 2975444.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "cocoaTonnes": 3338446.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "cocoaTonnes": 3222354
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "cocoaTonnes": 3298178
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "cocoaTonnes": 3705144.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "cocoaTonnes": 4069753.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "cocoaTonnes": 4043867.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "cocoaTonnes": 4299922.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "cocoaTonnes": 3898909.8
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "cocoaTonnes": 4265984
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "cocoaTonnes": 4211455
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "cocoaTonnes": 4328769.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "cocoaTonnes": 4553617.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "cocoaTonnes": 4613754.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "cocoaTonnes": 4486395.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "cocoaTonnes": 4742114
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "cocoaTonnes": 4817236
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "cocoaTonnes": 4777619
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "cocoaTonnes": 5235269.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "cocoaTonnes": 5505867
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "cocoaTonnes": 5520075
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "cocoaTonnes": 5683749
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "cocoaTonnes": 5771233
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "cocoaTonnes": 5622906
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "cocoaTonnes": 5123486
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "cocoaTonnes": 5233245.5
+      }
+    }
+  ]
+}

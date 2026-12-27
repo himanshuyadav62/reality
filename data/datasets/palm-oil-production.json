@@ -1,0 +1,4071 @@
+{
+  "id": "palm-oil-production",
+  "title": "Global Palm Oil Production",
+  "description": "Annual palm oil production in tonnes showing rapid expansion concentrated in Indonesia and Malaysia.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/palm-oil-production",
+    "dataUrl": "https://ourworldindata.org/grapher/palm-oil-production.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/palm-oil-production.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Food and Agriculture Organization of the United Nations (2025)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:28:57.835Z",
+    "sourceLastUpdated": "2026-11-23"
+  },
+  "yearRange": {
+    "min": 1961,
+    "max": 2023
+  },
+  "entities": [
+    "Brazil",
+    "Colombia",
+    "Guatemala",
+    "Indonesia",
+    "Malaysia",
+    "Nigeria",
+    "Thailand",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "palmOilTonnes",
+      "label": "Palm oil production",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 3993
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 5126
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 5340
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 6429
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 8491
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 10980
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 9795
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 10191
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 11619
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 4678
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 5200
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 5500
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 6000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 6500
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 7000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 9000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 12000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 15000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 16000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 12000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 14000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 16000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 18000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 23000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 29000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 31000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 39000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 46000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 53700
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 65600
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 69900
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 60000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 53800
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 70800
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 75500
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 79500
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 80400
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 88600
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 92000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 108000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 110000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 118000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 129000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 142000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 160000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 170000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 190000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 210000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 240000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 250000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 270000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 310000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 340000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 365000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 400000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 415000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 313376
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 362732
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 400559.9
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 576763
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 579158.6
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 580927
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 637353
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 1700
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 1950
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 2100
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 2200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 2200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 2800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 11100
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 13400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 17700
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 26900
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 36200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 41400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 44000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 50800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 39200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 38940
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 48100
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 48800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 61800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 69800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 79900
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 85200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 101900
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 118628
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 125250
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 140000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 147000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 198725
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 224000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 251961
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 290856
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 290470
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 314680
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 353163
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 387646
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 409620
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 440796
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 424198
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 499635
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 524001
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 547571
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 528400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 526634
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 630400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 672576
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 711000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 780000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 777800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 804838
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 753039
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 804838
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 973039
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 1040835
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 1109586
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 1275000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 1146000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 1627552
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 1631506.4
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 1527548.9
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 1557994.9
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 1747773
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 1767624
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 1841880.2
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 0
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 2138
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 2333
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 3581
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 6600
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 7920
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 5800
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 6200
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 8000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 10000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 13000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 16000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 22000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 25400
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 35600
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 50000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 47000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 53000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 65000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 70100
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 86000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 85000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 87000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 92000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 125000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 130000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 185000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 180000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 182000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 248000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 310000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 410000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 455000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 522000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 730000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 739000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 862800
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 863300
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 850000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 800000
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 1110536
+      }
+    },
+    {
+      "entity": "Guatemala",
+      "code": "GTM",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 933926
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 145700
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 141500
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 148300
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 164000
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 156700
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 174400
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 167699
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 181444
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 188800
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 216827
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 249957
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 269464
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 289677
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 347676
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 397253
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 431006
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 457607
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 501284
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 641240
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 721172
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 800060
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 886820
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 982987
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 1147190
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 1243430
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 1350729
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 1506055
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 1713335
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 1964954
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 2412612
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 2657600
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 3266250
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 3421448
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 4008060
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 4479670
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 4898658
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 5385458
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 5902178
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 6011300
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 7000507
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 8396472
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 9622344
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 10440834
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 10830389
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 11861615
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 17350848
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 17664724
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 17539788
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 19324292
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 21958120
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 23096540
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 26015520
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 27782004
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 29278188
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 31070016
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 31730960
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 37965224
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 40567230
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 47120250
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 44759148
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 49710344
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 46819670
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 47084300
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 94846
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 108171
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 125691
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 122913
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 150411
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 189687
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 225758
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 282984
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 352096
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 431069
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 580389
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 718580
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 812614
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 1045975
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 1257573
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 1391965
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 1612747
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 1785525
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 2188699
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 2573173
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 2822144
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 3510920
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 3016481
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 3714795
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 4134463
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 4542249
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 4531960
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 5027496
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 6056501
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 6094622
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 6141353
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 6373460
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 7402930
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 7220630
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 7810546
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 8385890
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 9068730
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 8319680
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 10553918
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 10842095
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 11804000
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 11909300
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 13354800
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 13976200
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 14961700
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 15880700
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 15823745
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 17734440
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 17564936
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 16993716
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 18911520
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 18785030
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 19216460
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 19667016
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 19961580
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 17319176
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 19919332
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 19516140
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 19858368
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 19140612
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 18116354
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 18453420
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 18551950
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 669000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 640000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 657000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 676000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 687000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 713000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 601000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 599000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 621000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 488000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 500000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 460000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 430000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 485000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 500000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 525000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 528000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 530000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 650000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 650000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 530000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 500000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 500000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 500000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 615000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 650000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 715000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 700000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 700000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 730000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 760000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 792000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 825000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 837000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 860000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 776000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 810000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 845000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 896000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 899000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 903000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 961000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 1022000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 1094000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 1170000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 1287000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 1309000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 1330000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 1233050
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 970820
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 930000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 940000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 880000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 1350095
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 1432103
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 960000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 1529315
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 1564599
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 1220000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 1280000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 1350000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 1420000
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 1460000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 1150
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 1150
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 3250
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 4000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 5000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 6300
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 11600
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 18900
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 30163
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 49522
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 55552
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 81361
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 89000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 105000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 131000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 161000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 199000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 226000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 234000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 270000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 265000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 300000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 370000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 400000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 449796
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 475042
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 570000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 579000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 780390
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 641608
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 863835
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 820838
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 783953
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 1167126
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 1051089
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 1543761
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 1387604
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 1287509
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 1650000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 1780000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 1970000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 2000000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 2068400
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 1804400
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 2602000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 2774800
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 3040000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 2690000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 2940000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 3240000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 3323200
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1961,
+      "values": {
+        "palmOilTonnes": 1478901
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1962,
+      "values": {
+        "palmOilTonnes": 1475941
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1963,
+      "values": {
+        "palmOilTonnes": 1535070
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1964,
+      "values": {
+        "palmOilTonnes": 1570032
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1965,
+      "values": {
+        "palmOilTonnes": 1576213
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1966,
+      "values": {
+        "palmOilTonnes": 1666205
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1967,
+      "values": {
+        "palmOilTonnes": 1669217
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1968,
+      "values": {
+        "palmOilTonnes": 1823724
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1969,
+      "values": {
+        "palmOilTonnes": 1942471
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1970,
+      "values": {
+        "palmOilTonnes": 1937339
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1971,
+      "values": {
+        "palmOilTonnes": 2159330
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1972,
+      "values": {
+        "palmOilTonnes": 2308616
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1973,
+      "values": {
+        "palmOilTonnes": 2412388
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1974,
+      "values": {
+        "palmOilTonnes": 2810191
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1975,
+      "values": {
+        "palmOilTonnes": 3130953
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1976,
+      "values": {
+        "palmOilTonnes": 3321918
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1977,
+      "values": {
+        "palmOilTonnes": 3561794
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1978,
+      "values": {
+        "palmOilTonnes": 3840547
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1979,
+      "values": {
+        "palmOilTonnes": 4528449
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1980,
+      "values": {
+        "palmOilTonnes": 5082953
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1981,
+      "values": {
+        "palmOilTonnes": 5295847
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1982,
+      "values": {
+        "palmOilTonnes": 6173947
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1983,
+      "values": {
+        "palmOilTonnes": 5806853
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1984,
+      "values": {
+        "palmOilTonnes": 6822507
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1985,
+      "values": {
+        "palmOilTonnes": 7585207
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1986,
+      "values": {
+        "palmOilTonnes": 8275833
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1987,
+      "values": {
+        "palmOilTonnes": 8536727
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1988,
+      "values": {
+        "palmOilTonnes": 9293011
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1989,
+      "values": {
+        "palmOilTonnes": 10787059
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "palmOilTonnes": 11449105
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "palmOilTonnes": 11879204
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "palmOilTonnes": 12857624
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "palmOilTonnes": 14155115
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "palmOilTonnes": 14719162
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "palmOilTonnes": 15935864
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "palmOilTonnes": 17009520
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "palmOilTonnes": 18284798
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "palmOilTonnes": 18216018
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "palmOilTonnes": 20736372
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "palmOilTonnes": 22227768
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "palmOilTonnes": 24835758
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "palmOilTonnes": 26136148
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "palmOilTonnes": 28677264
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "palmOilTonnes": 30062436
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "palmOilTonnes": 32268252
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "palmOilTonnes": 39421908
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "palmOilTonnes": 39762988
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "palmOilTonnes": 42352908
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "palmOilTonnes": 43871700
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "palmOilTonnes": 45710772
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "palmOilTonnes": 49521784
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "palmOilTonnes": 52773068
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "palmOilTonnes": 55390100
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "palmOilTonnes": 58010840
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "palmOilTonnes": 60771844
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "palmOilTonnes": 58612570
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "palmOilTonnes": 69625500
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "palmOilTonnes": 72311380
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "palmOilTonnes": 79212940
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "palmOilTonnes": 76176030
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "palmOilTonnes": 80710630
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "palmOilTonnes": 79031130
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "palmOilTonnes": 79567200
+      }
+    }
+  ]
+}

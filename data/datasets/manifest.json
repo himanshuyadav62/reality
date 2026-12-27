@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:22:19.931Z",
+  "generatedAt": "2026-12-27T11:28:58.413Z",
   "datasets": [
     {
       "id": "animals-slaughtered-for-meat",
@@ -13,8 +13,23 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "b1e308be4e68af409cdaa1d53fe184dfe7e19542c7f1e60927edc974b604d3e0",
-      "fetchedAt": "2026-12-27T11:22:18.176Z"
+      "sha256": "625d499f1967ee517cd90f8e118570a8f526f02b867421733164c1dba5817b74",
+      "fetchedAt": "2026-12-27T11:28:54.999Z"
+    },
+    {
+      "id": "capture-vs-aquaculture",
+      "file": "capture-vs-aquaculture.json",
+      "category": "food",
+      "title": "Wild Capture Fisheries vs. Farmed Aquaculture Production",
+      "recordCount": 715,
+      "entityCount": 11,
+      "yearRange": {
+        "min": 1960,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "f413587e5b76daf32070798c4e138082feb98abf74bdca943b44d1d1b38a1acb",
+      "fetchedAt": "2026-12-27T11:28:58.410Z"
     },
     {
       "id": "child-labor-by-sector",
@@ -28,8 +43,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "57c820155edae0ee1f53e45b9d7bc0f69e9a6ee8e5e84790797c4b1fcbc99332",
-      "fetchedAt": "2026-12-27T11:22:19.248Z"
+      "sha256": "67588c238b25a027dd31b14b7fc8cc8499a7c24e1eb2f60e03c6c94d106c71a5",
+      "fetchedAt": "2026-12-27T11:28:56.242Z"
     },
     {
       "id": "child-labor-prevalence",
@@ -43,8 +58,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "72c2f31ec84413fcaf49db44649856ad1857559fdc57dfc5c987ec4592b98af7",
-      "fetchedAt": "2026-12-27T11:22:19.088Z"
+      "sha256": "dd33fc98c674614b5a1e9da19a9416985404f82c64b4d68b1707f7a90a569938",
+      "fetchedAt": "2026-12-27T11:28:56.069Z"
     },
     {
       "id": "cobalt-production",
@@ -58,8 +73,68 @@
         "max": 2025
       },
       "license": "CC-BY-4.0",
-      "sha256": "d2ba194cb6ed369d9cd0af5409efc5482c9868c3b58308627b29a22e024cc432",
-      "fetchedAt": "2026-12-27T11:22:19.429Z"
+      "sha256": "b8d1e239a3a396b6ad351fee5d96949cb016644bf439877f0479294232de3846",
+      "fetchedAt": "2026-12-27T11:28:56.415Z"
+    },
+    {
+      "id": "cocoa-bean-production",
+      "file": "cocoa-bean-production.json",
+      "category": "food",
+      "title": "Global Cocoa Bean Production",
+      "recordCount": 576,
+      "entityCount": 9,
+      "yearRange": {
+        "min": 1961,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "fb4f4cf4db311376156eac04dce9e2194f742ad8566442e5eea3bdba3a1293fb",
+      "fetchedAt": "2026-12-27T11:28:57.521Z"
+    },
+    {
+      "id": "coffee-bean-production",
+      "file": "coffee-bean-production.json",
+      "category": "food",
+      "title": "Global Green Coffee Production",
+      "recordCount": 608,
+      "entityCount": 10,
+      "yearRange": {
+        "min": 1961,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "0c63b19ca5f15e6def720f5af29102e209b2bda81c33e319fc7498a8532c20e8",
+      "fetchedAt": "2026-12-27T11:28:57.675Z"
+    },
+    {
+      "id": "deforestation-by-commodity",
+      "file": "deforestation-by-commodity.json",
+      "category": "food",
+      "title": "Commodity-Driven Deforestation by Product (2001–2023)",
+      "recordCount": 276,
+      "entityCount": 12,
+      "yearRange": {
+        "min": 2001,
+        "max": 2023
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "02c4a6c68a4a912bad3e2eb1a584439cf63a9cb7427561988e8d7df04e380cfa",
+      "fetchedAt": "2026-12-27T11:28:58.060Z"
+    },
+    {
+      "id": "environmental-footprint-milks",
+      "file": "environmental-footprint-milks.json",
+      "category": "food",
+      "title": "Environmental Footprints of Dairy vs. Plant-Based Milks",
+      "recordCount": 5,
+      "entityCount": 5,
+      "yearRange": {
+        "min": 2013,
+        "max": 2013
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "24bb7456f858681b749cb479f2480012061ad6cd9e7913a7a7864970dd277c56",
+      "fetchedAt": "2026-12-27T11:28:57.176Z"
     },
     {
       "id": "ewaste-recycling-rate",
@@ -73,8 +148,23 @@
         "max": 2022
       },
       "license": "CC-BY-4.0",
-      "sha256": "b6dc97831fb87e15e723b7fb45c9131dece963acf44ed6df702d4ebf546384be",
-      "fetchedAt": "2026-12-27T11:22:19.606Z"
+      "sha256": "5a49880430b923dc4d7aa71b0313e1880780d246b86e34c36e04ed5c96a7847b",
+      "fetchedAt": "2026-12-27T11:28:56.576Z"
+    },
+    {
+      "id": "fish-stocks-status",
+      "file": "fish-stocks-status.json",
+      "category": "food",
+      "title": "Status of Assessed Global Marine Fish Stocks",
+      "recordCount": 214,
+      "entityCount": 16,
+      "yearRange": {
+        "min": 1974,
+        "max": 2023
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "4ab6f3c181d006324482127d233e88cdbe70804eb1badb7571561c12ab9fc4c6",
+      "fetchedAt": "2026-12-27T11:28:58.234Z"
     },
     {
       "id": "food-emissions-supply-chain",
@@ -88,8 +178,8 @@
         "max": 2018
       },
       "license": "CC-BY-4.0",
-      "sha256": "0aca00135b08b3d262386ce3db0c91e6a1020b8f25c6d08e672f15abb3f4e8cd",
-      "fetchedAt": "2026-12-27T11:22:18.704Z"
+      "sha256": "745cdde912cef4157b502a9005c35ce05943e58bb5215c2ff6d59aa8eb74da21",
+      "fetchedAt": "2026-12-27T11:28:55.631Z"
     },
     {
       "id": "global-plastics-production",
@@ -103,8 +193,8 @@
         "max": 2019
       },
       "license": "CC-BY-4.0",
-      "sha256": "49a0f95d6f2790189601574e05426b9ddeb5d57580d722aa85d4776c541e8060",
-      "fetchedAt": "2026-12-27T11:22:19.773Z"
+      "sha256": "6a63ae8488a501cff56c56edee5ff97fad2b8a7b3eaa0bad7b849192b9bb16f5",
+      "fetchedAt": "2026-12-27T11:28:56.754Z"
     },
     {
       "id": "hen-pain-by-system",
@@ -118,8 +208,8 @@
         "max": 2021
       },
       "license": "CC-BY-4.0",
-      "sha256": "86ffd50784d288753bb21e3b7e80a9cf875c2c75f7139ca4d8d2c0daea14b786",
-      "fetchedAt": "2026-12-27T11:22:18.527Z"
+      "sha256": "62cab33badecb7fc9cae63e23a88b5b5a00f47bad45a99201f844b703b2cc5aa",
+      "fetchedAt": "2026-12-27T11:28:55.423Z"
     },
     {
       "id": "laying-hens-housing",
@@ -133,8 +223,38 @@
         "max": 2025
       },
       "license": "CC-BY-4.0",
-      "sha256": "6c8d90576350ca10bc56f247df86345ccad070c8b5a9b97a8e341bd7348aa5ff",
-      "fetchedAt": "2026-12-27T11:22:18.350Z"
+      "sha256": "73ca2530135a99f367ab2b2a16864fb138b75913423d831046d18994faec5e6e",
+      "fetchedAt": "2026-12-27T11:28:55.218Z"
+    },
+    {
+      "id": "milk-production-tonnes",
+      "file": "milk-production-tonnes.json",
+      "category": "food",
+      "title": "Global Milk Production",
+      "recordCount": 704,
+      "entityCount": 11,
+      "yearRange": {
+        "min": 1961,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "2f1d8ce64f0ee0057a72a8bc6c5771044da4c50e9f1424252e4463a4cd316860",
+      "fetchedAt": "2026-12-27T11:28:57.361Z"
+    },
+    {
+      "id": "palm-oil-production",
+      "file": "palm-oil-production.json",
+      "category": "food",
+      "title": "Global Palm Oil Production",
+      "recordCount": 504,
+      "entityCount": 8,
+      "yearRange": {
+        "min": 1961,
+        "max": 2023
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "9d15e9cc2c4d868614a965be493d96b0a74515358eb4d5bc3596e63dceb0e071",
+      "fetchedAt": "2026-12-27T11:28:57.835Z"
     },
     {
       "id": "plastic-use-by-sector",
@@ -148,8 +268,8 @@
         "max": 2019
       },
       "license": "CC-BY-4.0",
-      "sha256": "1c925f5393ee6a64023ae9cf1380e58ab053016424235d268c7e2e1c32f61f4f",
-      "fetchedAt": "2026-12-27T11:22:18.920Z"
+      "sha256": "28463901d32dfb9c7189c741170d0848619b200ca65bc5a7999f5f0fa11447e7",
+      "fetchedAt": "2026-12-27T11:28:55.840Z"
     },
     {
       "id": "plastic-waste-fate-share",
@@ -163,8 +283,8 @@
         "max": 2019
       },
       "license": "CC-BY-4.0",
-      "sha256": "0f831689ce019c08d6014cd26045650090c7b45688f8cbe93f7ef6f9687604a8",
-      "fetchedAt": "2026-12-27T11:22:19.930Z"
+      "sha256": "4ace42e61acb1eea8293703a5e931dae5dfedf4e003ff15aa02fa2271a990143",
+      "fetchedAt": "2026-12-27T11:28:56.979Z"
     }
   ]
 }

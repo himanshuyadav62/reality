@@ -1,0 +1,172 @@
+{
+  "slug": "industrial-fishing-and-seafood",
+  "title": "Industrial Fishing & Farmed Seafood",
+  "everydayObject": "A restaurant fish fillet, canned tuna, or shrimp platter",
+  "category": "food",
+  "tags": ["seafood", "overfishing", "aquaculture", "animal-welfare"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": true,
+    "severity": "moderate",
+    "label": "Covers marine ecosystem depletion, industrial fish farming crowding, and mass aquatic slaughter.",
+    "blurMediaByDefault": true
+  },
+  "surface": {
+    "headline": "A light, healthy catch from an endless ocean",
+    "summary": "Seafood menus evoke small coastal boats and boundless blue seas, positioning fish and shrimp as guilt-free alternatives to red meat.",
+    "commonPerceptions": [
+      "Wild oceans are vast enough to keep replenishing industrial fishing fleets.",
+      "Farmed fish ('aquaculture') eliminates pressure on wild marine ecosystems.",
+      "Fish and shrimp have minimal welfare or climate impacts compared to land livestock."
+    ]
+  },
+  "reality": {
+    "headline": "Depleted ocean fisheries and crowded underwater factory farms",
+    "summary": "Over a third of assessed global marine fish stocks are now fished beyond sustainable limits, while industrial aquaculture has exploded 68-fold—confining tens of billions of sentient aquatic animals in dense sea cages and ponds.",
+    "keyFacts": [
+      {
+        "statement": "The share of overexploited global marine fish stocks nearly quadrupled from 10.0% in 1974 to 37.6% in 2023—reaching 54.3% in the Mediterranean and Black Sea.",
+        "citationId": "owid-fish-stocks"
+      },
+      {
+        "statement": "Global aquaculture expanded from 2.09 million tonnes in 1960 to 141.4 million tonnes in 2024, surpassing wild capture fisheries (94.4 million tonnes) and raising an estimated 77–124 billion farmed finfish annually.",
+        "citationId": "owid-aquaculture"
+      },
+      {
+        "statement": "Farmed shrimp carries a supply-chain footprint of 26.9 kg CO2eq per kilogram—more than double pork (12.3 kg) and nearly triple poultry (9.9 kg)—while coastal shrimp ponds have cleared vast areas of carbon-rich mangroves.",
+        "citationId": "owid-food-ghg"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "overexploited-fish-stocks-2023",
+      "label": "Overexploited marine fish stocks (2023)",
+      "value": "37.6%",
+      "unit": "of assessed stocks",
+      "context": "Up from 10.0% in 1974; exceeds 50% in the Mediterranean & Black Sea (54.3%) and Eastern Central Atlantic (52.9%).",
+      "citationId": "owid-fish-stocks",
+      "datasetId": "fish-stocks-status"
+    },
+    {
+      "id": "global-aquaculture-2024",
+      "label": "Farmed aquaculture output (2024)",
+      "value": "141.4M",
+      "unit": "metric tons / year",
+      "context": "Up 68-fold since 1960 (2.09M tonnes), now far exceeding wild capture fisheries (94.4M tonnes).",
+      "citationId": "owid-aquaculture",
+      "datasetId": "capture-vs-aquaculture"
+    },
+    {
+      "id": "farmed-shrimp-ghg",
+      "label": "Farmed shrimp carbon footprint",
+      "value": "26.9",
+      "unit": "kg CO2eq per kg",
+      "context": "Higher than cheese (23.9 kg), pork (12.3 kg), and chicken (9.9 kg) per kilogram of food.",
+      "citationId": "owid-food-ghg",
+      "datasetId": "food-emissions-supply-chain"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Industrial Trawling or Intensive Hatcheries",
+      "locationHint": "Open oceans & coastal aquaculture zones",
+      "whatHappens": "Factory vessels sweep ocean floors with giant nets, or hatcheries stock dense sea cages and inland ponds with millions of juvenile fish and shrimp.",
+      "hiddenCost": "Bottom trawling destroys seabed habitats and scoops up non-target bycatch (turtles, dolphins, sharks), while dense sea cages spread parasites and waste.",
+      "citationId": "owid-fish-stocks"
+    },
+    {
+      "order": 2,
+      "stage": "Feed Extraction & Crowded Grow-Out",
+      "locationHint": "South American reduction fisheries & Asian/Nordic fish farms",
+      "whatHappens": "Carnivorous farmed species like salmon and shrimp are fed pellets made partly from millions of tonnes of wild-caught forage fish and soy.",
+      "hiddenCost": "Aquaculture often increases rather than eliminates pressure on wild marine food webs while exposing farmed fish to chronic crowding and disease.",
+      "citationId": "owid-aquaculture"
+    },
+    {
+      "order": 3,
+      "stage": "Mass Asphyxiation, Processing & Cold Chain",
+      "locationHint": "Factory ships & coastal processing plants",
+      "whatHappens": "Fish are pulled from water in bulk nets, chilled or filleted, and shipped globally via refrigerated freight.",
+      "hiddenCost": "Unlike land livestock, most countries lack legal humane-slaughter protections for fish, leaving billions to die slowly by asphyxiation or ice slurry.",
+      "citationId": "owid-animal-welfare"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "fish-stocks-status",
+      "title": "Rise of Overexploited Marine Fish Stocks (1974–2023)",
+      "subtitle": "Share of assessed global fish stocks fished sustainably versus beyond biological regeneration limits.",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": [
+        "World",
+        "Mediterranean and Black Sea (FAO)",
+        "Eastern Central Atlantic (FAO)",
+        "Southeast Pacific (FAO)",
+        "Northeast Pacific (FAO)"
+      ],
+      "seriesKeys": ["biologicallySustainablePct", "overexploitedPct"]
+    },
+    {
+      "datasetId": "capture-vs-aquaculture",
+      "title": "Wild Capture Fisheries vs. Industrial Aquaculture (1960–2024)",
+      "subtitle": "Wild catch plateaued in the 1990s while farmed seafood grew 68-fold to meet surging global demand.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World"],
+      "seriesKeys": ["captureFisheriesTonnes", "aquacultureTonnes"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Replace seafood meals with algae-based omega-3s and plant proteins",
+      "description": "Fish get omega-3 fatty acids from marine algae—going directly to algae oils and plant-based meals avoids both overfishing and aquaculture crowding.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Support marine protected areas and legally binding fish-welfare standards",
+      "description": "Back science-based fishing quotas, bans on destructive bottom trawling, and humane stunning requirements for farmed aquatic animals.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/fish-and-overfishing"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-fish-stocks",
+      "title": "Status of the world's fish stocks (1974–2023)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO, 2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/fish-stocks-within-sustainable-levels",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-aquaculture",
+      "title": "Capture fisheries vs. aquaculture production (1960–2024)",
+      "publisher": "UN FAO via World Bank & Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/capture-fisheries-vs-aquaculture",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-food-ghg",
+      "title": "Food: greenhouse gas emissions across the supply chain",
+      "publisher": "Poore & Nemecek (2018), Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-animal-welfare",
+      "title": "Animal Welfare – Farmed Fish & Aquatic Animals",
+      "publisher": "Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/animal-welfare",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

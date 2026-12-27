@@ -1,0 +1,180 @@
+{
+  "slug": "industrial-dairy-farming",
+  "title": "Industrial Dairy Farming",
+  "everydayObject": "A glass of milk, morning latte, or block of supermarket cheese",
+  "category": "food",
+  "tags": ["dairy", "animal-welfare", "confinement", "water-footprint"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": true,
+    "severity": "moderate",
+    "label": "Describes standard industrial dairy practices including intensive confinement, calf separation, and culling of spent cows.",
+    "blurMediaByDefault": true
+  },
+  "surface": {
+    "headline": "Wholesome, calcium-rich nutrition from happy pasture cows",
+    "summary": "Milk cartons and cheese wrappers depict open green meadows and smiling cows, framing dairy as a gentle, non-lethal alternative to meat.",
+    "commonPerceptions": [
+      "Cows produce milk continuously without needing to give birth.",
+      "Dairy cows spend most of their lives grazing outdoors on grass.",
+      "Dairy milk has a comparable environmental footprint to plant-based milks."
+    ]
+  },
+  "reality": {
+    "headline": "Repeated pregnancies, early calf separation, and an outsized land and water footprint",
+    "summary": "To sustain near-billion-tonne global milk output, modern dairy relies on repeated artificial insemination, rapid separation of newborn calves from their mothers, high-density indoor barns, and slaughtering cows once milk yield drops.",
+    "keyFacts": [
+      {
+        "statement": "Global milk production nearly tripled from 344.2 million tonnes in 1961 to 984.8 million tonnes in 2024 as herds consolidated into high-yield industrial operations.",
+        "citationId": "owid-milk-production"
+      },
+      {
+        "statement": "A single liter of dairy milk requires 628.2 liters of freshwater, 8.95 m² of land, and emits 3.15 kg CO2eq—using over 22 times the water and 13 times the land of soy milk.",
+        "citationId": "owid-milk-footprints"
+      },
+      {
+        "statement": "Concentrated dairy products like cheese emit 23.9 kg CO2eq per kilogram—nearly double pork (12.3 kg) and more than double poultry (9.9 kg).",
+        "citationId": "owid-food-ghg"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "dairy-water-per-liter",
+      "label": "Freshwater per liter of dairy milk",
+      "value": "628 L",
+      "unit": "liters / liter of milk",
+      "context": "Compared to 48.2 L for oat milk and 27.8 L for soy milk across the full supply chain.",
+      "citationId": "owid-milk-footprints",
+      "datasetId": "environmental-footprint-milks"
+    },
+    {
+      "id": "dairy-land-per-liter",
+      "label": "Land per liter of dairy milk",
+      "value": "8.95",
+      "unit": "m² / liter",
+      "context": "Over 11 times more land than oat milk (0.76 m²) and 13 times more than soy milk (0.66 m²).",
+      "citationId": "owid-milk-footprints",
+      "datasetId": "environmental-footprint-milks"
+    },
+    {
+      "id": "global-milk-2024",
+      "label": "Global milk production (2024)",
+      "value": "984.8M",
+      "unit": "tonnes / year",
+      "context": "Nearly triple the 344.2 million tonnes produced globally in 1961.",
+      "citationId": "owid-milk-production",
+      "datasetId": "milk-production-tonnes"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Repeated Breeding & Calf Separation",
+      "locationHint": "Industrial dairy barns worldwide",
+      "whatHappens": "Dairy cows are impregnated annually to maintain peak lactation; newborn calves are separated within hours to days so milk can be harvested.",
+      "hiddenCost": "Mother-calf separation causes acute distress; male dairy calves are raised for veal or beef rather than milk production.",
+      "citationId": "owid-animal-welfare"
+    },
+    {
+      "order": 2,
+      "stage": "Zero-Grazing Confinement & High-Yield Milking",
+      "locationHint": "Concrete-floor freestall and tie-stall barns",
+      "whatHappens": "High-output breeds are milked 2–3 times daily on concentrated grain and silage rations.",
+      "hiddenCost": "Lameness, mastitis infections, metabolic exhaustion, and concentrated manure runoff causing eutrophication (10.65 g PO4eq per liter).",
+      "citationId": "owid-milk-footprints"
+    },
+    {
+      "order": 3,
+      "stage": "Processing, Cheese Concentration & Culling",
+      "locationHint": "Dairy processors & slaughterhouses",
+      "whatHappens": "Raw milk is pasteurized or concentrated into cheese and butter; cows whose yield declines after 3–5 lactations are sent to slaughter.",
+      "hiddenCost": "Dairy cows live a fraction of their natural 15–20 year lifespan and directly feed into the beef supply chain.",
+      "citationId": "owid-food-ghg"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "environmental-footprint-milks",
+      "title": "Dairy Milk vs. Plant-Based Milks Across Four Environmental Metrics",
+      "subtitle": "Per-liter supply-chain comparison of land use, emissions, freshwater, and eutrophication (Poore & Nemecek).",
+      "recommendedChart": "comparison",
+      "defaultEntities": [
+        "Dairy milk",
+        "Oat milk",
+        "Soy milk",
+        "Almond milk",
+        "Rice milk"
+      ],
+      "seriesKeys": ["landUse", "ghgEmissions", "freshwaterUse", "eutrophication"]
+    },
+    {
+      "datasetId": "milk-production-tonnes",
+      "title": "Global Milk Production Expansion (1961–2024)",
+      "subtitle": "Annual milk output in tonnes across the world and largest dairy-producing regions.",
+      "recommendedChart": "line",
+      "defaultEntities": [
+        "World",
+        "India",
+        "European Union (27)",
+        "United States",
+        "China",
+        "Brazil"
+      ],
+      "seriesKeys": ["milkTonnes"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Switch everyday coffee and cereal pours to oat or soy milk",
+      "description": "Soy and oat milks slash land, water, and emissions impacts by 70–95% compared to cow's milk while offering comparable culinary versatility.",
+      "impactLevel": "individual",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/environmental-footprint-milks"
+    },
+    {
+      "title": "Support ending tie-stall confinement and mandating welfare transparency",
+      "description": "Back farm-welfare standards that phase out permanent tie-stalls, require outdoor pasture access, and shift public nutrition programs toward plant-forward options.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/animal-welfare"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-milk-footprints",
+      "title": "Environmental footprints of dairy and plant-based milks",
+      "publisher": "Poore & Nemecek (2018), Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/environmental-footprint-milks",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-milk-production",
+      "title": "Milk production (1961–2024)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/milk-production-tonnes",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-food-ghg",
+      "title": "Food: greenhouse gas emissions across the supply chain",
+      "publisher": "Poore & Nemecek (2018), Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-animal-welfare",
+      "title": "Animal Welfare Research & Data Explorer",
+      "publisher": "Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/animal-welfare",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}
