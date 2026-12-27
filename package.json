@@ -1,0 +1,23 @@
+{
+  "name": "reality-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Data schemas, open-dataset ingestion scripts, and validated content for the Reality (Surface vs. Reality) web project.",
+  "type": "module",
+  "scripts": {
+    "sync:data": "tsx scripts/sync-datasets.ts",
+    "sync:data:dry": "tsx scripts/sync-datasets.ts --dry-run",
+    "validate": "tsx scripts/validate-content.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "pnpm typecheck && pnpm validate && pnpm test"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
