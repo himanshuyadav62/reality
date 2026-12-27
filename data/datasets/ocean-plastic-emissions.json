@@ -1,0 +1,202 @@
+{
+  "id": "ocean-plastic-emissions",
+  "title": "Annual Plastic Waste Emitted to the Ocean",
+  "description": "Estimated annual tonnes of plastic waste entering the ocean by continent and major emitting or high-consumption countries (excluding exported waste).",
+  "category": "plastics",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/plastic-waste-emitted-to-the-ocean",
+    "dataUrl": "https://ourworldindata.org/grapher/plastic-waste-emitted-to-the-ocean.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/plastic-waste-emitted-to-the-ocean.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Meijer et al. (2021)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:10.931Z",
+    "sourceLastUpdated": "2021-04-30"
+  },
+  "yearRange": {
+    "min": 2019,
+    "max": 2019
+  },
+  "entities": [
+    "Africa",
+    "Asia",
+    "Bangladesh",
+    "Brazil",
+    "China",
+    "Europe",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Malaysia",
+    "Nigeria",
+    "North America",
+    "Oceania",
+    "Philippines",
+    "South America",
+    "Thailand",
+    "United Kingdom",
+    "United States",
+    "Vietnam"
+  ],
+  "series": [
+    {
+      "key": "oceanPlasticTonnes",
+      "label": "Plastic emitted to ocean",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 78252
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 793298
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 24640
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 37799
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 70707
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 5832
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 126513
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 56333
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 1835
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 73098
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 18640
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 44067
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 3631
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 356371
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 54000
+      }
+    },
+    {
+      "entity": "Thailand",
+      "code": "THA",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 22806
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 703
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 2431
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2019,
+      "values": {
+        "oceanPlasticTonnes": 28221
+      }
+    }
+  ]
+}

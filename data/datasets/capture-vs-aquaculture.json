@@ -1,0 +1,6482 @@
+{
+  "id": "capture-vs-aquaculture",
+  "title": "Wild Capture Fisheries vs. Farmed Aquaculture Production",
+  "description": "Annual global and national seafood production in metric tonnes comparing wild-caught fisheries against industrial aquaculture.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/capture-fisheries-vs-aquaculture",
+    "dataUrl": "https://ourworldindata.org/grapher/capture-fisheries-vs-aquaculture.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/capture-fisheries-vs-aquaculture.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Food and Agriculture Organization of the United Nations (FAO), via World Bank (2026)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:10.245Z",
+    "sourceLastUpdated": "2026-07-27"
+  },
+  "yearRange": {
+    "min": 1960,
+    "max": 2024
+  },
+  "entities": [
+    "Chile",
+    "China",
+    "European Union (27)",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Norway",
+    "Peru",
+    "United States",
+    "Vietnam",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "aquacultureTonnes",
+      "label": "Aquaculture (farmed)",
+      "unit": "metric tons"
+    },
+    {
+      "key": "captureFisheriesTonnes",
+      "label": "Capture fisheries (wild-caught)",
+      "unit": "metric tons"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 80,
+        "captureFisheriesTonnes": 348826
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 80,
+        "captureFisheriesTonnes": 443159
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 90,
+        "captureFisheriesTonnes": 645892
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 100,
+        "captureFisheriesTonnes": 775331
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 110,
+        "captureFisheriesTonnes": 1177517
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 120,
+        "captureFisheriesTonnes": 730505
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 230,
+        "captureFisheriesTonnes": 1405728
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 144,
+        "captureFisheriesTonnes": 1086064
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 183,
+        "captureFisheriesTonnes": 1392529
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 201,
+        "captureFisheriesTonnes": 1110145
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 183,
+        "captureFisheriesTonnes": 1230576
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 212,
+        "captureFisheriesTonnes": 1516403
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 258,
+        "captureFisheriesTonnes": 821074
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 370,
+        "captureFisheriesTonnes": 694346
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 443,
+        "captureFisheriesTonnes": 1171690
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 543,
+        "captureFisheriesTonnes": 970116
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 736,
+        "captureFisheriesTonnes": 1442532
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 818,
+        "captureFisheriesTonnes": 1378213
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 1093,
+        "captureFisheriesTonnes": 2001804
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 1514,
+        "captureFisheriesTonnes": 2704733
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 2088,
+        "captureFisheriesTonnes": 2897821
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 2789,
+        "captureFisheriesTonnes": 3502061
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 5316,
+        "captureFisheriesTonnes": 3841473
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 1972,
+        "captureFisheriesTonnes": 4165537
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 8611,
+        "captureFisheriesTonnes": 4665417
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 7497,
+        "captureFisheriesTonnes": 4979368
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 9941,
+        "captureFisheriesTonnes": 5685596
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 13936,
+        "captureFisheriesTonnes": 4917724
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 32349,
+        "captureFisheriesTonnes": 5344086
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 51510,
+        "captureFisheriesTonnes": 6581968
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 70464,
+        "captureFisheriesTonnes": 5354529
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 105258,
+        "captureFisheriesTonnes": 6061055
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 116281,
+        "captureFisheriesTonnes": 6511083
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 135090,
+        "captureFisheriesTonnes": 6056674
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 183747,
+        "captureFisheriesTonnes": 7837699
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 206266,
+        "captureFisheriesTonnes": 7684846
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 323115,
+        "captureFisheriesTonnes": 6909727
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 375113,
+        "captureFisheriesTonnes": 5990612
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 361430,
+        "captureFisheriesTonnes": 3463178
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 305494,
+        "captureFisheriesTonnes": 5281824
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 425058,
+        "captureFisheriesTonnes": 4547594
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 631634,
+        "captureFisheriesTonnes": 4031799
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 617303,
+        "captureFisheriesTonnes": 4515437
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 607338,
+        "captureFisheriesTonnes": 3921103
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 696157,
+        "captureFisheriesTonnes": 5317386
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 739368,
+        "captureFisheriesTonnes": 4738169
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 832329,
+        "captureFisheriesTonnes": 4461870
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 806166,
+        "captureFisheriesTonnes": 4132856
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 870845,
+        "captureFisheriesTonnes": 3939379
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 881084,
+        "captureFisheriesTonnes": 3821819
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 713241,
+        "captureFisheriesTonnes": 3048316
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 969539,
+        "captureFisheriesTonnes": 3466958
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 1075547,
+        "captureFisheriesTonnes": 3007536.2
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 1045718,
+        "captureFisheriesTonnes": 2288875
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 1227359,
+        "captureFisheriesTonnes": 2592748.5
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 1057742,
+        "captureFisheriesTonnes": 2131693
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 1050117,
+        "captureFisheriesTonnes": 1826602.8
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 1219747.1,
+        "captureFisheriesTonnes": 2335016
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 1287232.6,
+        "captureFisheriesTonnes": 2371683.2
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 1407289,
+        "captureFisheriesTonnes": 2380300.8
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 1505486,
+        "captureFisheriesTonnes": 2183235.8
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 1443520,
+        "captureFisheriesTonnes": 2391196.5
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 1524168,
+        "captureFisheriesTonnes": 2691064.2
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 1502902,
+        "captureFisheriesTonnes": 2596511.2
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 1420486,
+        "captureFisheriesTonnes": 2527787.5
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 958506,
+        "captureFisheriesTonnes": 2215094
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 777762,
+        "captureFisheriesTonnes": 2395838
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 741121,
+        "captureFisheriesTonnes": 2539279
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 856931,
+        "captureFisheriesTonnes": 2491069
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 1017083,
+        "captureFisheriesTonnes": 2466117
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 1159540,
+        "captureFisheriesTonnes": 2530460
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 1320775,
+        "captureFisheriesTonnes": 2504425
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 1315911,
+        "captureFisheriesTonnes": 2509289
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 1306208,
+        "captureFisheriesTonnes": 2625692
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 1513849,
+        "captureFisheriesTonnes": 2553251
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 1480670,
+        "captureFisheriesTonnes": 2490020
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 1790968,
+        "captureFisheriesTonnes": 2703602
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 1987611,
+        "captureFisheriesTonnes": 3008671
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 1823366,
+        "captureFisheriesTonnes": 3099216
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 1975622,
+        "captureFisheriesTonnes": 3384961
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 2157727,
+        "captureFisheriesTonnes": 3496766
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 2106125,
+        "captureFisheriesTonnes": 3597449
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 2788044,
+        "captureFisheriesTonnes": 3623109
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 2987334,
+        "captureFisheriesTonnes": 3451288
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 2901626,
+        "captureFisheriesTonnes": 3071706
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 3105342,
+        "captureFisheriesTonnes": 3146970
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 3033775,
+        "captureFisheriesTonnes": 3140232
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 3258008,
+        "captureFisheriesTonnes": 3508610
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 3657489,
+        "captureFisheriesTonnes": 3670055
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 4271240,
+        "captureFisheriesTonnes": 3940713
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 5026016,
+        "captureFisheriesTonnes": 4210121
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 5606227,
+        "captureFisheriesTonnes": 4810254
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 6325967,
+        "captureFisheriesTonnes": 5407952
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 7376299,
+        "captureFisheriesTonnes": 5812730
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 8101298,
+        "captureFisheriesTonnes": 6224910
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 8392965,
+        "captureFisheriesTonnes": 6714530
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 9695110,
+        "captureFisheriesTonnes": 7452199
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 12185159,
+        "captureFisheriesTonnes": 8422552
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 15221669,
+        "captureFisheriesTonnes": 9475687
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 18213586,
+        "captureFisheriesTonnes": 11017836
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 21152498,
+        "captureFisheriesTonnes": 12712706
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 23465788,
+        "captureFisheriesTonnes": 14333737
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 23747400,
+        "captureFisheriesTonnes": 14719861
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 25671892,
+        "captureFisheriesTonnes": 15472568
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 28000956,
+        "captureFisheriesTonnes": 15208077
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 29749708,
+        "captureFisheriesTonnes": 14823866
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 31102502,
+        "captureFisheriesTonnes": 14403875
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 33160272,
+        "captureFisheriesTonnes": 14426596
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 34891716,
+        "captureFisheriesTonnes": 14598934
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 37172412,
+        "captureFisheriesTonnes": 14786243
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 38943268,
+        "captureFisheriesTonnes": 14850730
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 40911092,
+        "captureFisheriesTonnes": 14995706
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 42530160,
+        "captureFisheriesTonnes": 14987636
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 44072890,
+        "captureFisheriesTonnes": 15157263
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 46062876,
+        "captureFisheriesTonnes": 15062980
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 47789756,
+        "captureFisheriesTonnes": 15054057
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 49147610,
+        "captureFisheriesTonnes": 15263615
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 52082584,
+        "captureFisheriesTonnes": 15446318
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 55029056,
+        "captureFisheriesTonnes": 15633567
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 57320504,
+        "captureFisheriesTonnes": 16363366
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 59368940,
+        "captureFisheriesTonnes": 16647934
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 62318376,
+        "captureFisheriesTonnes": 16019262
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 64358480,
+        "captureFisheriesTonnes": 15576685
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 66135060,
+        "captureFisheriesTonnes": 14831109
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 68423860,
+        "captureFisheriesTonnes": 14169863
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 70483540,
+        "captureFisheriesTonnes": 13445983
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 72805300,
+        "captureFisheriesTonnes": 13142837
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 75435000,
+        "captureFisheriesTonnes": 13179077
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 78276940,
+        "captureFisheriesTonnes": 13263391
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 81949670,
+        "captureFisheriesTonnes": 13262322
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 259939,
+        "captureFisheriesTonnes": 4551926
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 277945,
+        "captureFisheriesTonnes": 4762638
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 325089,
+        "captureFisheriesTonnes": 4913513
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 333643,
+        "captureFisheriesTonnes": 5256960
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 358875,
+        "captureFisheriesTonnes": 5580143
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 375155,
+        "captureFisheriesTonnes": 5760474.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 354708,
+        "captureFisheriesTonnes": 5816338
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 358546,
+        "captureFisheriesTonnes": 6312432
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 404720,
+        "captureFisheriesTonnes": 6908933
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 420657,
+        "captureFisheriesTonnes": 6488897
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 470838,
+        "captureFisheriesTonnes": 6575494
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 460762,
+        "captureFisheriesTonnes": 6626868
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 557601,
+        "captureFisheriesTonnes": 6637658
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 554461,
+        "captureFisheriesTonnes": 6875569
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 582927,
+        "captureFisheriesTonnes": 7384581
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 635559,
+        "captureFisheriesTonnes": 7315780
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 615126,
+        "captureFisheriesTonnes": 7279332
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 687530,
+        "captureFisheriesTonnes": 6734466
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 723955,
+        "captureFisheriesTonnes": 6535809
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 695902,
+        "captureFisheriesTonnes": 6373394.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 717360,
+        "captureFisheriesTonnes": 6915460
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 777779,
+        "captureFisheriesTonnes": 6924287.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 831596,
+        "captureFisheriesTonnes": 7116312
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 849172,
+        "captureFisheriesTonnes": 7171523.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 856133,
+        "captureFisheriesTonnes": 7215429.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 929712,
+        "captureFisheriesTonnes": 7077418.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 941114,
+        "captureFisheriesTonnes": 7146025
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 953814,
+        "captureFisheriesTonnes": 7015557
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 979774,
+        "captureFisheriesTonnes": 7326831
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 960756,
+        "captureFisheriesTonnes": 7052906
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 981110,
+        "captureFisheriesTonnes": 6164226
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 973182,
+        "captureFisheriesTonnes": 6258445
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 957052,
+        "captureFisheriesTonnes": 7089702.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 935013,
+        "captureFisheriesTonnes": 6692804.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 1024023,
+        "captureFisheriesTonnes": 6926876.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 1093862,
+        "captureFisheriesTonnes": 7287140
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 1123400,
+        "captureFisheriesTonnes": 6656525.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 1128151,
+        "captureFisheriesTonnes": 6729499
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 1245022,
+        "captureFisheriesTonnes": 6472009
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 1280650,
+        "captureFisheriesTonnes": 6129862.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 1253211,
+        "captureFisheriesTonnes": 6094540.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 1225815,
+        "captureFisheriesTonnes": 6201557
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 1102833,
+        "captureFisheriesTonnes": 5860054
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 1171176,
+        "captureFisheriesTonnes": 5387156.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 1123613,
+        "captureFisheriesTonnes": 5395101.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 1106765,
+        "captureFisheriesTonnes": 5185395
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 1139713.2,
+        "captureFisheriesTonnes": 5177545
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 1157266.2,
+        "captureFisheriesTonnes": 4778789.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 1080848.8,
+        "captureFisheriesTonnes": 4669701
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 1119309.4,
+        "captureFisheriesTonnes": 4729527.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 1070541.4,
+        "captureFisheriesTonnes": 4877852.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 1051272.4,
+        "captureFisheriesTonnes": 4592741.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 1018017.75,
+        "captureFisheriesTonnes": 4083730.8
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 994319.9,
+        "captureFisheriesTonnes": 4443454
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 1048465.2,
+        "captureFisheriesTonnes": 4727998
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 1056616.6,
+        "captureFisheriesTonnes": 4716008
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 1117720.5,
+        "captureFisheriesTonnes": 4552351.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 1154678.2,
+        "captureFisheriesTonnes": 4915319
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 1186908.2,
+        "captureFisheriesTonnes": 4706964
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 1135201.2,
+        "captureFisheriesTonnes": 4234830.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 1097557.4,
+        "captureFisheriesTonnes": 4010160
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 1138248.8,
+        "captureFisheriesTonnes": 3741823.5
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 1109932.4,
+        "captureFisheriesTonnes": 3661907.8
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 1060834.1,
+        "captureFisheriesTonnes": 3569281
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 1018673.06,
+        "captureFisheriesTonnes": 3545366.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 44843,
+        "captureFisheriesTonnes": 1116557
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 49359,
+        "captureFisheriesTonnes": 911641
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 54368,
+        "captureFisheriesTonnes": 919532
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 59927,
+        "captureFisheriesTonnes": 985873
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 66096,
+        "captureFisheriesTonnes": 1255504
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 72947,
+        "captureFisheriesTonnes": 1258353
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 80561,
+        "captureFisheriesTonnes": 1286639
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 89022,
+        "captureFisheriesTonnes": 1311378
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 98471,
+        "captureFisheriesTonnes": 1427129
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 109321,
+        "captureFisheriesTonnes": 1495679
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 121671,
+        "captureFisheriesTonnes": 1636829
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 136697,
+        "captureFisheriesTonnes": 1716303
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 153958,
+        "captureFisheriesTonnes": 1485142
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 173080,
+        "captureFisheriesTonnes": 1787620
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 192321,
+        "captureFisheriesTonnes": 2064670
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 213817,
+        "captureFisheriesTonnes": 2053375
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 238123,
+        "captureFisheriesTonnes": 1938973
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 264948,
+        "captureFisheriesTonnes": 2049755
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 294854,
+        "captureFisheriesTonnes": 2014855
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 328082,
+        "captureFisheriesTonnes": 2015210
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 365180,
+        "captureFisheriesTonnes": 2080157
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 406622,
+        "captureFisheriesTonnes": 2041720
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 452939,
+        "captureFisheriesTonnes": 1916381
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 504733,
+        "captureFisheriesTonnes": 2003865.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 572000,
+        "captureFisheriesTonnes": 2302519
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 633250,
+        "captureFisheriesTonnes": 2206097.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 686260,
+        "captureFisheriesTonnes": 2321273
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 788310,
+        "captureFisheriesTonnes": 2206075
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 893330,
+        "captureFisheriesTonnes": 2307632
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 1004500,
+        "captureFisheriesTonnes": 2713689
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 1017136,
+        "captureFisheriesTonnes": 2862586
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 1225261,
+        "captureFisheriesTonnes": 2907233
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 1395444,
+        "captureFisheriesTonnes": 2929102
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 1416702,
+        "captureFisheriesTonnes": 3150212
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 1519528,
+        "captureFisheriesTonnes": 3347607
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 1658807,
+        "captureFisheriesTonnes": 3357740
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 1758739,
+        "captureFisheriesTonnes": 3542948
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 1864322,
+        "captureFisheriesTonnes": 3620948
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 1908485,
+        "captureFisheriesTonnes": 3473492
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 2134814,
+        "captureFisheriesTonnes": 3552149
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 1942531,
+        "captureFisheriesTonnes": 3726427
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 2120634,
+        "captureFisheriesTonnes": 3817092
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 2189445,
+        "captureFisheriesTonnes": 3783853
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 2316947,
+        "captureFisheriesTonnes": 3757899
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 2804362,
+        "captureFisheriesTonnes": 3426509
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 2973126,
+        "captureFisheriesTonnes": 3725362
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 3182817,
+        "captureFisheriesTonnes": 3877337
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 3114762,
+        "captureFisheriesTonnes": 3890293
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 3855763,
+        "captureFisheriesTonnes": 4128727
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 3798842,
+        "captureFisheriesTonnes": 4094756
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 3790021,
+        "captureFisheriesTonnes": 4715816
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 3680584,
+        "captureFisheriesTonnes": 4336132
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 4218980,
+        "captureFisheriesTonnes": 4895142.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 4493002,
+        "captureFisheriesTonnes": 4665438.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 4884002,
+        "captureFisheriesTonnes": 4999493.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 5344002,
+        "captureFisheriesTonnes": 4862038.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 5701902,
+        "captureFisheriesTonnes": 5196946
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 6212869,
+        "captureFisheriesTonnes": 5550953
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 7247902,
+        "captureFisheriesTonnes": 5336183
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 7933000,
+        "captureFisheriesTonnes": 5477100
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 8641286,
+        "captureFisheriesTonnes": 4658197
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 9408300,
+        "captureFisheriesTonnes": 5024905
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 10235300,
+        "captureFisheriesTonnes": 5539025
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 11321123,
+        "captureFisheriesTonnes": 6177985.5
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 12094195,
+        "captureFisheriesTonnes": 6356491.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 80639,
+        "captureFisheriesTonnes": 681087
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 86172,
+        "captureFisheriesTonnes": 828659
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 89263,
+        "captureFisheriesTonnes": 857963
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 88224,
+        "captureFisheriesTonnes": 851002
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 93148,
+        "captureFisheriesTonnes": 910878
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 93898,
+        "captureFisheriesTonnes": 980936
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 104339,
+        "captureFisheriesTonnes": 1137276
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 112101,
+        "captureFisheriesTonnes": 1086324
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 104175,
+        "captureFisheriesTonnes": 1075868
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 105690,
+        "captureFisheriesTonnes": 1129166
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 108706,
+        "captureFisheriesTonnes": 1148531
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 114121,
+        "captureFisheriesTonnes": 1159224
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 118952,
+        "captureFisheriesTonnes": 1177888
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 129830,
+        "captureFisheriesTonnes": 1164634
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 136244,
+        "captureFisheriesTonnes": 1225724
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 149633,
+        "captureFisheriesTonnes": 1226954
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 156744,
+        "captureFisheriesTonnes": 1329787
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 173780,
+        "captureFisheriesTonnes": 1414058
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 189266,
+        "captureFisheriesTonnes": 1478907
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 202202,
+        "captureFisheriesTonnes": 1567900
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 225296,
+        "captureFisheriesTonnes": 1652670
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 269959,
+        "captureFisheriesTonnes": 1677040
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 273541,
+        "captureFisheriesTonnes": 1753056
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 303941,
+        "captureFisheriesTonnes": 1944529
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 330764,
+        "captureFisheriesTonnes": 1982334
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 359626,
+        "captureFisheriesTonnes": 2093080
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 411552,
+        "captureFisheriesTonnes": 2196221
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 456727,
+        "captureFisheriesTonnes": 2306084
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 499597,
+        "captureFisheriesTonnes": 2462521
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 527897,
+        "captureFisheriesTonnes": 2576874
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 599824,
+        "captureFisheriesTonnes": 2668521
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 607507,
+        "captureFisheriesTonnes": 2816195
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 645368,
+        "captureFisheriesTonnes": 2983772
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 710414,
+        "captureFisheriesTonnes": 3212909
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 703522,
+        "captureFisheriesTonnes": 3453274
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 743092,
+        "captureFisheriesTonnes": 3645428
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 881098,
+        "captureFisheriesTonnes": 3767439
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 777547,
+        "captureFisheriesTonnes": 3918472
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 747007,
+        "captureFisheriesTonnes": 4024958
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 882989,
+        "captureFisheriesTonnes": 4018532.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 993727,
+        "captureFisheriesTonnes": 4168921.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 1076749,
+        "captureFisheriesTonnes": 4349342
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 1137151,
+        "captureFisheriesTonnes": 4420029
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 1228559,
+        "captureFisheriesTonnes": 4710291
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 1468612,
+        "captureFisheriesTonnes": 4754105
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 2124093,
+        "captureFisheriesTonnes": 4721419
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 2479247,
+        "captureFisheriesTonnes": 4818814
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 3137376,
+        "captureFisheriesTonnes": 5060086
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 3854944,
+        "captureFisheriesTonnes": 5019071
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 4712846.5,
+        "captureFisheriesTonnes": 5128007
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 6277924.5,
+        "captureFisheriesTonnes": 5402213
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 7937071.5,
+        "captureFisheriesTonnes": 5776454
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 9599765,
+        "captureFisheriesTonnes": 5882269.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 13301408,
+        "captureFisheriesTonnes": 6156556
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 14375287,
+        "captureFisheriesTonnes": 6505424
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 15649311,
+        "captureFisheriesTonnes": 6681945
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 16002319,
+        "captureFisheriesTonnes": 6533812
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 16118238,
+        "captureFisheriesTonnes": 6975495.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 15771806,
+        "captureFisheriesTonnes": 7316474.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 15371627,
+        "captureFisheriesTonnes": 7342061
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 14791014,
+        "captureFisheriesTonnes": 6991829.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 14677575,
+        "captureFisheriesTonnes": 7227992.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 14776132,
+        "captureFisheriesTonnes": 7491464.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 15361391,
+        "captureFisheriesTonnes": 7851185
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 15754684,
+        "captureFisheriesTonnes": 7817070
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 308044,
+        "captureFisheriesTonnes": 5945151
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 347634,
+        "captureFisheriesTonnes": 6425841
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 389701,
+        "captureFisheriesTonnes": 6542629
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 419315,
+        "captureFisheriesTonnes": 6350329
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 399167,
+        "captureFisheriesTonnes": 6026892
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 412523,
+        "captureFisheriesTonnes": 6566241
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 442172,
+        "captureFisheriesTonnes": 6759965
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 513304,
+        "captureFisheriesTonnes": 7488493
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 574487,
+        "captureFisheriesTonnes": 8160845
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 526565,
+        "captureFisheriesTonnes": 8141183
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 597395,
+        "captureFisheriesTonnes": 8764099
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 658832,
+        "captureFisheriesTonnes": 9306614
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 703271,
+        "captureFisheriesTonnes": 9635094
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 854553,
+        "captureFisheriesTonnes": 9929283
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 946292,
+        "captureFisheriesTonnes": 9913992
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 844119,
+        "captureFisheriesTonnes": 9722912
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 926711,
+        "captureFisheriesTonnes": 9781111
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 943746,
+        "captureFisheriesTonnes": 9848253
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 1007675,
+        "captureFisheriesTonnes": 9850654
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 977359,
+        "captureFisheriesTonnes": 9640242
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 1085656,
+        "captureFisheriesTonnes": 10067348
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 1051868,
+        "captureFisheriesTonnes": 10360482
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 1035020,
+        "captureFisheriesTonnes": 10467873
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 1153787,
+        "captureFisheriesTonnes": 10858494
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 1208031.5,
+        "captureFisheriesTonnes": 11616601
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 1184219.5,
+        "captureFisheriesTonnes": 10970693
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 1291958,
+        "captureFisheriesTonnes": 11505643
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 1234254.2,
+        "captureFisheriesTonnes": 11333005
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 1426063,
+        "captureFisheriesTonnes": 11401496
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 1370564.1,
+        "captureFisheriesTonnes": 10661273
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 1369751,
+        "captureFisheriesTonnes": 9819588
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 1359269.6,
+        "captureFisheriesTonnes": 8716800
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 1397089,
+        "captureFisheriesTonnes": 7976649.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 1359475.9,
+        "captureFisheriesTonnes": 7448231.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 1420526,
+        "captureFisheriesTonnes": 6785678
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 1389676.5,
+        "captureFisheriesTonnes": 6162111
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 1349461.8,
+        "captureFisheriesTonnes": 6115649.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 1339909.5,
+        "captureFisheriesTonnes": 6102891
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 1290515.1,
+        "captureFisheriesTonnes": 5443979.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 1315323.8,
+        "captureFisheriesTonnes": 5337468
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 1291735.1,
+        "captureFisheriesTonnes": 5210971
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 1311828.8,
+        "captureFisheriesTonnes": 4854643.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 1385099.1,
+        "captureFisheriesTonnes": 4520996
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 1301793.5,
+        "captureFisheriesTonnes": 4818020.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 1261003.2,
+        "captureFisheriesTonnes": 4467887.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 1254143,
+        "captureFisheriesTonnes": 4457997
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 1224189.5,
+        "captureFisheriesTonnes": 4466579.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 1284425.4,
+        "captureFisheriesTonnes": 4444244.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 1186721.9,
+        "captureFisheriesTonnes": 4451463.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 1243358.1,
+        "captureFisheriesTonnes": 4243057.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 1151101.4,
+        "captureFisheriesTonnes": 4195919.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 907971.56,
+        "captureFisheriesTonnes": 3877841.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 1073820.8,
+        "captureFisheriesTonnes": 3759091.8
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 1027951.5,
+        "captureFisheriesTonnes": 3740917.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 1021848.56,
+        "captureFisheriesTonnes": 3738650
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 1105651.6,
+        "captureFisheriesTonnes": 3503310.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 1068034.5,
+        "captureFisheriesTonnes": 3298989.2
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 1023192.2,
+        "captureFisheriesTonnes": 3279719.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 1034919.6,
+        "captureFisheriesTonnes": 3383709.2
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 946642.8,
+        "captureFisheriesTonnes": 3264375.5
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 998938.8,
+        "captureFisheriesTonnes": 3270077.2
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 959646,
+        "captureFisheriesTonnes": 3241414.2
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 943494.8,
+        "captureFisheriesTonnes": 2980936
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 882001.3,
+        "captureFisheriesTonnes": 2983199.8
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 802044.8,
+        "captureFisheriesTonnes": 2848387.2
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 1900,
+        "captureFisheriesTonnes": 1609362
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 900,
+        "captureFisheriesTonnes": 1758413
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 200,
+        "captureFisheriesTonnes": 1572913
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 100,
+        "captureFisheriesTonnes": 1590281
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 601,
+        "captureFisheriesTonnes": 1876034
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 202,
+        "captureFisheriesTonnes": 2459647
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 204,
+        "captureFisheriesTonnes": 3123804
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 318,
+        "captureFisheriesTonnes": 3532712
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 365,
+        "captureFisheriesTonnes": 2949754
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 427,
+        "captureFisheriesTonnes": 2670206
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 480,
+        "captureFisheriesTonnes": 3174892
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 531,
+        "captureFisheriesTonnes": 3268731
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 924,
+        "captureFisheriesTonnes": 3320112
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 1172,
+        "captureFisheriesTonnes": 3132936
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 2327,
+        "captureFisheriesTonnes": 2784478
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 2517,
+        "captureFisheriesTonnes": 2666846
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 3476,
+        "captureFisheriesTonnes": 3505372
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 3932,
+        "captureFisheriesTonnes": 3622323
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 5645,
+        "captureFisheriesTonnes": 2768928
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 7377,
+        "captureFisheriesTonnes": 2838467
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 7980,
+        "captureFisheriesTonnes": 2590721
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 13042,
+        "captureFisheriesTonnes": 2757933
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 15329,
+        "captureFisheriesTonnes": 2706242
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 22712,
+        "captureFisheriesTonnes": 2965073
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 25453,
+        "captureFisheriesTonnes": 2588549
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 34617,
+        "captureFisheriesTonnes": 2238292
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 49392,
+        "captureFisheriesTonnes": 2046531
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 55379,
+        "captureFisheriesTonnes": 2105840
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 88268,
+        "captureFisheriesTonnes": 1954589
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 115191,
+        "captureFisheriesTonnes": 1986048
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 150583,
+        "captureFisheriesTonnes": 1815439
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 160705,
+        "captureFisheriesTonnes": 2217405
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 131102,
+        "captureFisheriesTonnes": 2634192
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 164499,
+        "captureFisheriesTonnes": 2597625
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 218486,
+        "captureFisheriesTonnes": 2569575
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 277615,
+        "captureFisheriesTonnes": 2725342
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 321516,
+        "captureFisheriesTonnes": 2838765
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 367617,
+        "captureFisheriesTonnes": 3065339
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 410757,
+        "captureFisheriesTonnes": 3050677
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 475932,
+        "captureFisheriesTonnes": 2813064
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 491329,
+        "captureFisheriesTonnes": 2912920
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 510748,
+        "captureFisheriesTonnes": 2874726
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 551300,
+        "captureFisheriesTonnes": 2934455
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 584422,
+        "captureFisheriesTonnes": 2715538
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 636802,
+        "captureFisheriesTonnes": 2687989
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 661877,
+        "captureFisheriesTonnes": 2568742
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 712373,
+        "captureFisheriesTonnes": 2419512
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 841560,
+        "captureFisheriesTonnes": 2529299
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 848359,
+        "captureFisheriesTonnes": 2585698.2
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 961839.9,
+        "captureFisheriesTonnes": 2702422.5
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 1019801.94,
+        "captureFisheriesTonnes": 2843911
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 1143893.4,
+        "captureFisheriesTonnes": 2453494.5
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 1321119.2,
+        "captureFisheriesTonnes": 2289246.5
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 1247865.1,
+        "captureFisheriesTonnes": 2258751.5
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 1332497,
+        "captureFisheriesTonnes": 2463796
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 1380890,
+        "captureFisheriesTonnes": 2455568
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 1326216.1,
+        "captureFisheriesTonnes": 2203849.8
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 1308633.8,
+        "captureFisheriesTonnes": 2561690.2
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 1355116.8,
+        "captureFisheriesTonnes": 2671003.8
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 1453042.4,
+        "captureFisheriesTonnes": 2486047
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 1490412,
+        "captureFisheriesTonnes": 2636644.2
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 1665112,
+        "captureFisheriesTonnes": 2585808.8
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 1661740.4,
+        "captureFisheriesTonnes": 2628887.8
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 1649984.1,
+        "captureFisheriesTonnes": 2544404.2
+      }
+    },
+    {
+      "entity": "Norway",
+      "code": "NOR",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 1667249.9,
+        "captureFisheriesTonnes": 2329284.8
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 3506151
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 5220102
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 6887601
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 6825241
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 9039766
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 7386689
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 8713866
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 0,
+        "captureFisheriesTonnes": 10058345
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 5,
+        "captureFisheriesTonnes": 10446862
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 15,
+        "captureFisheriesTonnes": 9149805
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 40,
+        "captureFisheriesTonnes": 12486134
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 54,
+        "captureFisheriesTonnes": 10508873
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 117,
+        "captureFisheriesTonnes": 4680182
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 180,
+        "captureFisheriesTonnes": 2297519
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 254,
+        "captureFisheriesTonnes": 4127638
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 329,
+        "captureFisheriesTonnes": 3416501
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 422,
+        "captureFisheriesTonnes": 4345281
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 515,
+        "captureFisheriesTonnes": 2504569
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 630,
+        "captureFisheriesTonnes": 3444145
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 755,
+        "captureFisheriesTonnes": 3653304
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 1150,
+        "captureFisheriesTonnes": 2709438
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 1530,
+        "captureFisheriesTonnes": 2717338
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 2100,
+        "captureFisheriesTonnes": 3513301
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 1459,
+        "captureFisheriesTonnes": 1569198
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 3275,
+        "captureFisheriesTonnes": 3317428
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 7708,
+        "captureFisheriesTonnes": 4131506
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 2706,
+        "captureFisheriesTonnes": 5614630
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 4174,
+        "captureFisheriesTonnes": 4584138
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 4958,
+        "captureFisheriesTonnes": 6637579
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 4869,
+        "captureFisheriesTonnes": 6863142
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 5226,
+        "captureFisheriesTonnes": 6871261
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 6866,
+        "captureFisheriesTonnes": 6900535
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 5504,
+        "captureFisheriesTonnes": 7506756
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 4862,
+        "captureFisheriesTonnes": 9009177
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 5903,
+        "captureFisheriesTonnes": 12001264
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 5771,
+        "captureFisheriesTonnes": 8938007
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 7724,
+        "captureFisheriesTonnes": 9515370
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 7931,
+        "captureFisheriesTonnes": 7869879
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 7175,
+        "captureFisheriesTonnes": 4346073
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 8788,
+        "captureFisheriesTonnes": 8429086
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 6596,
+        "captureFisheriesTonnes": 10658832
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 7551,
+        "captureFisheriesTonnes": 7991767
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 11532,
+        "captureFisheriesTonnes": 8771970
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 13621,
+        "captureFisheriesTonnes": 6093926
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 22114,
+        "captureFisheriesTonnes": 9611947
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 25981,
+        "captureFisheriesTonnes": 9393502
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 28393,
+        "captureFisheriesTonnes": 7020939
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 39531,
+        "captureFisheriesTonnes": 7221332
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 43120,
+        "captureFisheriesTonnes": 7408317
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 44317,
+        "captureFisheriesTonnes": 6933455
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 89021,
+        "captureFisheriesTonnes": 4305975
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 92200.35,
+        "captureFisheriesTonnes": 8254957
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 72292.85,
+        "captureFisheriesTonnes": 4852760
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 125692.89,
+        "captureFisheriesTonnes": 5876493
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 115271.42,
+        "captureFisheriesTonnes": 3599056
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 90976.46,
+        "captureFisheriesTonnes": 4843860
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 100187.15,
+        "captureFisheriesTonnes": 3828751
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 100458.36,
+        "captureFisheriesTonnes": 4185193
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 141224.38,
+        "captureFisheriesTonnes": 7208637.5
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 161278.62,
+        "captureFisheriesTonnes": 4852821.5
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 143829.72,
+        "captureFisheriesTonnes": 5676965.5
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 150817.6,
+        "captureFisheriesTonnes": 6576171
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 140930.9,
+        "captureFisheriesTonnes": 5368101.5
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 105092.92,
+        "captureFisheriesTonnes": 3519380.8
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 117620.17,
+        "captureFisheriesTonnes": 5764701
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 104421,
+        "captureFisheriesTonnes": 2755715
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 102547,
+        "captureFisheriesTonnes": 2979093
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 109961,
+        "captureFisheriesTonnes": 2995674
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 122697,
+        "captureFisheriesTonnes": 2741650
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 123884,
+        "captureFisheriesTonnes": 2585660
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 132578,
+        "captureFisheriesTonnes": 2702785
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 114236,
+        "captureFisheriesTonnes": 2495433
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 127299,
+        "captureFisheriesTonnes": 2377789
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 131115,
+        "captureFisheriesTonnes": 2470105
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 116768,
+        "captureFisheriesTonnes": 2478221
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 168681,
+        "captureFisheriesTonnes": 2836550
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 165590,
+        "captureFisheriesTonnes": 2917107
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 173630,
+        "captureFisheriesTonnes": 2810040
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 170320,
+        "captureFisheriesTonnes": 2836981
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 167039,
+        "captureFisheriesTonnes": 2919015
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 218459,
+        "captureFisheriesTonnes": 2876146
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 183907,
+        "captureFisheriesTonnes": 3111419
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 174310,
+        "captureFisheriesTonnes": 3065974
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 158795,
+        "captureFisheriesTonnes": 3502537
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 138990,
+        "captureFisheriesTonnes": 3609656
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 168365,
+        "captureFisheriesTonnes": 3727627
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 230111,
+        "captureFisheriesTonnes": 3725240
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 261725,
+        "captureFisheriesTonnes": 3977879
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 268483,
+        "captureFisheriesTonnes": 4186687
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 326453,
+        "captureFisheriesTonnes": 4763710
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 323573,
+        "captureFisheriesTonnes": 4744127.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 372191,
+        "captureFisheriesTonnes": 4910476
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 383259,
+        "captureFisheriesTonnes": 5745394
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 357657,
+        "captureFisheriesTonnes": 5754885
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 369252,
+        "captureFisheriesTonnes": 5579687.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 315727,
+        "captureFisheriesTonnes": 5781091.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 363083,
+        "captureFisheriesTonnes": 5373133
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 413844,
+        "captureFisheriesTonnes": 5473939.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 416913,
+        "captureFisheriesTonnes": 5817721.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 391412,
+        "captureFisheriesTonnes": 5846727.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 413454,
+        "captureFisheriesTonnes": 5414226
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 393346,
+        "captureFisheriesTonnes": 5268586
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 438356,
+        "captureFisheriesTonnes": 5385731
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 445119,
+        "captureFisheriesTonnes": 5059144
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 479212,
+        "captureFisheriesTonnes": 5205206
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 456830,
+        "captureFisheriesTonnes": 5041558
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 480362,
+        "captureFisheriesTonnes": 5275155
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 498899,
+        "captureFisheriesTonnes": 5326987
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 545971,
+        "captureFisheriesTonnes": 5345396
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 607570,
+        "captureFisheriesTonnes": 5363263
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 513920,
+        "captureFisheriesTonnes": 5320894
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 519967,
+        "captureFisheriesTonnes": 5311208
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 526045,
+        "captureFisheriesTonnes": 5189908
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 501326,
+        "captureFisheriesTonnes": 4606530
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 481224,
+        "captureFisheriesTonnes": 4527104
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 496799,
+        "captureFisheriesTonnes": 4767237
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 397392,
+        "captureFisheriesTonnes": 5446026
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 420486,
+        "captureFisheriesTonnes": 5403229
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 429111,
+        "captureFisheriesTonnes": 5533945
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 421289,
+        "captureFisheriesTonnes": 5423572
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 426111,
+        "captureFisheriesTonnes": 5420928
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 444793,
+        "captureFisheriesTonnes": 5396365
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 439801,
+        "captureFisheriesTonnes": 5488206
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 471429.84,
+        "captureFisheriesTonnes": 5393878
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 496152.84,
+        "captureFisheriesTonnes": 5311534
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 448619.6,
+        "captureFisheriesTonnes": 4690973
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 461818.12,
+        "captureFisheriesTonnes": 4725316
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 479089.94,
+        "captureFisheriesTonnes": 4701380.5
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 502795.1,
+        "captureFisheriesTonnes": 4649807
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 467617.1,
+        "captureFisheriesTonnes": 4213780
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 37660,
+        "captureFisheriesTonnes": 435500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 40320,
+        "captureFisheriesTonnes": 433800
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 43040,
+        "captureFisheriesTonnes": 501940
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 45750,
+        "captureFisheriesTonnes": 584190
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 48540,
+        "captureFisheriesTonnes": 599970
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 51330,
+        "captureFisheriesTonnes": 625260
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 54130,
+        "captureFisheriesTonnes": 628040
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 56850,
+        "captureFisheriesTonnes": 655610
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 59580,
+        "captureFisheriesTonnes": 652270
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 62440,
+        "captureFisheriesTonnes": 703310
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 65350,
+        "captureFisheriesTonnes": 552650
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 68360,
+        "captureFisheriesTonnes": 619940
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 71230,
+        "captureFisheriesTonnes": 707270
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 74250,
+        "captureFisheriesTonnes": 740050
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 77220,
+        "captureFisheriesTonnes": 495580
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 80390,
+        "captureFisheriesTonnes": 466410
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 83580,
+        "captureFisheriesTonnes": 527220
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 87020,
+        "captureFisheriesTonnes": 501780
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 90760,
+        "captureFisheriesTonnes": 493240
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 94690,
+        "captureFisheriesTonnes": 506310
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 99160,
+        "captureFisheriesTonnes": 460500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 103810,
+        "captureFisheriesTonnes": 494056
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 108770,
+        "captureFisheriesTonnes": 553438
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 113920,
+        "captureFisheriesTonnes": 644218
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 119000,
+        "captureFisheriesTonnes": 658308
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 129500,
+        "captureFisheriesTonnes": 680010
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 127449,
+        "captureFisheriesTonnes": 702873
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 141747,
+        "captureFisheriesTonnes": 727253
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 154317,
+        "captureFisheriesTonnes": 730716
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 164917,
+        "captureFisheriesTonnes": 790022
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 162076,
+        "captureFisheriesTonnes": 779151
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 168104,
+        "captureFisheriesTonnes": 831070
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 172899,
+        "captureFisheriesTonnes": 868107
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 188061,
+        "captureFisheriesTonnes": 932143
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 344084,
+        "captureFisheriesTonnes": 1025909
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 389069,
+        "captureFisheriesTonnes": 1084939
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 308288,
+        "captureFisheriesTonnes": 1223644
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 332378,
+        "captureFisheriesTonnes": 1276325
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 353920,
+        "captureFisheriesTonnes": 1293954
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 413468,
+        "captureFisheriesTonnes": 1483700
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 513517,
+        "captureFisheriesTonnes": 1629612
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 603098,
+        "captureFisheriesTonnes": 1724758
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 718041,
+        "captureFisheriesTonnes": 1802598
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 952502,
+        "captureFisheriesTonnes": 1856005
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 1213617,
+        "captureFisheriesTonnes": 1940865
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 1452300,
+        "captureFisheriesTonnes": 1991276
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 1672727,
+        "captureFisheriesTonnes": 2042725
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 2100400,
+        "captureFisheriesTonnes": 2091690
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 2477450,
+        "captureFisheriesTonnes": 2077762
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 2571080,
+        "captureFisheriesTonnes": 2187883
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 2701317,
+        "captureFisheriesTonnes": 2252996
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 2860990,
+        "captureFisheriesTonnes": 2403770
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 3104501,
+        "captureFisheriesTonnes": 2527288
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 3221095,
+        "captureFisheriesTonnes": 2632907
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 3355234,
+        "captureFisheriesTonnes": 2764042
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 3475449.5,
+        "captureFisheriesTonnes": 2873233
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 3581579,
+        "captureFisheriesTonnes": 3090982
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 3831777.5,
+        "captureFisheriesTonnes": 3332796
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 4192822.5,
+        "captureFisheriesTonnes": 3386291
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 4373747,
+        "captureFisheriesTonnes": 3449730.2
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 4681435,
+        "captureFisheriesTonnes": 3541271.8
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 4750174,
+        "captureFisheriesTonnes": 3556542.2
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 5113494.5,
+        "captureFisheriesTonnes": 3463209.5
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 5399343.5,
+        "captureFisheriesTonnes": 3435922
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 5646605.5,
+        "captureFisheriesTonnes": 3433838.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1960,
+      "values": {
+        "aquacultureTonnes": 2085015,
+        "captureFisheriesTonnes": 32131992
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1961,
+      "values": {
+        "aquacultureTonnes": 2004476,
+        "captureFisheriesTonnes": 35787780
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1962,
+      "values": {
+        "aquacultureTonnes": 2076555,
+        "captureFisheriesTonnes": 38884012
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1963,
+      "values": {
+        "aquacultureTonnes": 2325843,
+        "captureFisheriesTonnes": 39453556
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1964,
+      "values": {
+        "aquacultureTonnes": 2515031,
+        "captureFisheriesTonnes": 43647444
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1965,
+      "values": {
+        "aquacultureTonnes": 2717686,
+        "captureFisheriesTonnes": 43907276
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1966,
+      "values": {
+        "aquacultureTonnes": 2940186,
+        "captureFisheriesTonnes": 47701700
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1967,
+      "values": {
+        "aquacultureTonnes": 3066812,
+        "captureFisheriesTonnes": 50740304
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1968,
+      "values": {
+        "aquacultureTonnes": 3248070,
+        "captureFisheriesTonnes": 53540430
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1969,
+      "values": {
+        "aquacultureTonnes": 3423812,
+        "captureFisheriesTonnes": 51702170
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1970,
+      "values": {
+        "aquacultureTonnes": 3685853,
+        "captureFisheriesTonnes": 56829524
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1971,
+      "values": {
+        "aquacultureTonnes": 4134561,
+        "captureFisheriesTonnes": 56860628
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1972,
+      "values": {
+        "aquacultureTonnes": 4516974,
+        "captureFisheriesTonnes": 51915950
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1973,
+      "values": {
+        "aquacultureTonnes": 4691108,
+        "captureFisheriesTonnes": 51652740
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1974,
+      "values": {
+        "aquacultureTonnes": 5134186,
+        "captureFisheriesTonnes": 54538892
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1975,
+      "values": {
+        "aquacultureTonnes": 5416928,
+        "captureFisheriesTonnes": 53150828
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1976,
+      "values": {
+        "aquacultureTonnes": 5590807,
+        "captureFisheriesTonnes": 56417150
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1977,
+      "values": {
+        "aquacultureTonnes": 6590829.5,
+        "captureFisheriesTonnes": 55925470
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1978,
+      "values": {
+        "aquacultureTonnes": 6970455,
+        "captureFisheriesTonnes": 58254544
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1979,
+      "values": {
+        "aquacultureTonnes": 7067179,
+        "captureFisheriesTonnes": 58803900
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1980,
+      "values": {
+        "aquacultureTonnes": 7730254,
+        "captureFisheriesTonnes": 58790596
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1981,
+      "values": {
+        "aquacultureTonnes": 8109043,
+        "captureFisheriesTonnes": 60993836
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1982,
+      "values": {
+        "aquacultureTonnes": 8507328,
+        "captureFisheriesTonnes": 62548124
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1983,
+      "values": {
+        "aquacultureTonnes": 9391644,
+        "captureFisheriesTonnes": 62377504
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1984,
+      "values": {
+        "aquacultureTonnes": 10505048,
+        "captureFisheriesTonnes": 67450980
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1985,
+      "values": {
+        "aquacultureTonnes": 11629548,
+        "captureFisheriesTonnes": 69188170
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1986,
+      "values": {
+        "aquacultureTonnes": 12787406,
+        "captureFisheriesTonnes": 73918270
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1987,
+      "values": {
+        "aquacultureTonnes": 14032215,
+        "captureFisheriesTonnes": 74910104
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1988,
+      "values": {
+        "aquacultureTonnes": 15729621,
+        "captureFisheriesTonnes": 78364950
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1989,
+      "values": {
+        "aquacultureTonnes": 16752315,
+        "captureFisheriesTonnes": 79101660
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "aquacultureTonnes": 16987306,
+        "captureFisheriesTonnes": 76369976
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "aquacultureTonnes": 18772302,
+        "captureFisheriesTonnes": 76172500
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "aquacultureTonnes": 22193784,
+        "captureFisheriesTonnes": 87134900
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "aquacultureTonnes": 25673364,
+        "captureFisheriesTonnes": 88788150
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "aquacultureTonnes": 29036674,
+        "captureFisheriesTonnes": 94478380
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "aquacultureTonnes": 32476798,
+        "captureFisheriesTonnes": 94797920
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "aquacultureTonnes": 35217270,
+        "captureFisheriesTonnes": 96440610
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "aquacultureTonnes": 35697140,
+        "captureFisheriesTonnes": 95719990
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "aquacultureTonnes": 37792604,
+        "captureFisheriesTonnes": 88250610
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "aquacultureTonnes": 41078316,
+        "captureFisheriesTonnes": 94358590
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "aquacultureTonnes": 43082040,
+        "captureFisheriesTonnes": 96170990
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "aquacultureTonnes": 45575764,
+        "captureFisheriesTonnes": 93409860
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "aquacultureTonnes": 48676410,
+        "captureFisheriesTonnes": 93786010
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "aquacultureTonnes": 51576280,
+        "captureFisheriesTonnes": 91084184
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "aquacultureTonnes": 55860484,
+        "captureFisheriesTonnes": 95878960
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "aquacultureTonnes": 59249450,
+        "captureFisheriesTonnes": 95594660
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "aquacultureTonnes": 63041730,
+        "captureFisheriesTonnes": 93672350
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "aquacultureTonnes": 66401988,
+        "captureFisheriesTonnes": 93503700
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "aquacultureTonnes": 70316370,
+        "captureFisheriesTonnes": 92325810
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "aquacultureTonnes": 73874290,
+        "captureFisheriesTonnes": 91445940
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "aquacultureTonnes": 78085690,
+        "captureFisheriesTonnes": 89688936
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "aquacultureTonnes": 81708560,
+        "captureFisheriesTonnes": 94143390
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "aquacultureTonnes": 88208840,
+        "captureFisheriesTonnes": 91395940
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "aquacultureTonnes": 95019950,
+        "captureFisheriesTonnes": 93116010
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "aquacultureTonnes": 99653384,
+        "captureFisheriesTonnes": 93466630
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "aquacultureTonnes": 103948690,
+        "captureFisheriesTonnes": 94357560
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "aquacultureTonnes": 108227256,
+        "captureFisheriesTonnes": 92195576
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "aquacultureTonnes": 112321896,
+        "captureFisheriesTonnes": 95664400
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "aquacultureTonnes": 116022424,
+        "captureFisheriesTonnes": 98740430
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "aquacultureTonnes": 119741384,
+        "captureFisheriesTonnes": 94910376
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "aquacultureTonnes": 122834270,
+        "captureFisheriesTonnes": 91609570
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "aquacultureTonnes": 126511130,
+        "captureFisheriesTonnes": 93590260
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "aquacultureTonnes": 131161340,
+        "captureFisheriesTonnes": 93221970
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "aquacultureTonnes": 136356900,
+        "captureFisheriesTonnes": 92981260
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "aquacultureTonnes": 141408370,
+        "captureFisheriesTonnes": 94403130
+      }
+    }
+  ]
+}

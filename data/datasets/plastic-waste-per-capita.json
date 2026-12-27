@@ -1,0 +1,157 @@
+{
+  "id": "plastic-waste-per-capita",
+  "title": "Per Capita Plastic Waste Generation",
+  "description": "Daily plastic waste generated per person (kg/day) across major high- and middle-income economies.",
+  "category": "plastics",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/plastic-waste-per-capita",
+    "dataUrl": "https://ourworldindata.org/grapher/plastic-waste-per-capita.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/plastic-waste-per-capita.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Jambeck et al. (2015)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:11.082Z",
+    "sourceLastUpdated": "2017-11-22"
+  },
+  "yearRange": {
+    "min": 2010,
+    "max": 2010
+  },
+  "entities": [
+    "Australia",
+    "Brazil",
+    "Canada",
+    "China",
+    "France",
+    "Germany",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Nigeria",
+    "Philippines",
+    "South Africa",
+    "United Kingdom",
+    "United States"
+  ],
+  "series": [
+    {
+      "key": "plasticWasteKgPerDay",
+      "label": "Per capita plastic waste",
+      "unit": "kg/person/day"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.112
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.165
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.093
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.121
+      }
+    },
+    {
+      "entity": "France",
+      "code": "FRA",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.192
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.485
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.01
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.057
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.171
+      }
+    },
+    {
+      "entity": "Nigeria",
+      "code": "NGA",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.103
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.075
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.24
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.215
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "plasticWasteKgPerDay": 0.335
+      }
+    }
+  ]
+}

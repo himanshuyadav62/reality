@@ -1,0 +1,153 @@
+{
+  "slug": "ai-and-cloud-data-centers",
+  "title": "AI Prompts & Cloud Data Centers",
+  "everydayObject": "An instant AI chat query, cloud photo backup, or 4K video stream",
+  "category": "tech",
+  "tags": ["ai", "data-centers", "electricity", "fossil-fuels"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Weightless, invisible intelligence in 'the cloud'",
+    "summary": "Cloud apps and generative AI interfaces feel instantaneous and immaterial—like clean software floating effortlessly in the air with no physical footprint.",
+    "commonPerceptions": [
+      "Digital services and AI prompts use negligible real-world electricity.",
+      "Big tech 'renewable matching' claims mean data centers already run 24/7 on zero-carbon power.",
+      "Compute growth is automatically offset by chip efficiency gains."
+    ]
+  },
+  "reality": {
+    "headline": "Massive physical warehouses pulling an ever-larger slice of fossil-heavy power grids",
+    "summary": "Behind every cloud request sits hyperscale server warehouses drawing continuous megawatts of power and cooling water—expanding so rapidly in AI hubs that data centers now consume nearly 5% of all US electricity on grids still majority-powered by fossil fuels.",
+    "keyFacts": [
+      {
+        "statement": "Data centers' share of total US electricity demand nearly doubled in five years, surging from 2.64% in 2020 to 4.94% in 2025—while global data center share rose from 1.01% to 1.53%.",
+        "citationId": "owid-iea-datacenters"
+      },
+      {
+        "statement": "Despite rapid renewable growth, fossil fuels still generated 57.4% of global electricity (18,234 TWh), 57.0% of US electricity, and 58.3% of China's electricity in 2025.",
+        "citationId": "owid-ember-electricity"
+      },
+      {
+        "statement": "High-density AI server racks require continuous cooling—frequently drawing millions of liters of local freshwater per facility and delaying coal or gas plant retirements near hyperscale hubs.",
+        "citationId": "owid-iea-datacenters"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "us-datacenter-electricity-2025",
+      "label": "US electricity used by data centers (2025)",
+      "value": "4.94%",
+      "unit": "of national demand",
+      "context": "Nearly doubled from 2.64% in 2020—equivalent to almost 1 in every 20 kilowatt-hours nationwide.",
+      "citationId": "owid-iea-datacenters",
+      "datasetId": "data-centers-electricity-share"
+    },
+    {
+      "id": "global-datacenter-electricity-2025",
+      "label": "Global electricity used by data centers (2025)",
+      "value": "1.53%",
+      "unit": "of world demand",
+      "context": "Up over 50% from 1.01% in 2020 as hyperscale cloud and AI training/inference accelerated.",
+      "citationId": "owid-iea-datacenters",
+      "datasetId": "data-centers-electricity-share"
+    },
+    {
+      "id": "global-fossil-electricity-2025",
+      "label": "Global electricity from fossil fuels (2025)",
+      "value": "57.4%",
+      "unit": "of total generation",
+      "context": "18,234 TWh from coal, gas, and oil vs. 10,726 TWh from renewables and 2,812 TWh from nuclear.",
+      "citationId": "owid-ember-electricity",
+      "datasetId": "electricity-generation-mix"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "GPU Fabrication & Hardware Manufacturing",
+      "locationHint": "Semiconductor foundries & mineral supply chains",
+      "whatHappens": "Specialized AI accelerators, memory chips, and server racks are manufactured from ultra-pure silicon and critical minerals.",
+      "hiddenCost": "High embodied carbon, intensive cleanroom water/energy use, and short 3–5 year hyperscale server replacement cycles.",
+      "citationId": "owid-iea-datacenters"
+    },
+    {
+      "order": 2,
+      "stage": "Hyperscale Grid Draw & Evaporative Cooling",
+      "locationHint": "Regional data-center clusters (Northern Virginia, Ireland, China, etc.)",
+      "whatHappens": "Tens of thousands of GPUs run 24/7 for model training, inference, and cloud storage, dumping constant heat into cooling towers.",
+      "hiddenCost": "Strains local electrical grids, pushes utilities to extend gas/coal plants, and draws substantial freshwater in water-stressed regions.",
+      "citationId": "owid-ember-electricity"
+    },
+    {
+      "order": 3,
+      "stage": "Frictionless Consumer Cloud & AI Use",
+      "locationHint": "Phones, browsers & enterprise apps",
+      "whatHappens": "Auto-playing high-bitrate video, redundant cloud backups, and default generative AI queries run invisibly at zero marginal cost to users.",
+      "hiddenCost": "Hidden energy and water costs scale with every unnecessary automated call while rarely appearing on user bills or product labels.",
+      "citationId": "owid-iea-datacenters"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "data-centers-electricity-share",
+      "title": "Rising Share of Electricity Consumed by Data Centers (2020–2025)",
+      "subtitle": "Percentage of total electricity demand drawn by data centers across major IEA regions.",
+      "recommendedChart": "line",
+      "defaultEntities": [
+        "United States",
+        "North America (IEA)",
+        "Europe (IEA)",
+        "World",
+        "China"
+      ],
+      "seriesKeys": ["dataCenterSharePct"]
+    },
+    {
+      "datasetId": "electricity-generation-mix",
+      "title": "What Still Powers Global & US Electricity Grids (1985–2025)",
+      "subtitle": "Annual electricity generation in TWh comparing fossil fuels, renewables, and nuclear power.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World", "United States", "China", "European Union (27)"],
+      "seriesKeys": ["fossilTwh", "renewablesTwh", "nuclearTwh"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Use right-sized models and trim passive cloud/streaming bloat",
+      "description": "Avoid running frontier reasoning models for simple lookups, clean up unused cloud archives, and cap background video streaming resolutions.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Demand 24/7 hourly clean-energy matching and public water/energy disclosure",
+      "description": "Support policies requiring hyperscale operators to disclose facility-level electricity, emissions, and water use and fund genuinely additional grid-scale clean power.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-iea-datacenters",
+      "title": "Share of total electricity demand coming from data centers (2020–2025)",
+      "publisher": "International Energy Agency (IEA) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-ember-electricity",
+      "title": "Electricity generation from fossil fuels, nuclear and renewables (1985–2025)",
+      "publisher": "Ember & Energy Institute via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/elec-fossil-nuclear-renewables",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

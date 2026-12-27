@@ -1,0 +1,157 @@
+{
+  "slug": "palm-oil-and-deforestation",
+  "title": "Hidden Palm Oil in Everyday Goods",
+  "everydayObject": "Packaged cookies, instant noodles, shampoo, soap, or lipstick",
+  "category": "food",
+  "tags": ["palm-oil", "deforestation", "biodiversity", "packaged-goods"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Invisible, versatile smoothness in half the supermarket",
+    "summary": "Listed under dozens of technical names like 'vegetable oil' or 'sodium lauryl sulfate', palm oil quietly gives snacks their crunch and soaps their lather without most shoppers ever noticing.",
+    "commonPerceptions": [
+      "Palm oil is only found in cooking oil bottles, not in everyday snacks or toiletries.",
+      "Swapping palm oil blindly for any other vegetable oil automatically prevents deforestation.",
+      "Tropical deforestation from palm oil is an unsolvable trend that never responds to policy."
+    ]
+  },
+  "reality": {
+    "headline": "54-fold industrial expansion that cleared over 10 million hectares of tropical forest—yet proves accountability can work",
+    "summary": "Palm oil is the world's highest-yielding vegetable oil per hectare, but its explosive expansion across Indonesia and Malaysia replaced vast carbon-rich peatlands and endangered orangutan habitats—making verified deforestation-free sourcing essential rather than blind substitution.",
+    "keyFacts": [
+      {
+        "statement": "Global palm oil production surged 54-fold from 1.48 million tonnes in 1961 to 79.6 million tonnes in 2023.",
+        "citationId": "owid-palm-oil"
+      },
+      {
+        "statement": "Just two nations—Indonesia (47.1M tonnes, 59.2%) and Malaysia (18.6M tonnes, 23.3%)—produced 82.5% of the world's palm oil in 2023.",
+        "citationId": "owid-palm-oil"
+      },
+      {
+        "statement": "Palm oil drove 10.78 million hectares of cumulative tropical deforestation from 2001 to 2023—yet annual palm-oil forest loss fell sharply to 147,967 hectares in 2023 following forest moratoria and zero-deforestation commitments.",
+        "citationId": "owid-deforestation"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "global-palm-oil-2023",
+      "label": "Global palm oil produced (2023)",
+      "value": "79.6M",
+      "unit": "tonnes / year",
+      "context": "A 54-fold expansion since 1961 (1.48M tonnes) to supply processed foods, cosmetics, and biofuels.",
+      "citationId": "owid-palm-oil",
+      "datasetId": "palm-oil-production"
+    },
+    {
+      "id": "indonesia-malaysia-palm-share",
+      "label": "Share from Indonesia & Malaysia (2023)",
+      "value": "82.5%",
+      "unit": "of world supply",
+      "context": "65.6 million tonnes concentrated in two biodiversity-rich tropical archipelagos.",
+      "citationId": "owid-palm-oil",
+      "datasetId": "palm-oil-production"
+    },
+    {
+      "id": "palm-deforestation-cumulative",
+      "label": "Palm-oil deforestation (2001–2023)",
+      "value": "10.8M",
+      "unit": "hectares lost",
+      "context": "Third-largest agricultural deforestation driver globally after beef (52.1M ha) and forestry (15.9M ha), though down markedly in recent years.",
+      "citationId": "owid-deforestation",
+      "datasetId": "deforestation-by-commodity"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Peatland Drainage & Plantation Expansion",
+      "locationHint": "Sumatra, Borneo (Indonesia & Malaysia), Latin America",
+      "whatHappens": "Tropical rainforests and carbon-dense peat swamps are cleared and drained to plant monoculture oil-palm estates.",
+      "hiddenCost": "Draining peatlands releases massive carbon stores, causes severe regional haze fires, and displaces endangered wildlife like orangutans and Sumatran tigers.",
+      "citationId": "owid-deforestation"
+    },
+    {
+      "order": 2,
+      "stage": "Fruit Harvesting, Milling & Refining",
+      "locationHint": "Estate mills & port refineries",
+      "whatHappens": "Fresh fruit bunches are harvested year-round, pressed into crude palm oil, and refined into dozens of chemical derivatives.",
+      "hiddenCost": "Opaque third-party mill sourcing and labor vulnerabilities among plantation workers often escape downstream brand audits.",
+      "citationId": "owid-palm-oil"
+    },
+    {
+      "order": 3,
+      "stage": "Disguised Formulation in Consumer Goods",
+      "locationHint": "Global food, cosmetics & biofuel brands",
+      "whatHappens": "Refined fractions are blended into ultra-processed snacks, detergents, cosmetics, and biodiesel under hundreds of ingredient aliases.",
+      "hiddenCost": "Consumers unknowingly buy palm-derived ingredients daily without visibility into whether they came from cleared forest or existing farmland.",
+      "citationId": "owid-food-ghg"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "palm-oil-production",
+      "title": "Explosion of Global Palm Oil Production (1961–2023)",
+      "subtitle": "Annual production in tonnes shows overwhelming concentration in Indonesia and Malaysia.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World", "Indonesia", "Malaysia", "Thailand", "Colombia"],
+      "seriesKeys": ["palmOilTonnes"]
+    },
+    {
+      "datasetId": "deforestation-by-commodity",
+      "title": "Global Commodity-Driven Deforestation Trends (2001–2023)",
+      "subtitle": "Comparing palm oil against beef, soy, forestry, and cocoa/coffee—showing both historical damage and recent declines after moratoria.",
+      "recommendedChart": "line",
+      "defaultEntities": ["World", "Indonesia", "Malaysia", "Brazil"],
+      "seriesKeys": ["beef", "forestry", "palmOil", "soy", "cocoaAndCoffee"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Cut ultra-processed packaged goods and choose verified deforestation-free palm oil",
+      "description": "Because oil palm yields far more oil per hectare than soy or coconut, reducing overall processed-oil demand and demanding strict segregated zero-deforestation certification beats blindly switching to lower-yield oils.",
+      "impactLevel": "individual",
+      "learnMoreUrl": "https://ourworldindata.org/palm-oil"
+    },
+    {
+      "title": "Support peatland moratoria and satellite-verified supply-chain laws",
+      "description": "Indonesia's sharp drop in palm-oil deforestation proves that strong forest moratoria combined with satellite monitoring and import accountability deliver measurable results.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/drivers-deforestation-commodity"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-palm-oil",
+      "title": "Palm oil production (1961–2023)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/palm-oil-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-deforestation",
+      "title": "Drivers of deforestation by commodity (2001–2023)",
+      "publisher": "Singh & Persson (2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/drivers-deforestation-commodity",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-food-ghg",
+      "title": "Food: greenhouse gas emissions across the supply chain",
+      "publisher": "Poore & Nemecek (2018), Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

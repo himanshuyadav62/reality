@@ -1,0 +1,185 @@
+{
+  "slug": "fast-fashion-clothing",
+  "title": "Fast-Fashion Clothing",
+  "everydayObject": "A trendy $10 shirt or ultra-cheap seasonal outfit",
+  "category": "fashion",
+  "tags": ["fast-fashion", "labor-rights", "synthetic-fibers", "supply-chain"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "mild",
+    "label": "Discusses labor exploitation and child labor in global agricultural and textile supply chains.",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Affordable, constantly refreshed personal style",
+    "summary": "Online storefronts and shopping malls turn clothing into a low-cost impulse purchase with weekly trend drops and effortless one-click shipping.",
+    "commonPerceptions": [
+      "Low clothing prices come mainly from efficient modern automation.",
+      "Most everyday garments are made from natural, biodegradable fibers.",
+      "Major global brands know and audit every farm and factory making their clothes."
+    ]
+  },
+  "reality": {
+    "headline": "Fossil-fuel plastics and opaque, low-wage global supply chains",
+    "summary": "Ultra-cheap clothing relies heavily on surging synthetic plastic fibers (like polyester) and multi-tier global supply chains where raw-material farming and garment assembly carry documented risks of poverty wages and child labor.",
+    "keyFacts": [
+      {
+        "statement": "Global plastic used in the textile sector nearly quadrupled from 11.6 million tonnes in 1990 to 43.9 million tonnes in 2019, turning fast fashion into a major driver of fossil-fuel polymer demand and microplastic shedding.",
+        "citationId": "owid-plastic-sector"
+      },
+      {
+        "statement": "Worldwide in 2024, 7.8% of children aged 5–17 were in child labor (19.8% across Africa), with 60.6% working in agriculture—where raw commodities like cotton are harvested—and 12.7% in industry.",
+        "citationId": "owid-child-labor-sector"
+      },
+      {
+        "statement": "Fashion Revolution's Fashion Transparency Index shows that most of the world's 250 largest apparel brands still disclose limited evidence of living wages or full traceability down to raw-material suppliers.",
+        "citationId": "fashion-transparency-index"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "textile-plastics-2019",
+      "label": "Plastic used in textiles (2019)",
+      "value": "43.9M",
+      "unit": "tonnes / year",
+      "context": "Up 277% from 11.6 million tonnes in 1990 as fast fashion shifted overwhelmingly to synthetic fibers like polyester.",
+      "citationId": "owid-plastic-sector",
+      "datasetId": "plastic-use-by-sector"
+    },
+    {
+      "id": "global-child-labor-2024",
+      "label": "Children in child labor globally (2024)",
+      "value": "7.8%",
+      "unit": "of ages 5–17",
+      "context": "ILO & UNICEF global estimate; prevalence reaches 19.8% in Africa.",
+      "citationId": "owid-child-labor-prevalence",
+      "datasetId": "child-labor-prevalence"
+    },
+    {
+      "id": "child-labor-agriculture-share",
+      "label": "Child labor in agriculture (2024)",
+      "value": "60.6%",
+      "unit": "of all child labor",
+      "context": "Upstream raw materials—including cotton, cocoa, and other crops—remain the largest concentration of child labor worldwide.",
+      "citationId": "owid-child-labor-sector",
+      "datasetId": "child-labor-by-sector"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Fiber Production (Petrochemicals & Cotton)",
+      "locationHint": "Oil refineries & major cotton-growing regions",
+      "whatHappens": "Crude oil is refined into polyester resin, or cotton is cultivated at massive scale using heavy irrigation and pesticides.",
+      "hiddenCost": "Synthetic fibers lock in fossil-fuel emissions and microplastic pollution; cotton harvesting in several regions remains linked to child or forced labor.",
+      "citationId": "owid-plastic-sector"
+    },
+    {
+      "order": 2,
+      "stage": "Spinning, Dyeing & Textile Mills",
+      "locationHint": "South & Southeast Asia, East Asia",
+      "whatHappens": "Fibers are spun into yarn, woven into fabric, and chemically dyed to match rapid seasonal color trends.",
+      "hiddenCost": "Untreated dye wastewater contaminates local waterways while lower-tier mills often escape brand-level audits.",
+      "citationId": "fashion-transparency-index"
+    },
+    {
+      "order": 3,
+      "stage": "Cut-and-Sew Garment Assembly",
+      "locationHint": "Subcontracted garment factories worldwide",
+      "whatHappens": "Workers sew garments under tight turnaround deadlines and razor-thin unit margins dictated by retail buyers.",
+      "hiddenCost": "Long overtime hours, downward wage pressure, and weak collective bargaining protections.",
+      "citationId": "fashion-transparency-index"
+    },
+    {
+      "order": 4,
+      "stage": "Short Lifespan & Global Textile Dumping",
+      "locationHint": "Consumer closets to landfills & export markets",
+      "whatHappens": "Low-durability garments are worn only a handful of times before being discarded or donated.",
+      "hiddenCost": "Synthetic garments do not biodegrade, overwhelming landfills and secondhand export destinations.",
+      "citationId": "owid-plastic-sector"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "plastic-use-by-sector",
+      "title": "Growth of Synthetic Plastics in Textiles vs. Other Sectors (1990–2019)",
+      "subtitle": "Annual global plastic consumption in tonnes shows textiles becoming one of the fastest-growing polymer sectors.",
+      "recommendedChart": "line",
+      "defaultEntities": ["World"],
+      "seriesKeys": ["textiles", "packaging", "consumerProducts", "electronics"]
+    },
+    {
+      "datasetId": "child-labor-by-sector",
+      "title": "Where Child Labor Occurs by Economic Sector (2024)",
+      "subtitle": "Regional breakdown across agriculture (raw fibers/crops), industry (manufacturing/mining), and services.",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": [
+        "World",
+        "Sub-Saharan Africa (UN SDG)",
+        "Central and Southern Asia (UN SDG)",
+        "Eastern and South-Eastern Asia (UN SDG)"
+      ],
+      "seriesKeys": ["agriculture", "industry", "services"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Buy fewer, longer-lasting garments and repair what you own",
+      "description": "Extending a garment's active lifespan is one of the highest-leverage ways to cut both synthetic waste and factory churn.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Check brand transparency before buying",
+      "description": "Use open accountability trackers like the Fashion Transparency Index and Open Supply Hub to favor brands publishing full supplier lists and wage commitments.",
+      "impactLevel": "community",
+      "learnMoreUrl": "https://www.fashionrevolution.org/fashion-transparency-index/"
+    },
+    {
+      "title": "Support mandatory supply-chain due diligence laws",
+      "description": "Back legislation requiring apparel companies to legally verify human rights and environmental compliance across all tiers of their supply chain.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://info.opensupplyhub.org/social-and-labor"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-plastic-sector",
+      "title": "Global plastic production and use by sector (1990–2019)",
+      "publisher": "OECD Global Plastics Outlook via Our World in Data",
+      "year": 2023,
+      "url": "https://ourworldindata.org/grapher/plastic-production-by-sector",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-child-labor-prevalence",
+      "title": "Share of children in child labor (2000–2024)",
+      "publisher": "International Labour Organization (ILO) & UNICEF via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/share-of-children-in-child-labor",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-child-labor-sector",
+      "title": "Distribution of child labor by economic sector (2024)",
+      "publisher": "International Labour Organization (ILO) & UNICEF via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/distribution-of-child-labor-by-economic-sector",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "fashion-transparency-index",
+      "title": "Fashion Transparency Index (Open Underlying Data on Wikirate)",
+      "publisher": "Fashion Revolution & Wikirate",
+      "year": 2023,
+      "url": "https://www.fashionrevolution.org/fashion-transparency-index/",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "chocolate-cocoa-supply-chain",
+  "title": "Everyday Chocolate & Cocoa",
+  "everydayObject": "A supermarket chocolate bar, cocoa snack, or holiday candy",
+  "category": "food",
+  "tags": ["chocolate", "cocoa", "deforestation", "child-labor"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "mild",
+    "label": "Discusses child labor risks in West African cocoa farming and tropical forest destruction.",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "An affordable, joyful everyday treat",
+    "summary": "Glossy wrappers and festive marketing associate chocolate with luxury, comfort, and celebration—available at every checkout aisle for a few dollars.",
+    "commonPerceptions": [
+      "Plant-based treats like dark chocolate automatically have a low climate footprint.",
+      "Major confectionery brands guarantee their cocoa is free from child labor and deforestation.",
+      "Cocoa farmers earn a steady share of the multi-billion-dollar retail chocolate industry."
+    ]
+  },
+  "reality": {
+    "headline": "One of the highest-emission foods on Earth, tied to tropical forest loss and farmer poverty",
+    "summary": "Nearly half of the world's cocoa is grown in just two West African countries where low farmgate prices push expansion into protected tropical forests and fuel persistent agricultural child labor.",
+    "keyFacts": [
+      {
+        "statement": "Dark chocolate carries a supply-chain footprint of 46.7 kg CO2eq per kilogram—second only to beef—with 25.8 kg coming from tropical land-use change alone.",
+        "citationId": "owid-food-ghg"
+      },
+      {
+        "statement": "In 2024, Côte d'Ivoire (1.89M tonnes) and Ghana (530,000 tonnes) produced 46.3% of the world's 5.23 million tonnes of cocoa beans.",
+        "citationId": "owid-cocoa-production"
+      },
+      {
+        "statement": "Between 2001 and 2023, cocoa and coffee expansion drove nearly 4.0 million hectares of tropical deforestation worldwide, while child labor remains concentrated in agriculture (60.6% globally; 19.8% overall child labor prevalence across Africa).",
+        "citationId": "owid-deforestation"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "dark-chocolate-ghg",
+      "label": "Dark chocolate carbon footprint",
+      "value": "46.7",
+      "unit": "kg CO2eq per kg",
+      "context": "Second-highest food emissions intensity in global lifecycle assessments, driven overwhelmingly by tropical deforestation (25.8 kg/kg).",
+      "citationId": "owid-food-ghg",
+      "datasetId": "food-emissions-supply-chain"
+    },
+    {
+      "id": "west-africa-cocoa-share",
+      "label": "Global cocoa from Côte d'Ivoire & Ghana (2024)",
+      "value": "46.3%",
+      "unit": "of global output",
+      "context": "2.42 million tonnes out of 5.23 million tonnes globally—concentrating economic vulnerability and land pressure in West Africa.",
+      "citationId": "owid-cocoa-production",
+      "datasetId": "cocoa-bean-production"
+    },
+    {
+      "id": "cocoa-coffee-deforestation-cumulative",
+      "label": "Cocoa & coffee deforestation (2001–2023)",
+      "value": "3.98M",
+      "unit": "hectares lost",
+      "context": "Cumulative tropical forest cleared for cocoa and coffee cultivation since 2001.",
+      "citationId": "owid-deforestation",
+      "datasetId": "deforestation-by-commodity"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Smallholder Cocoa Cultivation & Forest Clearing",
+      "locationHint": "Côte d'Ivoire, Ghana, Indonesia, Ecuador",
+      "whatHappens": "Smallholder families clear land, tend cocoa trees, harvest pods with machetes, and ferment and sun-dry beans.",
+      "hiddenCost": "Chronically low farmgate prices leave many farming households below living-income thresholds, driving encroachment into protected forests and reliance on unpaid child labor.",
+      "citationId": "usdol-sweat-toil"
+    },
+    {
+      "order": 2,
+      "stage": "Local Intermediaries & Bulk Trading",
+      "locationHint": "Regional buying stations & export ports",
+      "whatHappens": "Beans from thousands of farms are aggregated into mixed bulk lots and exported to multinational grinders.",
+      "hiddenCost": "Bulk mixing erases farm-level traceability, allowing deforestation-linked and child-labor-linked cocoa to enter mainstream supply chains.",
+      "citationId": "owid-cocoa-production"
+    },
+    {
+      "order": 3,
+      "stage": "Industrial Grinding, Branding & Retail",
+      "locationHint": "Europe & North America confectionery hubs",
+      "whatHappens": "Cocoa butter and liquor are blended with sugar and dairy into branded bars sold globally.",
+      "hiddenCost": "Multinational brands capture the vast majority of value while upstream farmers bear climate and price shocks.",
+      "citationId": "owid-food-ghg"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "cocoa-bean-production",
+      "title": "Global Cocoa Bean Production & West African Concentration (1961–2024)",
+      "subtitle": "Annual cocoa production in tonnes highlights the dramatic rise of Côte d'Ivoire and Ghana.",
+      "recommendedChart": "line",
+      "defaultEntities": [
+        "World",
+        "Cote d'Ivoire",
+        "Ghana",
+        "Indonesia",
+        "Ecuador"
+      ],
+      "seriesKeys": ["cocoaTonnes"]
+    },
+    {
+      "datasetId": "deforestation-by-commodity",
+      "title": "Cocoa & Coffee Deforestation in Major Tropical Producers (2001–2023)",
+      "subtitle": "Annual forest loss in hectares driven by cocoa and coffee expansion.",
+      "recommendedChart": "bar",
+      "defaultEntities": [
+        "World",
+        "Cote d'Ivoire",
+        "Ghana",
+        "Indonesia",
+        "Peru",
+        "Colombia"
+      ],
+      "seriesKeys": ["cocoaAndCoffee"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Choose traceable, direct-trade chocolate paying verified living incomes",
+      "description": "Favor smaller bean-to-bar or verified open-chain makers that publish farm-level GPS polygons and pay premiums above commodity prices.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Support deforestation-free import regulations and living-income benchmarks",
+      "description": "Back binding supply-chain laws (such as EU Deforestation Regulation traceability rules) that require geolocation proof down to the farm plot.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/drivers-deforestation-commodity"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-food-ghg",
+      "title": "Food: greenhouse gas emissions across the supply chain",
+      "publisher": "Poore & Nemecek (2018), Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-cocoa-production",
+      "title": "Cocoa bean production (1961–2024)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/cocoa-bean-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-deforestation",
+      "title": "Drivers of deforestation by commodity (2001–2023)",
+      "publisher": "Singh & Persson (2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/drivers-deforestation-commodity",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "usdol-sweat-toil",
+      "title": "List of Goods Produced by Child Labor or Forced Labor (Sweat & Toil)",
+      "publisher": "U.S. Department of Labor, Bureau of International Labor Affairs (ILAB)",
+      "year": 2024,
+      "url": "https://developer.dol.gov/others/sweat-and-toil/",
+      "license": "PUBLIC-DOMAIN",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

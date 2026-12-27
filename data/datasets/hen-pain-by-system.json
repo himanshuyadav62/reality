@@ -1,0 +1,82 @@
+{
+  "id": "hen-pain-by-system",
+  "title": "Hours of Pain Endured by an Average Laying Hen by Housing System",
+  "description": "Estimated lifetime hours of annoying, hurtful, disabling, and excruciating pain per hen in battery cages, furnished cages, and cage-free aviaries.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/pain-levels-hen-systems",
+    "dataUrl": "https://ourworldindata.org/grapher/pain-levels-hen-systems.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/pain-levels-hen-systems.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Welfare Footprint (2021)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:06.884Z",
+    "sourceLastUpdated": "2023-08-07"
+  },
+  "yearRange": {
+    "min": 2021,
+    "max": 2021
+  },
+  "entities": [
+    "Battery cages",
+    "Cage-free aviary",
+    "Furnished cages"
+  ],
+  "series": [
+    {
+      "key": "annoying",
+      "label": "Annoying pain",
+      "unit": "hours"
+    },
+    {
+      "key": "hurtful",
+      "label": "Hurtful pain",
+      "unit": "hours"
+    },
+    {
+      "key": "disabling",
+      "label": "Disabling pain",
+      "unit": "hours"
+    },
+    {
+      "key": "excruciating",
+      "label": "Excruciating pain",
+      "unit": "hours"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Battery cages",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "annoying": 420.1,
+        "hurtful": 253.4,
+        "disabling": 27,
+        "excruciating": 0.003
+      }
+    },
+    {
+      "entity": "Cage-free aviary",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "annoying": 129.8,
+        "hurtful": 108.9,
+        "disabling": 9.8,
+        "excruciating": 0.003
+      }
+    },
+    {
+      "entity": "Furnished cages",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "annoying": 383.9,
+        "hurtful": 197,
+        "disabling": 9.7,
+        "excruciating": 0.003
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "environmental-footprint-milks",
+  "title": "Environmental Footprints of Dairy vs. Plant-Based Milks",
+  "description": "Supply-chain comparison of land use, greenhouse gas emissions, freshwater use, and eutrophication per liter of dairy, oat, soy, almond, and rice milk.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/environmental-footprint-milks",
+    "dataUrl": "https://ourworldindata.org/grapher/environmental-footprint-milks.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/environmental-footprint-milks.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Joseph Poore and Thomas Nemecek (2018).",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:08.429Z",
+    "sourceLastUpdated": "2018-01-01"
+  },
+  "yearRange": {
+    "min": 2013,
+    "max": 2013
+  },
+  "entities": [
+    "Almond milk",
+    "Dairy milk",
+    "Oat milk",
+    "Rice milk",
+    "Soy milk"
+  ],
+  "series": [
+    {
+      "key": "landUse",
+      "label": "Land use",
+      "unit": "m²/L"
+    },
+    {
+      "key": "ghgEmissions",
+      "label": "Greenhouse gas emissions",
+      "unit": "kg CO2eq/L"
+    },
+    {
+      "key": "freshwaterUse",
+      "label": "Freshwater use",
+      "unit": "L/L"
+    },
+    {
+      "key": "eutrophication",
+      "label": "Eutrophication",
+      "unit": "g PO4eq/L"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Almond milk",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "landUse": 0.49635932,
+        "ghgEmissions": 0.7020774,
+        "freshwaterUse": 371.45932,
+        "eutrophication": 1.5029078
+      }
+    },
+    {
+      "entity": "Dairy milk",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "landUse": 8.95,
+        "ghgEmissions": 3.15,
+        "freshwaterUse": 628.2,
+        "eutrophication": 10.65
+      }
+    },
+    {
+      "entity": "Oat milk",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "landUse": 0.76,
+        "ghgEmissions": 0.9031262,
+        "freshwaterUse": 48.24,
+        "eutrophication": 1.622563
+      }
+    },
+    {
+      "entity": "Rice milk",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "landUse": 0.336,
+        "ghgEmissions": 1.1816592,
+        "freshwaterUse": 269.808,
+        "eutrophication": 4.6927047
+      }
+    },
+    {
+      "entity": "Soy milk",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "landUse": 0.66,
+        "ghgEmissions": 0.98,
+        "freshwaterUse": 27.8,
+        "eutrophication": 1.06
+      }
+    }
+  ]
+}

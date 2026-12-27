@@ -1,0 +1,170 @@
+{
+  "slug": "smartphone-cobalt-and-ewaste",
+  "title": "Smartphones & Rechargeable Tech",
+  "everydayObject": "A sleek smartphone, laptop, or wireless gadget upgraded every 2–3 years",
+  "category": "tech",
+  "tags": ["electronics", "cobalt-mining", "e-waste", "batteries"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "mild",
+    "label": "Covers hazardous artisanal mining conditions and toxic electronic waste exposure.",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Clean, weightless digital convenience",
+    "summary": "Modern consumer electronics are marketed as spotless glass-and-aluminum minimalism, with annual upgrade cycles framing last year's working phone as obsolete.",
+    "commonPerceptions": [
+      "Digital devices have a tiny physical footprint compared to heavy industry.",
+      "Trade-in and recycling bins recover almost all materials from old electronics.",
+      "Battery minerals are sourced uniformly from automated industrial mines."
+    ]
+  },
+  "reality": {
+    "headline": "Concentrated high-risk mineral extraction on one end, unrecycled toxic waste on the other",
+    "summary": "Every lithium-ion battery relies on critical minerals overwhelmingly concentrated in a single region with documented artisanal mining hazards, while more than three-quarters of discarded electronics globally are never formally recycled.",
+    "keyFacts": [
+      {
+        "statement": "In 2025, the Democratic Republic of Congo produced 187,469 tonnes of cobalt—68.5% of the entire world's 273,641-tonne mined supply.",
+        "citationId": "owid-cobalt"
+      },
+      {
+        "statement": "Field surveys by IPIS and geological mapping by USGS document hundreds of artisanal mining sites across the DRC Copperbelt where informal miners face tunnel collapses, toxic dust, and documented child labor presence.",
+        "citationId": "ipis-drc-mines"
+      },
+      {
+        "statement": "Only 22.3% of global electronic waste was formally recycled in 2022—and just 0.71% in Africa compared to 52.1% in Northern America.",
+        "citationId": "owid-ewaste"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "drc-cobalt-share-2025",
+      "label": "Global cobalt mined in DRC (2025)",
+      "value": "68.5%",
+      "unit": "of world output",
+      "context": "187,469 tonnes out of 273,641 tonnes globally, creating extreme geographic and human-rights concentration.",
+      "citationId": "owid-cobalt",
+      "datasetId": "cobalt-production"
+    },
+    {
+      "id": "global-ewaste-recycled-2022",
+      "label": "Global e-waste formally recycled (2022)",
+      "value": "22.3%",
+      "unit": "of discarded e-waste",
+      "context": "Over 77% of discarded electronics globally are landfilled, burned, or handled informally without toxic-metal recovery.",
+      "citationId": "owid-ewaste",
+      "datasetId": "ewaste-recycling-rate"
+    },
+    {
+      "id": "africa-ewaste-recycled-2022",
+      "label": "Formal e-waste recycling in Africa (2022)",
+      "value": "0.7%",
+      "unit": "of discarded e-waste",
+      "context": "Highlights stark global inequality in safe recycling infrastructure while lower-income regions absorb secondhand electronics.",
+      "citationId": "owid-ewaste",
+      "datasetId": "ewaste-recycling-rate"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Critical Mineral Mining",
+      "locationHint": "DRC Copperbelt & global extraction hubs",
+      "whatHappens": "Cobalt, copper, lithium, and rare-earth ores are excavated via both large-scale industrial pits and hand-dug artisanal shafts.",
+      "hiddenCost": "Hazardous working conditions, child labor risks in informal sites, and heavy-metal contamination of surrounding communities.",
+      "citationId": "ipis-drc-mines"
+    },
+    {
+      "order": 2,
+      "stage": "Refining, Chip Fabrication & Assembly",
+      "locationHint": "East & Southeast Asian refining and electronics hubs",
+      "whatHappens": "Ores are chemically refined, silicon wafers are fabricated in energy- and water-intensive cleanrooms, and components are sealed into devices.",
+      "hiddenCost": "Glue-sealed batteries and proprietary parts deliberately shorten repairability and device lifespans.",
+      "citationId": "owid-cobalt"
+    },
+    {
+      "order": 3,
+      "stage": "Short Upgrade Cycles & End-of-Life Disposal",
+      "locationHint": "Global consumer markets & informal scrap yards",
+      "whatHappens": "Devices are retired after 2–3 years due to degraded batteries, cracked screens, or ended software updates.",
+      "hiddenCost": "More than three-quarters of e-waste misses formal recycling, leaching lead, mercury, and flame retardants while wasting precious metals.",
+      "citationId": "owid-ewaste"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "cobalt-production",
+      "title": "Global Mined Cobalt Production & DRC Concentration (1995–2025)",
+      "subtitle": "Annual mined cobalt in tonnes highlights surging battery demand and overwhelming reliance on the DRC.",
+      "recommendedChart": "line",
+      "defaultEntities": ["World", "Democratic Republic of Congo", "China", "Australia"],
+      "seriesKeys": ["cobaltTonnes"]
+    },
+    {
+      "datasetId": "ewaste-recycling-rate",
+      "title": "Electronic Waste Recycling Rate by Global Region (2010–2022)",
+      "subtitle": "Percentage of discarded electronics formally collected and safely recycled.",
+      "recommendedChart": "bar",
+      "defaultEntities": [
+        "Northern America (UN)",
+        "Europe (UN)",
+        "Oceania (UN)",
+        "World",
+        "Asia (UN)",
+        "Latin America and the Caribbean (UN)",
+        "Africa (UN)"
+      ],
+      "seriesKeys": ["ewasteRecycledPct"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Keep devices longer and replace batteries instead of whole phones",
+      "description": "Extending a smartphone's life from 2 years to 4–5 years cuts its annualized mining and manufacturing footprint roughly in half.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Buy refurbished or modular repairable electronics",
+      "description": "Certified refurbished devices and modular hardware avoid virgin mineral extraction and keep existing components in circulation.",
+      "impactLevel": "community"
+    },
+    {
+      "title": "Support Right-to-Repair and extended software support regulations",
+      "description": "Advocate for laws requiring user-replaceable batteries, spare parts availability, and certified e-waste take-back programs.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/electronic-waste-recycling-rate"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-cobalt",
+      "title": "Cobalt production (1995–2025)",
+      "publisher": "Energy Institute Statistical Review of World Energy via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/cobalt-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-ewaste",
+      "title": "Electronic waste recycling rate (2010–2022)",
+      "publisher": "UN Statistics Division & UNEP via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/electronic-waste-recycling-rate",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "ipis-drc-mines",
+      "title": "Artisanal Mining Open Data in Eastern Democratic Republic of Congo",
+      "publisher": "International Peace Information Service (IPIS)",
+      "year": 2025,
+      "url": "https://ipisresearch.be/home/maps-data/open-data/",
+      "license": "ODbL-1.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

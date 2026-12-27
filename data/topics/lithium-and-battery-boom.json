@@ -1,0 +1,163 @@
+{
+  "slug": "lithium-and-battery-boom",
+  "title": "Lithium & The Battery Boom",
+  "everydayObject": "An electric car battery pack, cordless gadget, or portable power bank",
+  "category": "tech",
+  "tags": ["lithium", "batteries", "mining", "critical-minerals"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Zero-emission green technology",
+    "summary": "Rechargeable batteries and oversized electric SUVs are advertised as clean, consequence-free mobility and portable convenience.",
+    "commonPerceptions": [
+      "Replacing every gas car one-for-one with a massive electric SUV eliminates industrial extraction.",
+      "Battery minerals are abundant everywhere and mined with minimal local ecosystem impact.",
+      "Dead battery packs are already closed-loop recycled at scale."
+    ]
+  },
+  "reality": {
+    "headline": "A 31-fold extraction surge concentrated in fragile deserts and high-risk mining regions",
+    "summary": "Transitioning off fossil fuels is essential, yet scaling battery packs for massive vehicles and disposable gadgets has triggered an unprecedented mining boom—straining arid Andean brine ecosystems, hard-rock mining zones, and DRC cobalt supply chains.",
+    "keyFacts": [
+      {
+        "statement": "Global mined lithium output exploded 31-fold from 9,485 tonnes in 1995 to 292,301 tonnes in 2025.",
+        "citationId": "owid-lithium"
+      },
+      {
+        "statement": "Just three countries—Australia (92,000 t), Chile (63,813 t), and China (62,000 t)—accounted for 74.5% of global lithium extraction in 2025, alongside fast-growing operations in Zimbabwe (28,000 t) and Argentina (23,000 t).",
+        "citationId": "owid-lithium"
+      },
+      {
+        "statement": "Paired with cobalt—68.5% mined in the Democratic Republic of Congo in 2025—and a 22.3% global e-waste recycling rate, oversized batteries magnify mineral demand unless paired with right-sized transit and recycling.",
+        "citationId": "owid-cobalt"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "global-lithium-2025",
+      "label": "Global mined lithium (2025)",
+      "value": "292.3k",
+      "unit": "tonnes / year",
+      "context": "A 31-fold increase from 9,485 tonnes in 1995 as EV and consumer electronics demand surged.",
+      "citationId": "owid-lithium",
+      "datasetId": "lithium-production"
+    },
+    {
+      "id": "top-three-lithium-share-2025",
+      "label": "Lithium from Australia, Chile & China (2025)",
+      "value": "74.5%",
+      "unit": "of global output",
+      "context": "217,813 tonnes concentrated in hard-rock mines and arid South American salt-flat brine basins.",
+      "citationId": "owid-lithium",
+      "datasetId": "lithium-production"
+    },
+    {
+      "id": "global-ewaste-recycled-battery-context",
+      "label": "Global e-waste formally recycled (2022)",
+      "value": "22.3%",
+      "unit": "of discarded e-waste",
+      "context": "Small lithium batteries in vapes, earbuds, and gadgets are overwhelmingly lost to landfills and fires instead of recovered.",
+      "citationId": "owid-ewaste",
+      "datasetId": "ewaste-recycling-rate"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Salt-Flat Brine Pumping & Hard-Rock Mining",
+      "locationHint": "Chile/Argentina Lithium Triangle, Western Australia, Zimbabwe",
+      "whatHappens": "Lithium-rich brine is pumped into vast desert evaporation ponds or spodumene ore is blasted and crushed from open-pit mines.",
+      "hiddenCost": "Brine pumping lowers arid groundwater tables affecting Indigenous communities and fragile wetlands; hard-rock refining is energy- and chemical-intensive.",
+      "citationId": "owid-lithium"
+    },
+    {
+      "order": 2,
+      "stage": "Chemical Refining & Cell Manufacturing",
+      "locationHint": "Concentrated refining & gigafactory hubs",
+      "whatHappens": "Lithium, cobalt, nickel, and graphite are refined into battery-grade cathodes and sealed into cells.",
+      "hiddenCost": "Heavy energy footprints and human-rights exposure in linked cobalt supply chains.",
+      "citationId": "owid-cobalt"
+    },
+    {
+      "order": 3,
+      "stage": "Oversized Packs & Disposable Battery Waste",
+      "locationHint": "Consumer vehicles, earbuds & single-use electronics",
+      "whatHappens": "Large SUV packs consume multiple times the minerals of compact EVs or e-bikes, while tiny glued-in gadget batteries are discarded whole.",
+      "hiddenCost": "Unrecovered lithium cells cause waste-facility fires and force continuous virgin mining instead of circular recovery.",
+      "citationId": "owid-ewaste"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "lithium-production",
+      "title": "Exponential Surge in Global Lithium Extraction (1995–2025)",
+      "subtitle": "Annual mined lithium production in tonnes across the world's top producers.",
+      "recommendedChart": "line",
+      "defaultEntities": [
+        "World",
+        "Australia",
+        "Chile",
+        "China",
+        "Zimbabwe",
+        "Argentina"
+      ],
+      "seriesKeys": ["lithiumTonnes"]
+    },
+    {
+      "datasetId": "cobalt-production",
+      "title": "Parallel Battery Mineral Concentration: Global Cobalt Output (1995–2025)",
+      "subtitle": "Mined cobalt in tonnes shows how battery scale-up concentrates pressure on the DRC.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World", "Democratic Republic of Congo", "China", "Australia"],
+      "seriesKeys": ["cobaltTonnes"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Right-size mobility and avoid disposable battery gadgets",
+      "description": "Public transit, e-bikes, and compact EVs require a fraction of the lithium of heavy electric SUVs; avoid single-use electronics like disposable vapes and non-repairable earbuds.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Support mandatory battery-passport, recycling, and Indigenous consent laws",
+      "description": "Back minimum recycled-mineral quotas (such as EU Battery Regulation targets), cobalt-free LFP chemistries, and binding local water-rights protections at mine sites.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/lithium-production"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-lithium",
+      "title": "Lithium production (1995–2025)",
+      "publisher": "Energy Institute Statistical Review of World Energy (2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/lithium-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-cobalt",
+      "title": "Cobalt production (1995–2025)",
+      "publisher": "Energy Institute Statistical Review of World Energy (2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/cobalt-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-ewaste",
+      "title": "Electronic waste recycling rate (2010–2022)",
+      "publisher": "UN Statistics Division & UNEP via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/electronic-waste-recycling-rate",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

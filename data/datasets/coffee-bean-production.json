@@ -1,0 +1,4905 @@
+{
+  "id": "coffee-bean-production",
+  "title": "Global Green Coffee Production",
+  "description": "Annual green coffee production in tonnes worldwide and across the largest producing countries.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/coffee-bean-production",
+    "dataUrl": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/coffee-bean-production.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Food and Agriculture Organization of the United Nations (2025)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:09.548Z",
+    "sourceLastUpdated": "2026-11-23"
+  },
+  "yearRange": {
+    "min": 1961,
+    "max": 2024
+  },
+  "entities": [
+    "Brazil",
+    "Colombia",
+    "Ethiopia",
+    "Honduras",
+    "India",
+    "Indonesia",
+    "Peru",
+    "Uganda",
+    "Vietnam",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "coffeeTonnes",
+      "label": "Green coffee production",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 2228704
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 2190303
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 1650527
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 1042013
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 2294047
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 1202868
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 1507500
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 1057700
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 1283500
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 754800
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 1551462
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 1495705
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 872897
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 1615309
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 1272298
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 375985
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 975385
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 1267661
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 1332772
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 1061195
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 2032210
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 957931
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 1671588
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 1420281
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 1910646
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 1041406
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 2202708
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 1348014
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 1532335
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 1464856
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 1520382
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 1294373
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 1278759
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 1307289
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 930135
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 1369196
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 1228513
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 1689366
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 1631852
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 1903562
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 1819569
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 2610524
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 1987074
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 2465710
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 2140169
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 2573368
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 2249011
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 2796927
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 2440056
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 2907265
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 2700540
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 3037534
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 2964538
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 2804070
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 2647504
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 3024466
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 2684508
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 3552729
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 3011745
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 3705719
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 2985581
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 3179341
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 3348510
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 3387724
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 450000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 482100
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 450000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 468000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 492000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 492000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 456000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 480000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 474000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 507000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 468000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 432000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 528000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 470000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 513200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 483000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 639420
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 683220
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 713340
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 724380
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 782200
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 773600
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 768600
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 807800
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 643100
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 713500
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 651600
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 708700
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 664000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 845000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 970740
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 1100000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 818220
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 721860
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 821820
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 671401
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 642239
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 766980
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 546720
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 637140
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 656160
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 696840
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 694080
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 674400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 667140
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 724740
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 757080
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 688680
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 468720
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 535380
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 468540
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 462000
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 653160
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 728400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 827750
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 818243
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 851640
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 813420
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 885120
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 833400
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 560340
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 665015.94
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 680857.7
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 839846.7
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 180000
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 207000
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 229980
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 229980
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 228000
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 229980
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 217450
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 229980
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 157155
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 160000
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 126188
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 156170
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 171631
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 241482
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 273400
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 260239
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 265469
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 370569
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 442270
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 449740
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 392006
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 467860
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 501240
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 494819
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 549531
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 573986
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 573580
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 584789.56
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 590400
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 545566.4
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 559400
+      }
+    },
+    {
+      "entity": "Ethiopia",
+      "code": "ETH",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 575696.2
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 21450
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 27939
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 29014
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 29276
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 32195
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 33569
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 35041
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 36512
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 37984
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 39456
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 40927
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 42399
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 41778
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 45342
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 46814
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 48285
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 49757
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 59796
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 72547
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 64228
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 75347
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 72420
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 79474
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 72545
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 75091
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 76318
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 79877
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 94046
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 100234
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 119784
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 101890
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 111660
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 110481
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 126182
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 132400
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 148830
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 162658
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 172772
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 157409
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 193309
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 205545
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 172727
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 175284
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 185090
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 190640
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 213636
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 236302
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 240948
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 231288
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 244335
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 284347
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 343403
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 280697
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 282230
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 332747
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 366542
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 477580
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 478830.75
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 472497.97
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 364552.38
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 417591.25
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 330111.3
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 384361.03
+      }
+    },
+    {
+      "entity": "Honduras",
+      "code": "HND",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 324015.03
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 43200
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 46000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 56200
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 69300
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 60900
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 63900
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 78500
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 57331
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 73430
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 63619
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 110231
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 68948
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 91072
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 86388
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 92506
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 84000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 102300
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 125000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 110488
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 149835
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 118600
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 152100
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 130000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 105029
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 195100
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 122400
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 192100
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 122700
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 214700
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 118100
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 170000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 180000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 162000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 208000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 180000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 223000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 205000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 228000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 265000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 292000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 301000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 301000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 275275
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 270500
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 275500
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 274000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 288000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 262000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 262300
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 289600
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 302000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 314000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 318200
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 304500
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 327000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 348000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 312000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 316000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 319500
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 298000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 334000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 352000
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 360500
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 363000
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 103100
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 106700
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 139600
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 118200
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 134500
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 142200
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 153478
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 157347
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 173613
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 185091
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 180916
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 178735
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 150163
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 149811
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 170372
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 193377
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 193966
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 222690
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 273675
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 294973
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 314899
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 281251
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 305648
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 315489
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 311398
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 356822
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 388669
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 391095
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 401048
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 412767
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 428305
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 436930
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 438868
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 450191
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 457801
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 421751
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 426800
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 512165
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 524687
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 554574
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 569234
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 682019
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 663571
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 647385
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 640365
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 682158
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 676475
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 698016
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 682591
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 684076
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 638600
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 691163
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 675800
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 643900
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 639412
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 639305
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 717962
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 756051
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 752512
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 762380
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 786191
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 774960.5
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 758725
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 807578
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 42643
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 46356
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 48940
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 52740
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 48264
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 52380
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 52753
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 64652
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 68439
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 65368
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 70587
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 70195
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 70396
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 69855
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 65387
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 65445
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 80190
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 88166
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 105478
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 86177
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 79360
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 79422
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 85637
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 83357
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 90736
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 96054
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 98538
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 99414
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 105753
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 81142
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 82635
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 86519
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 85603
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 91340
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 96697
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 106520
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 133296
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 144763
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 167145
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 191651
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 196232
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 212770
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 203148
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 231447
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 188611
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 273178
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 225992
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 273780
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 243479
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 264605
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 331547
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 320163.56
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 256241.44
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 222047
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 251938
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 277760.4
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 337330
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 369622
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 363319.6
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 353205.75
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 363996.84
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 357346.4
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 366940.03
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 358993.78
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 94100
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 119000
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 158200
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 172400
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 152100
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 153900
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 166400
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 133000
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 247200
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 201500
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 175500
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 183700
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 212600
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 199100
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 199000
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 137100
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 155900
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 121300
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 103000
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 135200
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 97500
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 161866
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 148224
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 145971
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 143995
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 159881
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 167067
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 151157
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 169042
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 128747
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 147366
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 110334
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 144551
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 198371
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 181465
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 287925
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 219624
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 205056
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 251881
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 143475
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 197410
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 209547
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 150871
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 170081
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 158100
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 133310
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 175346
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 211726
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 195871
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 166968
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 191371
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 186125
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 222894
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 220135
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 229149
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 243061
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 302063
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 284225
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 313933
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 360103
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 414007
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 507000
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 468000
+      }
+    },
+    {
+      "entity": "Uganda",
+      "code": "UGA",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 402000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 4100
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 4020
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 4500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 5500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 7500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 6300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 7000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 6000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 6500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 7300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 6500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 7000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 6600
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 6000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 6800
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 9700
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 5600
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 5400
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 5100
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 8400
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 5300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 5300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 5700
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 4800
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 12300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 25000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 27500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 42000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 40900
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 92000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 100000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 119200
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 136100
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 180000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 218000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 320100
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 420500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 409300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 553200
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 802500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 840600
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 699500
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 793700
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 913800
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 831000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 985300
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 1251000
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 1055811
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 1057539.6
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 1105700
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 1276506
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 1260463
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 1326688
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 1406469
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 1452999.2
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 1460800
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 1542397.9
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 1616307.2
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 1686765.1
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 1763476
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 1845033
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 1953990.1
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 1956782.5
+      }
+    },
+    {
+      "entity": "Vietnam",
+      "code": "VNM",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 2015289
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1961,
+      "values": {
+        "coffeeTonnes": 4527876
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1962,
+      "values": {
+        "coffeeTonnes": 4584371
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1963,
+      "values": {
+        "coffeeTonnes": 4152127
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1964,
+      "values": {
+        "coffeeTonnes": 3769389
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1965,
+      "values": {
+        "coffeeTonnes": 4981569
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1966,
+      "values": {
+        "coffeeTonnes": 4052231
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1967,
+      "values": {
+        "coffeeTonnes": 4332681
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1968,
+      "values": {
+        "coffeeTonnes": 3936446
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1969,
+      "values": {
+        "coffeeTonnes": 4272399
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1970,
+      "values": {
+        "coffeeTonnes": 3849638
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1971,
+      "values": {
+        "coffeeTonnes": 4663275
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1972,
+      "values": {
+        "coffeeTonnes": 4570708
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1973,
+      "values": {
+        "coffeeTonnes": 4185724
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1974,
+      "values": {
+        "coffeeTonnes": 4770143
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1975,
+      "values": {
+        "coffeeTonnes": 4603209
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1976,
+      "values": {
+        "coffeeTonnes": 3522508
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1977,
+      "values": {
+        "coffeeTonnes": 4399391
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1978,
+      "values": {
+        "coffeeTonnes": 4725186
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1979,
+      "values": {
+        "coffeeTonnes": 4973090
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1980,
+      "values": {
+        "coffeeTonnes": 4839219
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1981,
+      "values": {
+        "coffeeTonnes": 6083218
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1982,
+      "values": {
+        "coffeeTonnes": 4940877
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1983,
+      "values": {
+        "coffeeTonnes": 5582080
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1984,
+      "values": {
+        "coffeeTonnes": 5221504
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1985,
+      "values": {
+        "coffeeTonnes": 5824530
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1986,
+      "values": {
+        "coffeeTonnes": 5237224
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1987,
+      "values": {
+        "coffeeTonnes": 6385156
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1988,
+      "values": {
+        "coffeeTonnes": 5645491
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1989,
+      "values": {
+        "coffeeTonnes": 5908041
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "coffeeTonnes": 6063096
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "coffeeTonnes": 6062928
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "coffeeTonnes": 6086345.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "coffeeTonnes": 5554947.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "coffeeTonnes": 5722718
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "coffeeTonnes": 5529155.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "coffeeTonnes": 6197691.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "coffeeTonnes": 6072140.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "coffeeTonnes": 6632660
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "coffeeTonnes": 6790773
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "coffeeTonnes": 7498777
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "coffeeTonnes": 7379936.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "coffeeTonnes": 7928506
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "coffeeTonnes": 7039093
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "coffeeTonnes": 7862898
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "coffeeTonnes": 7392093
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "coffeeTonnes": 8147848.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "coffeeTonnes": 8134626
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "coffeeTonnes": 8489790
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "coffeeTonnes": 7777818
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "coffeeTonnes": 8460554
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "coffeeTonnes": 8435159
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "coffeeTonnes": 8972777
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "coffeeTonnes": 8839106
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "coffeeTonnes": 8800142
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "coffeeTonnes": 9059982
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "coffeeTonnes": 9550305
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "coffeeTonnes": 9589572
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "coffeeTonnes": 10827976
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "coffeeTonnes": 10561394
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "coffeeTonnes": 11238739
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "coffeeTonnes": 10571718
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "coffeeTonnes": 10987769
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "coffeeTonnes": 11092849
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "coffeeTonnes": 11284877
+      }
+    }
+  ]
+}

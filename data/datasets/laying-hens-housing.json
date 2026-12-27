@@ -1,0 +1,1330 @@
+{
+  "id": "laying-hens-housing",
+  "title": "Laying Hens in Cages vs. Cage-Free Housing",
+  "description": "Number of egg-laying hens housed in cages (battery or enriched) versus cage-free systems across countries.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/laying-hens-cages-and-cage-free",
+    "dataUrl": "https://ourworldindata.org/grapher/laying-hens-cages-and-cage-free.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/laying-hens-cages-and-cage-free.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "European Commission (2026) and other sources",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:06.703Z",
+    "sourceLastUpdated": "2026-06-11"
+  },
+  "yearRange": {
+    "min": 2010,
+    "max": 2025
+  },
+  "entities": [
+    "Australia",
+    "Austria",
+    "Brazil",
+    "China",
+    "France",
+    "Germany",
+    "India",
+    "Italy",
+    "Japan",
+    "Mexico",
+    "Netherlands",
+    "Poland",
+    "Spain",
+    "Sweden",
+    "United Kingdom",
+    "United States"
+  ],
+  "series": [
+    {
+      "key": "inCages",
+      "label": "In cages",
+      "unit": "hens"
+    },
+    {
+      "key": "cageFree",
+      "label": "Cage-free",
+      "unit": "hens"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2018,
+      "values": {
+        "inCages": 11585573,
+        "cageFree": 9672359
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2011,
+      "values": {
+        "inCages": 230274,
+        "cageFree": 5452000
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2012,
+      "values": {
+        "inCages": 242982,
+        "cageFree": 5658795
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2013,
+      "values": {
+        "inCages": 185382,
+        "cageFree": 5776939
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2014,
+      "values": {
+        "inCages": 129942,
+        "cageFree": 5923945
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2015,
+      "values": {
+        "inCages": 129942,
+        "cageFree": 6203195
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2016,
+      "values": {
+        "inCages": 129942,
+        "cageFree": 6440598
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2017,
+      "values": {
+        "inCages": 61622,
+        "cageFree": 6671862
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2018,
+      "values": {
+        "inCages": 57328,
+        "cageFree": 6786624
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2019,
+      "values": {
+        "inCages": 17280,
+        "cageFree": 6903746
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2020,
+      "values": {
+        "inCages": 0,
+        "cageFree": 7119691
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2021,
+      "values": {
+        "inCages": 0,
+        "cageFree": 7406040
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2022,
+      "values": {
+        "inCages": 0,
+        "cageFree": 7488459
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2023,
+      "values": {
+        "inCages": 0,
+        "cageFree": 7168105
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2024,
+      "values": {
+        "inCages": 0,
+        "cageFree": 7440365
+      }
+    },
+    {
+      "entity": "Austria",
+      "code": "AUT",
+      "year": 2025,
+      "values": {
+        "inCages": 0,
+        "cageFree": 7468497
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "inCages": 158201600,
+        "cageFree": 8326400
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "inCages": 1212499968,
+        "cageFree": 37500000
+      }
+    },
+    {
+      "entity": "France",
+      "code": "FRA",
+      "year": 2017,
+      "values": {
+        "inCages": 31806415,
+        "cageFree": 17239754
+      }
+    },
+    {
+      "entity": "France",
+      "code": "FRA",
+      "year": 2018,
+      "values": {
+        "inCages": 28264685,
+        "cageFree": 18248405
+      }
+    },
+    {
+      "entity": "France",
+      "code": "FRA",
+      "year": 2019,
+      "values": {
+        "inCages": 26093047,
+        "cageFree": 22162662
+      }
+    },
+    {
+      "entity": "France",
+      "code": "FRA",
+      "year": 2022,
+      "values": {
+        "inCages": 16159610,
+        "cageFree": 41339018
+      }
+    },
+    {
+      "entity": "France",
+      "code": "FRA",
+      "year": 2023,
+      "values": {
+        "inCages": 17576700,
+        "cageFree": 40894600
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2011,
+      "values": {
+        "inCages": 6434286,
+        "cageFree": 38497137
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2012,
+      "values": {
+        "inCages": 6129221,
+        "cageFree": 41204904
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2014,
+      "values": {
+        "inCages": 5408927,
+        "cageFree": 45474752
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2015,
+      "values": {
+        "inCages": 5283381,
+        "cageFree": 46507894
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2016,
+      "values": {
+        "inCages": 5084834,
+        "cageFree": 47495429
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2017,
+      "values": {
+        "inCages": 3631054,
+        "cageFree": 49023604
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2018,
+      "values": {
+        "inCages": 3497779,
+        "cageFree": 49990351
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2019,
+      "values": {
+        "inCages": 3314633,
+        "cageFree": 51585746
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2020,
+      "values": {
+        "inCages": 3166204,
+        "cageFree": 53094077
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2021,
+      "values": {
+        "inCages": 3193601,
+        "cageFree": 54871146
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2022,
+      "values": {
+        "inCages": 2815284,
+        "cageFree": 56143261
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2023,
+      "values": {
+        "inCages": 2338872,
+        "cageFree": 55764339
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2024,
+      "values": {
+        "inCages": 2133650,
+        "cageFree": 56216844
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2025,
+      "values": {
+        "inCages": 414388,
+        "cageFree": 57410279
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2017,
+      "values": {
+        "inCages": 402976000,
+        "cageFree": 0
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2012,
+      "values": {
+        "inCages": 43229090,
+        "cageFree": 17997149
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2013,
+      "values": {
+        "inCages": 40968685,
+        "cageFree": 19342985
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2014,
+      "values": {
+        "inCages": 40409325,
+        "cageFree": 21663341
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2015,
+      "values": {
+        "inCages": 31945613,
+        "cageFree": 16253562
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2016,
+      "values": {
+        "inCages": 27352090,
+        "cageFree": 14275134
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2017,
+      "values": {
+        "inCages": 21597438,
+        "cageFree": 13366218
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2018,
+      "values": {
+        "inCages": 27355915,
+        "cageFree": 22696164
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2019,
+      "values": {
+        "inCages": 19676331,
+        "cageFree": 20181269
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2020,
+      "values": {
+        "inCages": 17227475,
+        "cageFree": 23820436
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2021,
+      "values": {
+        "inCages": 14434936,
+        "cageFree": 26084471
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2022,
+      "values": {
+        "inCages": 15401069,
+        "cageFree": 26078548
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2023,
+      "values": {
+        "inCages": 14699794,
+        "cageFree": 28579546
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2024,
+      "values": {
+        "inCages": 14502312,
+        "cageFree": 26983323
+      }
+    },
+    {
+      "entity": "Italy",
+      "code": "ITA",
+      "year": 2025,
+      "values": {
+        "inCages": 14683287,
+        "cageFree": 29491357
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2018,
+      "values": {
+        "inCages": 131528056,
+        "cageFree": 7507944
+      }
+    },
+    {
+      "entity": "Mexico",
+      "code": "MEX",
+      "year": 2020,
+      "values": {
+        "inCages": 211240416,
+        "cageFree": 1146891
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2013,
+      "values": {
+        "inCages": 5117000,
+        "cageFree": 27807000
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2014,
+      "values": {
+        "inCages": 4967000,
+        "cageFree": 26389000
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2015,
+      "values": {
+        "inCages": 6026000,
+        "cageFree": 26812000
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2016,
+      "values": {
+        "inCages": 6133000,
+        "cageFree": 28047000
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2017,
+      "values": {
+        "inCages": 6234000,
+        "cageFree": 28092000
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2018,
+      "values": {
+        "inCages": 5322994,
+        "cageFree": 27680636
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2019,
+      "values": {
+        "inCages": 4524392,
+        "cageFree": 27567821
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2020,
+      "values": {
+        "inCages": 5035552,
+        "cageFree": 28090498
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2021,
+      "values": {
+        "inCages": 2460285,
+        "cageFree": 29023108
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2022,
+      "values": {
+        "inCages": 3364474,
+        "cageFree": 29991441
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2023,
+      "values": {
+        "inCages": 4426523,
+        "cageFree": 25500407
+      }
+    },
+    {
+      "entity": "Netherlands",
+      "code": "NLD",
+      "year": 2025,
+      "values": {
+        "inCages": 4426523,
+        "cageFree": 25500407
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2011,
+      "values": {
+        "inCages": 18707081,
+        "cageFree": 3653122
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2013,
+      "values": {
+        "inCages": 32902508,
+        "cageFree": 4746114
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2014,
+      "values": {
+        "inCages": 33833749,
+        "cageFree": 4835680
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2015,
+      "values": {
+        "inCages": 37075186,
+        "cageFree": 4840436
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2016,
+      "values": {
+        "inCages": 38387316,
+        "cageFree": 5086597
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2017,
+      "values": {
+        "inCages": 40182119,
+        "cageFree": 6087791
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2018,
+      "values": {
+        "inCages": 41001486,
+        "cageFree": 7534532
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2019,
+      "values": {
+        "inCages": 40573590,
+        "cageFree": 8842368
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2020,
+      "values": {
+        "inCages": 40635766,
+        "cageFree": 9514453
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2021,
+      "values": {
+        "inCages": 39054862,
+        "cageFree": 12186163
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2022,
+      "values": {
+        "inCages": 36933969,
+        "cageFree": 14528643
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2023,
+      "values": {
+        "inCages": 35524445,
+        "cageFree": 15169255
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2024,
+      "values": {
+        "inCages": 35790831,
+        "cageFree": 17096310
+      }
+    },
+    {
+      "entity": "Poland",
+      "code": "POL",
+      "year": 2025,
+      "values": {
+        "inCages": 33345597,
+        "cageFree": 20301021
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2011,
+      "values": {
+        "inCages": 36612779,
+        "cageFree": 1807448
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2012,
+      "values": {
+        "inCages": 34067576,
+        "cageFree": 4282908
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2013,
+      "values": {
+        "inCages": 35686441,
+        "cageFree": 2722339
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2014,
+      "values": {
+        "inCages": 36520344,
+        "cageFree": 2661269
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2015,
+      "values": {
+        "inCages": 37845702,
+        "cageFree": 3420196
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2016,
+      "values": {
+        "inCages": 40534923,
+        "cageFree": 3077053
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2017,
+      "values": {
+        "inCages": 41046685,
+        "cageFree": 5686232
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2018,
+      "values": {
+        "inCages": 35866198,
+        "cageFree": 7697158
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2019,
+      "values": {
+        "inCages": 35154063,
+        "cageFree": 10646876
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2020,
+      "values": {
+        "inCages": 36559189,
+        "cageFree": 10570781
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2021,
+      "values": {
+        "inCages": 34481175,
+        "cageFree": 12588061
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2022,
+      "values": {
+        "inCages": 32480327,
+        "cageFree": 14837029
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2023,
+      "values": {
+        "inCages": 32025465,
+        "cageFree": 15679495
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2024,
+      "values": {
+        "inCages": 30639350,
+        "cageFree": 17216097
+      }
+    },
+    {
+      "entity": "Spain",
+      "code": "ESP",
+      "year": 2025,
+      "values": {
+        "inCages": 28242876,
+        "cageFree": 18980584
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2011,
+      "values": {
+        "inCages": 2308955,
+        "cageFree": 4498359
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2012,
+      "values": {
+        "inCages": 2083537,
+        "cageFree": 4925583
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2013,
+      "values": {
+        "inCages": 1721690,
+        "cageFree": 5330848
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2014,
+      "values": {
+        "inCages": 1532094,
+        "cageFree": 5830273
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2015,
+      "values": {
+        "inCages": 1274502,
+        "cageFree": 6461255
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2016,
+      "values": {
+        "inCages": 1201120,
+        "cageFree": 6839658
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2017,
+      "values": {
+        "inCages": 988488,
+        "cageFree": 7072493
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2018,
+      "values": {
+        "inCages": 799992,
+        "cageFree": 7879227
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2019,
+      "values": {
+        "inCages": 745652,
+        "cageFree": 8156269
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2020,
+      "values": {
+        "inCages": 482200,
+        "cageFree": 8243449
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2021,
+      "values": {
+        "inCages": 324040,
+        "cageFree": 8331157
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2022,
+      "values": {
+        "inCages": 222068,
+        "cageFree": 8101515
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2023,
+      "values": {
+        "inCages": 248200,
+        "cageFree": 8256555
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2024,
+      "values": {
+        "inCages": 246200,
+        "cageFree": 8256555
+      }
+    },
+    {
+      "entity": "Sweden",
+      "code": "SWE",
+      "year": 2025,
+      "values": {
+        "inCages": 61948,
+        "cageFree": 9327249
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2010,
+      "values": {
+        "inCages": 18748334,
+        "cageFree": 18748335
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2011,
+      "values": {
+        "inCages": 18703791,
+        "cageFree": 19605751
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2012,
+      "values": {
+        "inCages": 17805316,
+        "cageFree": 18840316
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2013,
+      "values": {
+        "inCages": 18127808,
+        "cageFree": 17713032
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2014,
+      "values": {
+        "inCages": 19324418,
+        "cageFree": 17821144
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2015,
+      "values": {
+        "inCages": 18836274,
+        "cageFree": 18051048
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2016,
+      "values": {
+        "inCages": 18886941,
+        "cageFree": 19026008
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2017,
+      "values": {
+        "inCages": 18915717,
+        "cageFree": 20467162
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2018,
+      "values": {
+        "inCages": 17611911,
+        "cageFree": 22115185
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2019,
+      "values": {
+        "inCages": 17505540,
+        "cageFree": 23840795
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2020,
+      "values": {
+        "inCages": 16067508,
+        "cageFree": 23690916
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2021,
+      "values": {
+        "inCages": 14368000,
+        "cageFree": 26199730
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2022,
+      "values": {
+        "inCages": 11349913,
+        "cageFree": 29092311
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2023,
+      "values": {
+        "inCages": 9479259,
+        "cageFree": 31593491
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2024,
+      "values": {
+        "inCages": 8959594,
+        "cageFree": 32903301
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2025,
+      "values": {
+        "inCages": 7383777,
+        "cageFree": 35319606
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "inCages": 265072717,
+        "cageFree": 12199999
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2011,
+      "values": {
+        "inCages": 266281473,
+        "cageFree": 15199999
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2012,
+      "values": {
+        "inCages": 265500000,
+        "cageFree": 28299999
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2013,
+      "values": {
+        "inCages": 276399993,
+        "cageFree": 29600000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2014,
+      "values": {
+        "inCages": 281600006,
+        "cageFree": 33200000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2015,
+      "values": {
+        "inCages": 256100006,
+        "cageFree": 37299999
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2016,
+      "values": {
+        "inCages": 276100006,
+        "cageFree": 42900001
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2017,
+      "values": {
+        "inCages": 275100006,
+        "cageFree": 52400001
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2018,
+      "values": {
+        "inCages": 276100006,
+        "cageFree": 59900001
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "inCages": 261000000,
+        "cageFree": 79699996
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2020,
+      "values": {
+        "inCages": 235500000,
+        "cageFree": 91699996
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2021,
+      "values": {
+        "inCages": 219399993,
+        "cageFree": 111099998
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2022,
+      "values": {
+        "inCages": 205300003,
+        "cageFree": 106199996
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2023,
+      "values": {
+        "inCages": 197699996,
+        "cageFree": 123900001
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2024,
+      "values": {
+        "inCages": 184000000,
+        "cageFree": 120300003
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2025,
+      "values": {
+        "inCages": 164800003,
+        "cageFree": 136600006
+      }
+    }
+  ]
+}

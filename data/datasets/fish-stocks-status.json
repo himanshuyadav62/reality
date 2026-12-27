@@ -1,0 +1,1978 @@
+{
+  "id": "fish-stocks-status",
+  "title": "Status of Assessed Global Marine Fish Stocks",
+  "description": "Share of assessed marine fish stocks fished within biologically sustainable levels versus overexploited across global ocean basins.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/fish-stocks-within-sustainable-levels",
+    "dataUrl": "https://ourworldindata.org/grapher/fish-stocks-within-sustainable-levels.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/fish-stocks-within-sustainable-levels.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Food and Agriculture Organization of the United Nations (2026)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:10.059Z",
+    "sourceLastUpdated": "2026-11-23"
+  },
+  "yearRange": {
+    "min": 1974,
+    "max": 2023
+  },
+  "entities": [
+    "Eastern Central Atlantic (FAO)",
+    "Eastern Central Pacific (FAO)",
+    "Eastern Indian Ocean (FAO)",
+    "Mediterranean and Black Sea (FAO)",
+    "Northeast Atlantic (FAO)",
+    "Northeast Pacific (FAO)",
+    "Northwest Atlantic (FAO)",
+    "Northwest Pacific (FAO)",
+    "Southeast Atlantic (FAO)",
+    "Southeast Pacific (FAO)",
+    "Southwest Atlantic (FAO)",
+    "Southwest Pacific (FAO)",
+    "Western Central Atlantic (FAO)",
+    "Western Central Pacific (FAO)",
+    "Western Indian Ocean (FAO)",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "biologicallySustainablePct",
+      "label": "Biologically sustainable",
+      "unit": "%"
+    },
+    {
+      "key": "overexploitedPct",
+      "label": "Overexploited",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 77.42,
+        "overexploitedPct": 22.580002
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 47.37,
+        "overexploitedPct": 52.63
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 45.1,
+        "overexploitedPct": 54.9
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 46.67,
+        "overexploitedPct": 53.33
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 52.38,
+        "overexploitedPct": 47.62
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 53.49,
+        "overexploitedPct": 46.51
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 57.14,
+        "overexploitedPct": 42.86
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 57.14,
+        "overexploitedPct": 42.86
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 60,
+        "overexploitedPct": 40
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 47.4,
+        "overexploitedPct": 52.6
+      }
+    },
+    {
+      "entity": "Eastern Central Atlantic (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 47.1,
+        "overexploitedPct": 52.9
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 80.95,
+        "overexploitedPct": 19.050003
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 82.35,
+        "overexploitedPct": 17.650002
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 87.5,
+        "overexploitedPct": 12.5
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 90.91,
+        "overexploitedPct": 9.089996
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 90.91,
+        "overexploitedPct": 9.089996
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 90.91,
+        "overexploitedPct": 9.089996
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 86.67,
+        "overexploitedPct": 13.330002
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 86.67,
+        "overexploitedPct": 13.330002
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 85.7,
+        "overexploitedPct": 14.300003
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 69.2,
+        "overexploitedPct": 30.800003
+      }
+    },
+    {
+      "entity": "Eastern Central Pacific (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 64,
+        "overexploitedPct": 36
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 85.71,
+        "overexploitedPct": 14.290001
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 79.25,
+        "overexploitedPct": 20.75
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 78.72,
+        "overexploitedPct": 21.279999
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 79.49,
+        "overexploitedPct": 20.510002
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 89.74,
+        "overexploitedPct": 10.260002
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 84.78,
+        "overexploitedPct": 15.220001
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 73.08,
+        "overexploitedPct": 26.919998
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 68.63,
+        "overexploitedPct": 31.370003
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 65.3,
+        "overexploitedPct": 34.699997
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 72.7,
+        "overexploitedPct": 27.300003
+      }
+    },
+    {
+      "entity": "Eastern Indian Ocean (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 65.1,
+        "overexploitedPct": 34.9
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 65.85,
+        "overexploitedPct": 34.15
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 69.77,
+        "overexploitedPct": 30.230003
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 53.19,
+        "overexploitedPct": 46.81
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 50,
+        "overexploitedPct": 50
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 48,
+        "overexploitedPct": 52
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 40.62,
+        "overexploitedPct": 59.38
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 37.84,
+        "overexploitedPct": 62.16
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 37.5,
+        "overexploitedPct": 62.5
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 36.7,
+        "overexploitedPct": 63.3
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 35.1,
+        "overexploitedPct": 64.9
+      }
+    },
+    {
+      "entity": "Mediterranean and Black Sea (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 45.7,
+        "overexploitedPct": 54.3
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 63.64,
+        "overexploitedPct": 36.36
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 74.19,
+        "overexploitedPct": 25.809998
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 73.08,
+        "overexploitedPct": 26.919998
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 69.23,
+        "overexploitedPct": 30.769997
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 84.62,
+        "overexploitedPct": 15.379997
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 78.57,
+        "overexploitedPct": 21.43
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 73.47,
+        "overexploitedPct": 26.529999
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 79.31,
+        "overexploitedPct": 20.690002
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 72.7,
+        "overexploitedPct": 27.300003
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 75.8,
+        "overexploitedPct": 24.199997
+      }
+    },
+    {
+      "entity": "Northeast Atlantic (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 67.3,
+        "overexploitedPct": 32.699997
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 68.42,
+        "overexploitedPct": 31.580002
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 66.67,
+        "overexploitedPct": 33.33
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 82.35,
+        "overexploitedPct": 17.650002
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 90,
+        "overexploitedPct": 10
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 88,
+        "overexploitedPct": 12
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 86.21,
+        "overexploitedPct": 13.790001
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 85.71,
+        "overexploitedPct": 14.290001
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 83.87,
+        "overexploitedPct": 16.129997
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 86.2,
+        "overexploitedPct": 13.800003
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 92.7,
+        "overexploitedPct": 7.300003
+      }
+    },
+    {
+      "entity": "Northeast Pacific (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 89.3,
+        "overexploitedPct": 10.699997
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 88.57,
+        "overexploitedPct": 11.43
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 66.67,
+        "overexploitedPct": 33.33
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 77.78,
+        "overexploitedPct": 22.220001
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 83.33,
+        "overexploitedPct": 16.669998
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 72.41,
+        "overexploitedPct": 27.589996
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 68.97,
+        "overexploitedPct": 31.029999
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 73.91,
+        "overexploitedPct": 26.089996
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 56.25,
+        "overexploitedPct": 43.75
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 61.1,
+        "overexploitedPct": 38.9
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 63.6,
+        "overexploitedPct": 36.4
+      }
+    },
+    {
+      "entity": "Northwest Atlantic (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 58.5,
+        "overexploitedPct": 41.5
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 90,
+        "overexploitedPct": 10
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 90,
+        "overexploitedPct": 10
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 78.95,
+        "overexploitedPct": 21.050003
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 84.21,
+        "overexploitedPct": 15.790001
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 78.95,
+        "overexploitedPct": 21.050003
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 76.19,
+        "overexploitedPct": 23.809998
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 82.69,
+        "overexploitedPct": 17.309998
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 65.38,
+        "overexploitedPct": 34.620003
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 55,
+        "overexploitedPct": 45
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 63,
+        "overexploitedPct": 37
+      }
+    },
+    {
+      "entity": "Northwest Pacific (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 67,
+        "overexploitedPct": 33
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 56.52,
+        "overexploitedPct": 43.48
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 53.85,
+        "overexploitedPct": 46.15
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 45.16,
+        "overexploitedPct": 54.84
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 50,
+        "overexploitedPct": 50
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 50,
+        "overexploitedPct": 50
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 58.62,
+        "overexploitedPct": 41.38
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 67.65,
+        "overexploitedPct": 32.35
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 67.65,
+        "overexploitedPct": 32.35
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 64.7,
+        "overexploitedPct": 35.300003
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 58,
+        "overexploitedPct": 42
+      }
+    },
+    {
+      "entity": "Southeast Atlantic (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 60,
+        "overexploitedPct": 40
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 56.52,
+        "overexploitedPct": 43.48
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 58.33,
+        "overexploitedPct": 41.67
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 77.78,
+        "overexploitedPct": 22.220001
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 72.73,
+        "overexploitedPct": 27.269997
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 63.64,
+        "overexploitedPct": 36.36
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 58.33,
+        "overexploitedPct": 41.67
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 38.46,
+        "overexploitedPct": 61.54
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 45.45,
+        "overexploitedPct": 54.55
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 33.3,
+        "overexploitedPct": 66.7
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 46.4,
+        "overexploitedPct": 53.6
+      }
+    },
+    {
+      "entity": "Southeast Pacific (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 52,
+        "overexploitedPct": 48
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 70.37,
+        "overexploitedPct": 29.629997
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 61.9,
+        "overexploitedPct": 38.1
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 50,
+        "overexploitedPct": 50
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 47.62,
+        "overexploitedPct": 52.38
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 45,
+        "overexploitedPct": 55
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 50,
+        "overexploitedPct": 50
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 41.18,
+        "overexploitedPct": 58.82
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 46.67,
+        "overexploitedPct": 53.33
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 60,
+        "overexploitedPct": 40
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 58,
+        "overexploitedPct": 42
+      }
+    },
+    {
+      "entity": "Southwest Atlantic (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 55.2,
+        "overexploitedPct": 44.8
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 89.29,
+        "overexploitedPct": 10.709999
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 77.27,
+        "overexploitedPct": 22.730003
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 81.82,
+        "overexploitedPct": 18.18
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 88,
+        "overexploitedPct": 12
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 84,
+        "overexploitedPct": 16
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 87.5,
+        "overexploitedPct": 12.5
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 74.07,
+        "overexploitedPct": 25.93
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 84.62,
+        "overexploitedPct": 15.379997
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 76.9,
+        "overexploitedPct": 23.099998
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 85.5,
+        "overexploitedPct": 14.5
+      }
+    },
+    {
+      "entity": "Southwest Pacific (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 86.8,
+        "overexploitedPct": 13.199997
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 70.83,
+        "overexploitedPct": 29.169998
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 72.41,
+        "overexploitedPct": 27.589996
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 60,
+        "overexploitedPct": 40
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 45.83,
+        "overexploitedPct": 54.17
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 63.33,
+        "overexploitedPct": 36.67
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 55.56,
+        "overexploitedPct": 44.44
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 60.34,
+        "overexploitedPct": 39.66
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 61.4,
+        "overexploitedPct": 38.6
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 62.2,
+        "overexploitedPct": 37.8
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 62.1,
+        "overexploitedPct": 37.9
+      }
+    },
+    {
+      "entity": "Western Central Atlantic (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 68.5,
+        "overexploitedPct": 31.5
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 94.34,
+        "overexploitedPct": 5.6600037
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 94.74,
+        "overexploitedPct": 5.260002
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 76.6,
+        "overexploitedPct": 23.400002
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 85.29,
+        "overexploitedPct": 14.709999
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 86.11,
+        "overexploitedPct": 13.889999
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 77.5,
+        "overexploitedPct": 22.5
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 82.61,
+        "overexploitedPct": 17.39
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 77.55,
+        "overexploitedPct": 22.449997
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 79.6,
+        "overexploitedPct": 20.400002
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 52.9,
+        "overexploitedPct": 47.1
+      }
+    },
+    {
+      "entity": "Western Central Pacific (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 55.1,
+        "overexploitedPct": 44.9
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 75,
+        "overexploitedPct": 25
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 75,
+        "overexploitedPct": 25
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 83.33,
+        "overexploitedPct": 16.669998
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 70.59,
+        "overexploitedPct": 29.410004
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 75,
+        "overexploitedPct": 25
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 66.67,
+        "overexploitedPct": 33.33
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 66.67,
+        "overexploitedPct": 33.33
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 68.29,
+        "overexploitedPct": 31.71
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 62.5,
+        "overexploitedPct": 37.5
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 63,
+        "overexploitedPct": 37
+      }
+    },
+    {
+      "entity": "Western Indian Ocean (FAO)",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 58.3,
+        "overexploitedPct": 41.7
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1974,
+      "values": {
+        "biologicallySustainablePct": 90,
+        "overexploitedPct": 10
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1975,
+      "values": {
+        "biologicallySustainablePct": 90.37,
+        "overexploitedPct": 9.629997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1976,
+      "values": {
+        "biologicallySustainablePct": 90.73,
+        "overexploitedPct": 9.269997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1977,
+      "values": {
+        "biologicallySustainablePct": 91.1,
+        "overexploitedPct": 8.900002
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1978,
+      "values": {
+        "biologicallySustainablePct": 91.46,
+        "overexploitedPct": 8.540001
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1979,
+      "values": {
+        "biologicallySustainablePct": 86.98,
+        "overexploitedPct": 13.019997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1980,
+      "values": {
+        "biologicallySustainablePct": 86.7,
+        "overexploitedPct": 13.300003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1981,
+      "values": {
+        "biologicallySustainablePct": 86.42,
+        "overexploitedPct": 13.580002
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1982,
+      "values": {
+        "biologicallySustainablePct": 84.88,
+        "overexploitedPct": 15.120003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1983,
+      "values": {
+        "biologicallySustainablePct": 83.33,
+        "overexploitedPct": 16.669998
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1984,
+      "values": {
+        "biologicallySustainablePct": 82.58,
+        "overexploitedPct": 17.419998
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1985,
+      "values": {
+        "biologicallySustainablePct": 81.82,
+        "overexploitedPct": 18.18
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1986,
+      "values": {
+        "biologicallySustainablePct": 78.75,
+        "overexploitedPct": 21.25
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1987,
+      "values": {
+        "biologicallySustainablePct": 75.68,
+        "overexploitedPct": 24.32
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1988,
+      "values": {
+        "biologicallySustainablePct": 74.52,
+        "overexploitedPct": 25.480003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1989,
+      "values": {
+        "biologicallySustainablePct": 73.37,
+        "overexploitedPct": 26.629997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "biologicallySustainablePct": 81.87,
+        "overexploitedPct": 18.129997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "biologicallySustainablePct": 79.32,
+        "overexploitedPct": 20.68
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "biologicallySustainablePct": 76.78,
+        "overexploitedPct": 23.220001
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "biologicallySustainablePct": 75.96,
+        "overexploitedPct": 24.04
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "biologicallySustainablePct": 75.14,
+        "overexploitedPct": 24.86
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "biologicallySustainablePct": 74.32,
+        "overexploitedPct": 25.68
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "biologicallySustainablePct": 75.65,
+        "overexploitedPct": 24.349998
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "biologicallySustainablePct": 76.97,
+        "overexploitedPct": 23.029999
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "biologicallySustainablePct": 75.57,
+        "overexploitedPct": 24.43
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "biologicallySustainablePct": 74.18,
+        "overexploitedPct": 25.82
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "biologicallySustainablePct": 72.79,
+        "overexploitedPct": 27.21
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "biologicallySustainablePct": 73.69,
+        "overexploitedPct": 26.309998
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "biologicallySustainablePct": 74.59,
+        "overexploitedPct": 25.410004
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "biologicallySustainablePct": 75.49,
+        "overexploitedPct": 24.510002
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "biologicallySustainablePct": 76.39,
+        "overexploitedPct": 23.61
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "biologicallySustainablePct": 74.38,
+        "overexploitedPct": 25.620003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "biologicallySustainablePct": 72.37,
+        "overexploitedPct": 27.629997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "biologicallySustainablePct": 69.7,
+        "overexploitedPct": 30.300003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "biologicallySustainablePct": 67.02,
+        "overexploitedPct": 32.980003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "biologicallySustainablePct": 69.55,
+        "overexploitedPct": 30.449997
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "biologicallySustainablePct": 70.32,
+        "overexploitedPct": 29.68
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "biologicallySustainablePct": 71.08,
+        "overexploitedPct": 28.919998
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "biologicallySustainablePct": 69.54,
+        "overexploitedPct": 30.46
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "biologicallySustainablePct": 68,
+        "overexploitedPct": 32
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "biologicallySustainablePct": 67.33,
+        "overexploitedPct": 32.67
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "biologicallySustainablePct": 66.67,
+        "overexploitedPct": 33.33
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "biologicallySustainablePct": 66.26,
+        "overexploitedPct": 33.739998
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "biologicallySustainablePct": 65.85,
+        "overexploitedPct": 34.15
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "biologicallySustainablePct": 65.21,
+        "overexploitedPct": 34.79
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "biologicallySustainablePct": 64.57,
+        "overexploitedPct": 35.43
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "biologicallySustainablePct": 63.45,
+        "overexploitedPct": 36.55
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "biologicallySustainablePct": 64.5,
+        "overexploitedPct": 35.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "biologicallySustainablePct": 62.4,
+        "overexploitedPct": 37.6
+      }
+    }
+  ]
+}

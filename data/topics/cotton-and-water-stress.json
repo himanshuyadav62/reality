@@ -1,0 +1,170 @@
+{
+  "slug": "cotton-and-water-stress",
+  "title": "Conventional Cotton & Water-Stressed Textiles",
+  "everydayObject": "A pair of everyday denim jeans or a '100% natural cotton' basic tee",
+  "category": "fashion",
+  "tags": ["cotton", "water-stress", "textiles", "agriculture"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Soft, breathable, '100% natural' everyday basics",
+    "summary": "Natural-fiber labels make cotton jeans and t-shirts look automatically sustainable compared to synthetic polyester.",
+    "commonPerceptions": [
+      "Anything labeled '100% cotton' has a low environmental footprint because it grows on plants.",
+      "Cotton grows mostly from rainfall without draining local drinking water supplies.",
+      "Cheap basic tees carry fewer supply-chain labor risks than flashy luxury items."
+    ]
+  },
+  "reality": {
+    "headline": "Thirsty monocultures concentrated in critically water-stressed basins",
+    "summary": "While cotton avoids microplastic shedding, conventional irrigated cotton and wet textile dyeing draw heavily from rivers and aquifers in some of the world's most water-stressed countries—where agricultural labor vulnerability also remains high.",
+    "keyFacts": [
+      {
+        "statement": "Several of the world's most important cotton and textile hubs withdraw unsustainable shares of their renewable freshwater: Uzbekistan at 123.0% (critical aquifer depletion), Egypt at 112.9%, Pakistan at 98.1%, and India at 65.9%—compared to the 17.6% global average (2023).",
+        "citationId": "owid-water-stress"
+      },
+      {
+        "statement": "60.6% of all child labor worldwide in 2024 occurred in agriculture—including 46.0% in Central and Southern Asia, a major global cotton-growing and spinning region.",
+        "citationId": "owid-child-labor-sector"
+      },
+      {
+        "statement": "Intensive pesticide use, synthetic fertilizers, and water-heavy denim dyeing compound cotton's local ecological toll when garments are bought in bulk and worn briefly.",
+        "citationId": "fashion-transparency-index"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "uzbekistan-water-stress-2023",
+      "label": "Freshwater stress in Uzbekistan (2023)",
+      "value": "123.0%",
+      "unit": "of renewable water",
+      "context": "Historically reshaped by Soviet-era cotton irrigation that drained the Aral Sea; exceeds 100% critical threshold.",
+      "citationId": "owid-water-stress",
+      "datasetId": "freshwater-stress"
+    },
+    {
+      "id": "pakistan-water-stress-2023",
+      "label": "Freshwater stress in Pakistan (2023)",
+      "value": "98.1%",
+      "unit": "of renewable water",
+      "context": "A top global cotton and textile exporter operating near full depletion of internal renewable water resources.",
+      "citationId": "owid-water-stress",
+      "datasetId": "freshwater-stress"
+    },
+    {
+      "id": "india-water-stress-2023",
+      "label": "Freshwater stress in India (2023)",
+      "value": "65.9%",
+      "unit": "of renewable water",
+      "context": "Nearly 4× the 17.6% global average across one of the world's largest cotton-producing countries.",
+      "citationId": "owid-water-stress",
+      "datasetId": "freshwater-stress"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Irrigated Cotton Farming & Harvesting",
+      "locationHint": "India, China, Pakistan, Uzbekistan, United States, Egypt",
+      "whatHappens": "Cotton is grown across irrigated arid and semi-arid basins with intensive pesticide applications and seasonal harvesting.",
+      "hiddenCost": "Drains local rivers and aquifers, degrades soil health, and exposes rural farming families to chemical and labor risks.",
+      "citationId": "owid-water-stress"
+    },
+    {
+      "order": 2,
+      "stage": "Ginning, Spinning & Wet Dyeing",
+      "locationHint": "Textile mills across South & East Asia",
+      "whatHappens": "Lint is spun into yarn and repeatedly washed, bleached, and dyed—especially heavy indigo baths for denim.",
+      "hiddenCost": "High water withdrawals coupled with chemical dye discharge into rivers shared with surrounding communities.",
+      "citationId": "fashion-transparency-index"
+    },
+    {
+      "order": 3,
+      "stage": "High-Volume Retail & Premature Disposal",
+      "locationHint": "Global basics & denim market",
+      "whatHappens": "Multi-pack cotton tees and stretch denim are sold at rock-bottom prices and replaced frequently.",
+      "hiddenCost": "Elastane/polyester blends make most cotton jeans hard to mechanically recycle back into new yarn.",
+      "citationId": "fashion-transparency-index"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "freshwater-stress",
+      "title": "Freshwater Stress Across Major Cotton & Textile-Producing Nations (2000–2023)",
+      "subtitle": "Freshwater withdrawals as a share of available renewable resources (above 75% = high stress; above 100% = critical depletion).",
+      "recommendedChart": "bar",
+      "defaultEntities": [
+        "Uzbekistan",
+        "Egypt",
+        "Pakistan",
+        "India",
+        "Turkey",
+        "China",
+        "United States",
+        "World"
+      ],
+      "seriesKeys": ["waterStressPct"]
+    },
+    {
+      "datasetId": "child-labor-by-sector",
+      "title": "Agricultural Share of Child Labor Across Regions (2024)",
+      "subtitle": "Shows why raw-fiber farming carries higher hidden labor exposure than final retail storefronts.",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": [
+        "World",
+        "Central and Southern Asia (UN SDG)",
+        "Eastern and South-Eastern Asia (UN SDG)",
+        "Sub-Saharan Africa (UN SDG)"
+      ],
+      "seriesKeys": ["agriculture", "industry", "services"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Wear cotton garments longer and favor secondhand or recycled cotton",
+      "description": "Every pair of jeans kept in rotation for years avoids thousands of liters of irrigation and wet-dyeing water.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Support closed-loop textile water standards and rain-fed / regenerative fibers",
+      "description": "Favor brands disclosing tier-3/tier-4 water stewardship and lower-water fibers such as linen (flax) or hemp.",
+      "impactLevel": "community",
+      "learnMoreUrl": "https://ourworldindata.org/water-use-stress"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-water-stress",
+      "title": "Freshwater withdrawals as a share of internal resources (2000–2023)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/freshwater-withdrawals-as-a-share-of-internal-resources",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-child-labor-sector",
+      "title": "Distribution of child labor by economic sector (2024)",
+      "publisher": "International Labour Organization (ILO) & UNICEF via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/distribution-of-child-labor-by-economic-sector",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "fashion-transparency-index",
+      "title": "Fashion Transparency Index – Water, Chemicals & Traceability",
+      "publisher": "Fashion Revolution & Wikirate",
+      "year": 2023,
+      "url": "https://www.fashionrevolution.org/fashion-transparency-index/",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

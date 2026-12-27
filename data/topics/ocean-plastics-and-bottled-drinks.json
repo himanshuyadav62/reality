@@ -1,0 +1,173 @@
+{
+  "slug": "ocean-plastics-and-bottled-drinks",
+  "title": "Ocean Plastics & Exported Waste",
+  "everydayObject": "A grab-and-go bottled water, iced drink cup, or plastic sachet",
+  "category": "plastics",
+  "tags": ["ocean-plastic", "waste-inequality", "bottled-water", "pollution"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Clean, sealed refreshment that disappears once binned",
+    "summary": "In wealthy cities, neatly emptied bins create the illusion that heavy daily plastic consumption stays safely contained while ocean pollution happens only somewhere far away.",
+    "commonPerceptions": [
+      "Countries with the highest ocean plastic emissions are also the biggest per-person plastic consumers.",
+      "High-income nations recycle or safely contain all of their own plastic waste domestically.",
+      "Individual beach cleanups alone can keep pace with single-use packaging growth."
+    ]
+  },
+  "reality": {
+    "headline": "High-income nations generate vastly more plastic per person, while coastal and riverine nations bear the ocean leakage",
+    "summary": "Ocean plastic pollution is driven by the collision of massive global single-use packaging production, disproportionate per-capita consumption in wealthy nations, plastic waste exports, and underfunded municipal collection in dense coastal river basins.",
+    "keyFacts": [
+      {
+        "statement": "Per-capita plastic waste generation in high-income economies towers over lower-income nations: Germany (0.485 kg/person/day) and the United States (0.335 kg/day) generate more than 33 times India's per-person rate (0.010 kg/day) and over 4 times the Philippines' (0.075 kg/day).",
+        "citationId": "owid-plastic-per-capita"
+      },
+      {
+        "statement": "Yet coastal river basins with rapid packaging growth and strained waste infrastructure account for the vast majority of direct ocean leakage—793,298 tonnes/year across Asia (including 356,371 t in the Philippines and 126,513 t in India) and 78,252 t in Africa (2019).",
+        "citationId": "owid-ocean-plastics"
+      },
+      {
+        "statement": "National ocean-emission counts exclude plastic scrap exported overseas by wealthy nations, which frequently ends up mismanaged in importing countries—while 22.5% of all global plastic waste remained mismanaged in 2019.",
+        "citationId": "owid-plastic-fate"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "us-vs-india-per-capita-plastic",
+      "label": "US plastic waste per person",
+      "value": "0.335",
+      "unit": "kg / person / day",
+      "context": "33.5× India's per-capita plastic waste (0.010 kg/day) and 4.5× the Philippines' (0.075 kg/day).",
+      "citationId": "owid-plastic-per-capita",
+      "datasetId": "plastic-waste-per-capita"
+    },
+    {
+      "id": "asia-ocean-plastic-2019",
+      "label": "Plastic emitted to oceans from Asia (2019)",
+      "value": "793k",
+      "unit": "tonnes / year",
+      "context": "Driven by dense coastal geography, monsoonal rivers, sachet packaging proliferation, and gaps in municipal collection.",
+      "citationId": "owid-ocean-plastics",
+      "datasetId": "ocean-plastic-emissions"
+    },
+    {
+      "id": "global-mismanaged-plastic-2019",
+      "label": "Global mismanaged plastic waste (2019)",
+      "value": "22.5%",
+      "unit": "of all plastic waste",
+      "context": "Plastic openly burned, dumped in unsanitary sites, or leaked directly into waterways and seas.",
+      "citationId": "owid-plastic-fate",
+      "datasetId": "plastic-waste-fate-share"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Mass Bottling & Single-Serve Sachet Distribution",
+      "locationHint": "Global beverage & consumer-goods giants",
+      "whatHappens": "Beverages and household staples are distributed in billions of lightweight PET bottles and unrecyclable multi-layer sachets.",
+      "hiddenCost": "Shifts waste-management burdens onto municipalities and coastal towns that lack collection or recycling funding.",
+      "citationId": "owid-plastic-per-capita"
+    },
+    {
+      "order": 2,
+      "stage": "Municipal Collection Gaps & Scrap Exports",
+      "locationHint": "Cross-border waste shipping & uncollected urban waterways",
+      "whatHappens": "Wealthy countries ship mixed plastic scrap abroad while rapidly urbanizing coastal cities struggle to collect surging single-use packaging.",
+      "hiddenCost": "Low-value contaminated plastic is dumped near rivers or burned in open pits rather than recycled.",
+      "citationId": "owid-plastic-fate"
+    },
+    {
+      "order": 3,
+      "stage": "River Transport & Marine Microplastic Fragmentation",
+      "locationHint": "Coastal estuaries & open-ocean gyres",
+      "whatHappens": "Rainfall and rivers flush mismanaged packaging into coastal seas, where UV sunlight and waves break it into persistent microplastics.",
+      "hiddenCost": "Entangles marine wildlife, enters seafood chains, and persists in ocean sediments for centuries.",
+      "citationId": "owid-ocean-plastics"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "plastic-waste-per-capita",
+      "title": "Who Generates the Most Plastic Waste Per Person?",
+      "subtitle": "Daily plastic waste per capita (kg/person/day) shows high-income economies leading individual generation.",
+      "recommendedChart": "bar",
+      "defaultEntities": [
+        "Germany",
+        "United States",
+        "United Kingdom",
+        "France",
+        "Japan",
+        "China",
+        "Philippines",
+        "Indonesia",
+        "India"
+      ],
+      "seriesKeys": ["plasticWasteKgPerDay"]
+    },
+    {
+      "datasetId": "ocean-plastic-emissions",
+      "title": "Where Mismanaged Plastic Enters the Ocean (2019)",
+      "subtitle": "Estimated annual tonnes of plastic emitted to the ocean by continent and leading coastal basins (excluding exported waste).",
+      "recommendedChart": "bar",
+      "defaultEntities": [
+        "Asia",
+        "Africa",
+        "South America",
+        "North America",
+        "Europe",
+        "Oceania"
+      ],
+      "seriesKeys": ["oceanPlasticTonnes"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Switch from bottled drinks to reusable vessels and public tap water",
+      "description": "Bottled water is one of the most avoidable sources of single-use PET waste where safe tap or filtered water is available.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Support bans on plastic-waste exports and producer-funded global waste infrastructure",
+      "description": "Back binding UN Global Plastics Treaty caps on virgin polymer production, bans on exporting unsorted plastic waste, and producer-funded refill and municipal collection systems.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/plastic-pollution"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-ocean-plastics",
+      "title": "Plastic waste emitted to the ocean (2019)",
+      "publisher": "Meijer et al. (2021), Science Advances via Our World in Data",
+      "year": 2021,
+      "url": "https://ourworldindata.org/grapher/plastic-waste-emitted-to-the-ocean",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-plastic-per-capita",
+      "title": "Per capita plastic waste generation",
+      "publisher": "Jambeck et al. (2015), Science via Our World in Data",
+      "year": 2015,
+      "url": "https://ourworldindata.org/grapher/plastic-waste-per-capita",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-plastic-fate",
+      "title": "Share of plastic waste recycled, landfilled, incinerated, and mismanaged (2000–2019)",
+      "publisher": "OECD Global Plastics Outlook (2023) via Our World in Data",
+      "year": 2023,
+      "url": "https://ourworldindata.org/grapher/share-plastic-fate",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,4218 @@
+{
+  "id": "deforestation-by-commodity",
+  "title": "Commodity-Driven Deforestation by Product (2001–2023)",
+  "description": "Annual forest loss in hectares attributable to beef, forestry, palm oil, soy, cocoa and coffee, cereals, and other agricultural commodities.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/drivers-deforestation-commodity",
+    "dataUrl": "https://ourworldindata.org/grapher/drivers-deforestation-commodity.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/drivers-deforestation-commodity.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Singh and Persson (2026)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:09.895Z",
+    "sourceLastUpdated": "2026-05-21"
+  },
+  "yearRange": {
+    "min": 2001,
+    "max": 2023
+  },
+  "entities": [
+    "Africa",
+    "Asia",
+    "Brazil",
+    "Colombia",
+    "Cote d'Ivoire",
+    "Democratic Republic of Congo",
+    "Ghana",
+    "Indonesia",
+    "Malaysia",
+    "Peru",
+    "South America",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "beef",
+      "label": "Beef",
+      "unit": "hectares"
+    },
+    {
+      "key": "forestry",
+      "label": "Forestry (paper & wood)",
+      "unit": "hectares"
+    },
+    {
+      "key": "palmOil",
+      "label": "Palm oil",
+      "unit": "hectares"
+    },
+    {
+      "key": "soy",
+      "label": "Soy",
+      "unit": "hectares"
+    },
+    {
+      "key": "cocoaAndCoffee",
+      "label": "Cocoa & coffee",
+      "unit": "hectares"
+    },
+    {
+      "key": "cereals",
+      "label": "Cereals",
+      "unit": "hectares"
+    },
+    {
+      "key": "rootsAndTubers",
+      "label": "Roots & tubers",
+      "unit": "hectares"
+    },
+    {
+      "key": "otherCrops",
+      "label": "Other crops",
+      "unit": "hectares"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2001,
+      "values": {
+        "beef": 175665.34,
+        "forestry": 5220.28,
+        "palmOil": 14391.26,
+        "soy": 3466.58,
+        "cocoaAndCoffee": 99735.94,
+        "cereals": 85960.07,
+        "rootsAndTubers": 42970.49,
+        "otherCrops": 130430.72
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2002,
+      "values": {
+        "beef": 170832.55,
+        "forestry": 4014.31,
+        "palmOil": 23936.57,
+        "soy": 4707.09,
+        "cocoaAndCoffee": 144615.22,
+        "cereals": 89193.38,
+        "rootsAndTubers": 53713.19,
+        "otherCrops": 135249.9
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2003,
+      "values": {
+        "beef": 164228.19,
+        "forestry": 3353.22,
+        "palmOil": 14117.29,
+        "soy": 5215.44,
+        "cocoaAndCoffee": 69688.68,
+        "cereals": 62280.51,
+        "rootsAndTubers": 37691.04,
+        "otherCrops": 112546.16
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2004,
+      "values": {
+        "beef": 155070.55,
+        "forestry": 2995.12,
+        "palmOil": 5125.98,
+        "soy": 4307.47,
+        "cocoaAndCoffee": 42352.46,
+        "cereals": 56844.65,
+        "rootsAndTubers": 23458.84,
+        "otherCrops": 104665.56
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2005,
+      "values": {
+        "beef": 164960.38,
+        "forestry": 4369.03,
+        "palmOil": 7295.27,
+        "soy": 5251.91,
+        "cocoaAndCoffee": 53929.27,
+        "cereals": 87445.49,
+        "rootsAndTubers": 31820.55,
+        "otherCrops": 165212.48
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2006,
+      "values": {
+        "beef": 130182.12,
+        "forestry": 3724.16,
+        "palmOil": 19593.39,
+        "soy": 6146.34,
+        "cocoaAndCoffee": 70693.88,
+        "cereals": 197182.98,
+        "rootsAndTubers": 159816.56,
+        "otherCrops": 310977.47
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2007,
+      "values": {
+        "beef": 130909.1,
+        "forestry": 6271.3,
+        "palmOil": 11140.36,
+        "soy": 5186.61,
+        "cocoaAndCoffee": 61413.89,
+        "cereals": 299586.8,
+        "rootsAndTubers": 271372.2,
+        "otherCrops": 191246.02
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2008,
+      "values": {
+        "beef": 117182.39,
+        "forestry": 5047.18,
+        "palmOil": 9423.18,
+        "soy": 4529.5,
+        "cocoaAndCoffee": 70434.56,
+        "cereals": 266366.75,
+        "rootsAndTubers": 255951.31,
+        "otherCrops": 219444.95
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2009,
+      "values": {
+        "beef": 128455.85,
+        "forestry": 4377.38,
+        "palmOil": 15951.1,
+        "soy": 10694.72,
+        "cocoaAndCoffee": 98762.94,
+        "cereals": 316705.2,
+        "rootsAndTubers": 394219.3,
+        "otherCrops": 329826.34
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2010,
+      "values": {
+        "beef": 112181.24,
+        "forestry": 3915.42,
+        "palmOil": 43556.78,
+        "soy": 25151.04,
+        "cocoaAndCoffee": 80284.81,
+        "cereals": 323824.88,
+        "rootsAndTubers": 294118.3,
+        "otherCrops": 443093.44
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2011,
+      "values": {
+        "beef": 128809.65,
+        "forestry": 3713.69,
+        "palmOil": 32492.77,
+        "soy": 10923.24,
+        "cocoaAndCoffee": 104812.97,
+        "cereals": 251940.98,
+        "rootsAndTubers": 134926.55,
+        "otherCrops": 336117.88
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2012,
+      "values": {
+        "beef": 148551.36,
+        "forestry": 4693.28,
+        "palmOil": 29443.06,
+        "soy": 13003.02,
+        "cocoaAndCoffee": 86450.51,
+        "cereals": 334176.25,
+        "rootsAndTubers": 163380.84,
+        "otherCrops": 383369.75
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2013,
+      "values": {
+        "beef": 125485.53,
+        "forestry": 7904.38,
+        "palmOil": 30657.96,
+        "soy": 12417.89,
+        "cocoaAndCoffee": 133108.81,
+        "cereals": 350162.38,
+        "rootsAndTubers": 210228.62,
+        "otherCrops": 298830.06
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2014,
+      "values": {
+        "beef": 167467.84,
+        "forestry": 8617.91,
+        "palmOil": 35725.25,
+        "soy": 25333.15,
+        "cocoaAndCoffee": 287317.66,
+        "cereals": 329253.94,
+        "rootsAndTubers": 318496.47,
+        "otherCrops": 309225.44
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2015,
+      "values": {
+        "beef": 120404.85,
+        "forestry": 7023.67,
+        "palmOil": 23193.27,
+        "soy": 16902.72,
+        "cocoaAndCoffee": 156626.06,
+        "cereals": 267877.3,
+        "rootsAndTubers": 283390.44,
+        "otherCrops": 252428.22
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2016,
+      "values": {
+        "beef": 188132.52,
+        "forestry": 7071.75,
+        "palmOil": 32507.7,
+        "soy": 31552.26,
+        "cocoaAndCoffee": 256002.75,
+        "cereals": 245846.38,
+        "rootsAndTubers": 407792.9,
+        "otherCrops": 284103.56
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2017,
+      "values": {
+        "beef": 271680.3,
+        "forestry": 6801.98,
+        "palmOil": 45557.42,
+        "soy": 14917.04,
+        "cocoaAndCoffee": 305743.4,
+        "cereals": 142670.9,
+        "rootsAndTubers": 474709.44,
+        "otherCrops": 328329.56
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2018,
+      "values": {
+        "beef": 274912.94,
+        "forestry": 7006.39,
+        "palmOil": 43775.7,
+        "soy": 13907.1,
+        "cocoaAndCoffee": 153041.4,
+        "cereals": 135876.66,
+        "rootsAndTubers": 254074.84,
+        "otherCrops": 125324.53
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2019,
+      "values": {
+        "beef": 249245.75,
+        "forestry": 6406.96,
+        "palmOil": 32491.84,
+        "soy": 10099.26,
+        "cocoaAndCoffee": 160971.38,
+        "cereals": 271121.3,
+        "rootsAndTubers": 264662.34,
+        "otherCrops": 229296.98
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2020,
+      "values": {
+        "beef": 250760.75,
+        "forestry": 7835.44,
+        "palmOil": 36592.48,
+        "soy": 7907.36,
+        "cocoaAndCoffee": 167831.4,
+        "cereals": 382234.72,
+        "rootsAndTubers": 236272.45,
+        "otherCrops": 222438.98
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2021,
+      "values": {
+        "beef": 273587.84,
+        "forestry": 7247.89,
+        "palmOil": 39336.02,
+        "soy": 10991.9,
+        "cocoaAndCoffee": 160172.12,
+        "cereals": 466152.25,
+        "rootsAndTubers": 297154.78,
+        "otherCrops": 226342.92
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2022,
+      "values": {
+        "beef": 268381.1,
+        "forestry": 7643.54,
+        "palmOil": 39312.46,
+        "soy": 14239.37,
+        "cocoaAndCoffee": 66664.69,
+        "cereals": 294349.62,
+        "rootsAndTubers": 305739.9,
+        "otherCrops": 279658.25
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2023,
+      "values": {
+        "beef": 283338,
+        "forestry": 7454.85,
+        "palmOil": 35032.76,
+        "soy": 11637.32,
+        "cocoaAndCoffee": 92569.47,
+        "cereals": 399357.16,
+        "rootsAndTubers": 286153.4,
+        "otherCrops": 258336.88
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2001,
+      "values": {
+        "beef": 87055.65,
+        "forestry": 168471.1,
+        "palmOil": 186894.11,
+        "soy": 7886.34,
+        "cocoaAndCoffee": 2482.14,
+        "cereals": 73386.83,
+        "rootsAndTubers": 7853.87,
+        "otherCrops": 175357.73
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2002,
+      "values": {
+        "beef": 126897.54,
+        "forestry": 173870.42,
+        "palmOil": 213124.89,
+        "soy": 10027.38,
+        "cocoaAndCoffee": 2849.18,
+        "cereals": 109754.77,
+        "rootsAndTubers": 6571.15,
+        "otherCrops": 167093.23
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2003,
+      "values": {
+        "beef": 116473.19,
+        "forestry": 137072.02,
+        "palmOil": 141366.61,
+        "soy": 3695.68,
+        "cocoaAndCoffee": 765.43,
+        "cereals": 95696.2,
+        "rootsAndTubers": 13251.86,
+        "otherCrops": 132832.05
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2004,
+      "values": {
+        "beef": 173680.4,
+        "forestry": 346694.28,
+        "palmOil": 434446.3,
+        "soy": 1307.31,
+        "cocoaAndCoffee": 1321.3,
+        "cereals": 172671.56,
+        "rootsAndTubers": 17072.87,
+        "otherCrops": 178465.25
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2005,
+      "values": {
+        "beef": 77105.91,
+        "forestry": 307008.16,
+        "palmOil": 477474.2,
+        "soy": 3108.74,
+        "cocoaAndCoffee": 11496.95,
+        "cereals": 161683.34,
+        "rootsAndTubers": 23935.18,
+        "otherCrops": 187294.98
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2006,
+      "values": {
+        "beef": 61927.75,
+        "forestry": 380685.88,
+        "palmOil": 571891.2,
+        "soy": 13533.31,
+        "cocoaAndCoffee": 15976.47,
+        "cereals": 220213.3,
+        "rootsAndTubers": 27051.9,
+        "otherCrops": 259405.72
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2007,
+      "values": {
+        "beef": 76643.1,
+        "forestry": 450147.3,
+        "palmOil": 525288.4,
+        "soy": 12123.07,
+        "cocoaAndCoffee": 16844.63,
+        "cereals": 192902.98,
+        "rootsAndTubers": 15542.81,
+        "otherCrops": 321146.56
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2008,
+      "values": {
+        "beef": 87988.61,
+        "forestry": 385588.94,
+        "palmOil": 587446.06,
+        "soy": 5775.3,
+        "cocoaAndCoffee": 32625.26,
+        "cereals": 195031.44,
+        "rootsAndTubers": 22515.88,
+        "otherCrops": 280259.03
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2009,
+      "values": {
+        "beef": 140278.2,
+        "forestry": 367589.3,
+        "palmOil": 877971.8,
+        "soy": 2920.33,
+        "cocoaAndCoffee": 11525.47,
+        "cereals": 223883.23,
+        "rootsAndTubers": 34104.52,
+        "otherCrops": 267314.03
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2010,
+      "values": {
+        "beef": 111768.31,
+        "forestry": 346946.88,
+        "palmOil": 554035.75,
+        "soy": 6714.48,
+        "cocoaAndCoffee": 11778.28,
+        "cereals": 150614.53,
+        "rootsAndTubers": 35845.34,
+        "otherCrops": 287347.97
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2011,
+      "values": {
+        "beef": 107992.13,
+        "forestry": 355806.94,
+        "palmOil": 685173.9,
+        "soy": 8723.45,
+        "cocoaAndCoffee": 3941.27,
+        "cereals": 116515.16,
+        "rootsAndTubers": 38633.17,
+        "otherCrops": 268849.56
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2012,
+      "values": {
+        "beef": 151033.62,
+        "forestry": 441201.75,
+        "palmOil": 945975.4,
+        "soy": 12322.56,
+        "cocoaAndCoffee": 17187.34,
+        "cereals": 205797.4,
+        "rootsAndTubers": 56084.66,
+        "otherCrops": 335521.12
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2013,
+      "values": {
+        "beef": 107178.77,
+        "forestry": 381697.25,
+        "palmOil": 467412.94,
+        "soy": 3359.41,
+        "cocoaAndCoffee": 5393.63,
+        "cereals": 109559.6,
+        "rootsAndTubers": 38723.63,
+        "otherCrops": 273358.56
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2014,
+      "values": {
+        "beef": 303338.38,
+        "forestry": 503815.03,
+        "palmOil": 582885.5,
+        "soy": 3487.36,
+        "cocoaAndCoffee": 8952.53,
+        "cereals": 229582.55,
+        "rootsAndTubers": 21342.67,
+        "otherCrops": 342259.03
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2015,
+      "values": {
+        "beef": 259066.75,
+        "forestry": 464601.25,
+        "palmOil": 430544.84,
+        "soy": 21663.09,
+        "cocoaAndCoffee": 8616.12,
+        "cereals": 171045.8,
+        "rootsAndTubers": 15220.22,
+        "otherCrops": 247517.25
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2016,
+      "values": {
+        "beef": 337594.5,
+        "forestry": 589114.56,
+        "palmOil": 440194.8,
+        "soy": 8277.63,
+        "cocoaAndCoffee": 18615.11,
+        "cereals": 146668.52,
+        "rootsAndTubers": 6610.02,
+        "otherCrops": 445520.72
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2017,
+      "values": {
+        "beef": 280528.88,
+        "forestry": 506064.7,
+        "palmOil": 366150.44,
+        "soy": 11811.86,
+        "cocoaAndCoffee": 18126.89,
+        "cereals": 135829.48,
+        "rootsAndTubers": 7861.77,
+        "otherCrops": 427871.3
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2018,
+      "values": {
+        "beef": 205541.81,
+        "forestry": 457709.66,
+        "palmOil": 326671.72,
+        "soy": 10635.33,
+        "cocoaAndCoffee": 16599.56,
+        "cereals": 132713.47,
+        "rootsAndTubers": 6296.11,
+        "otherCrops": 261760.72
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2019,
+      "values": {
+        "beef": 158343.19,
+        "forestry": 406461.94,
+        "palmOil": 233232.12,
+        "soy": 13435.61,
+        "cocoaAndCoffee": 8527.91,
+        "cereals": 124700.98,
+        "rootsAndTubers": 14994.65,
+        "otherCrops": 240090.62
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2020,
+      "values": {
+        "beef": 136861.3,
+        "forestry": 355618.16,
+        "palmOil": 123775.55,
+        "soy": 10708.65,
+        "cocoaAndCoffee": 7032.44,
+        "cereals": 121454.85,
+        "rootsAndTubers": 27941.63,
+        "otherCrops": 209765.2
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2021,
+      "values": {
+        "beef": 150775.1,
+        "forestry": 445722.1,
+        "palmOil": 83684.99,
+        "soy": 14268.02,
+        "cocoaAndCoffee": 5634.39,
+        "cereals": 95388.49,
+        "rootsAndTubers": 29487.4,
+        "otherCrops": 207233.42
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2022,
+      "values": {
+        "beef": 179695.6,
+        "forestry": 503880.75,
+        "palmOil": 74281.05,
+        "soy": 22800.78,
+        "cocoaAndCoffee": 7110.28,
+        "cereals": 162010.77,
+        "rootsAndTubers": 17638.79,
+        "otherCrops": 258379.34
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2023,
+      "values": {
+        "beef": 160920.27,
+        "forestry": 457065.25,
+        "palmOil": 97984.66,
+        "soy": 17596.36,
+        "cocoaAndCoffee": 6966.37,
+        "cereals": 137836.56,
+        "rootsAndTubers": 27239.34,
+        "otherCrops": 224234.44
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "beef": 1354630.2,
+        "forestry": 3189.88,
+        "palmOil": 1729.27,
+        "soy": 170273.56,
+        "cocoaAndCoffee": 3899.34,
+        "cereals": 28659.14,
+        "rootsAndTubers": 3958.63,
+        "otherCrops": 43235.77
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "beef": 2067870.8,
+        "forestry": 5441.95,
+        "palmOil": 332.44,
+        "soy": 265965.97,
+        "cocoaAndCoffee": 3454.89,
+        "cereals": 38119.38,
+        "rootsAndTubers": 5616.03,
+        "otherCrops": 53644.39
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "beef": 1895766.9,
+        "forestry": 5286.12,
+        "palmOil": 328.21,
+        "soy": 365148.06,
+        "cocoaAndCoffee": 5582,
+        "cereals": 34176.96,
+        "rootsAndTubers": 13022.25,
+        "otherCrops": 60141.86
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "beef": 2395808.2,
+        "forestry": 6939.54,
+        "palmOil": 436.95,
+        "soy": 313570.7,
+        "cocoaAndCoffee": 4071.79,
+        "cereals": 52527.05,
+        "rootsAndTubers": 7952.48,
+        "otherCrops": 58681.83
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "beef": 2230239.5,
+        "forestry": 8374.5,
+        "palmOil": 610.16,
+        "soy": 110541.05,
+        "cocoaAndCoffee": 4732.54,
+        "cereals": 34854.02,
+        "rootsAndTubers": 6798.69,
+        "otherCrops": 52594.33
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "beef": 1788022.6,
+        "forestry": 9801.04,
+        "palmOil": 306.6,
+        "soy": 95553.47,
+        "cocoaAndCoffee": 2377.59,
+        "cereals": 17578.45,
+        "rootsAndTubers": 2691.69,
+        "otherCrops": 42673.62
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "beef": 1473675.4,
+        "forestry": 12068.55,
+        "palmOil": 222.58,
+        "soy": 130273.46,
+        "cocoaAndCoffee": 2671.14,
+        "cereals": 16264.9,
+        "rootsAndTubers": 3330.23,
+        "otherCrops": 42259.73
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "beef": 1302302.5,
+        "forestry": 12307.15,
+        "palmOil": 630.43,
+        "soy": 147916.86,
+        "cocoaAndCoffee": 2920.5,
+        "cereals": 13278.09,
+        "rootsAndTubers": 2591.49,
+        "otherCrops": 43544.81
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "beef": 901100.2,
+        "forestry": 10201.41,
+        "palmOil": 1069.32,
+        "soy": 121565.57,
+        "cocoaAndCoffee": 3007.82,
+        "cereals": 19822.4,
+        "rootsAndTubers": 5003.48,
+        "otherCrops": 31210.69
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "beef": 1358282,
+        "forestry": 15006.66,
+        "palmOil": 2175.11,
+        "soy": 175117.92,
+        "cocoaAndCoffee": 4223.13,
+        "cereals": 21737.92,
+        "rootsAndTubers": 4536.66,
+        "otherCrops": 60921.22
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "beef": 899554.4,
+        "forestry": 21263.82,
+        "palmOil": 1243.98,
+        "soy": 152038.98,
+        "cocoaAndCoffee": 2254.76,
+        "cereals": 25599.7,
+        "rootsAndTubers": 2742.4,
+        "otherCrops": 41644.72
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "beef": 1237030.9,
+        "forestry": 39766.01,
+        "palmOil": 997.47,
+        "soy": 259324.55,
+        "cocoaAndCoffee": 3974.58,
+        "cereals": 26304.99,
+        "rootsAndTubers": 3699.07,
+        "otherCrops": 79935.01
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "beef": 788766.4,
+        "forestry": 29274.56,
+        "palmOil": 1150.17,
+        "soy": 113566.91,
+        "cocoaAndCoffee": 3502.7,
+        "cereals": 15106.37,
+        "rootsAndTubers": 3231.05,
+        "otherCrops": 32768.68
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "beef": 1151169.2,
+        "forestry": 38486.9,
+        "palmOil": 1053.85,
+        "soy": 149266.2,
+        "cocoaAndCoffee": 9768.93,
+        "cereals": 20052.71,
+        "rootsAndTubers": 3731.17,
+        "otherCrops": 38844.06
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "beef": 1038989.44,
+        "forestry": 30616.86,
+        "palmOil": 528.55,
+        "soy": 104061.4,
+        "cocoaAndCoffee": 6338.38,
+        "cereals": 8919.15,
+        "rootsAndTubers": 2531.65,
+        "otherCrops": 25806.58
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "beef": 1722570.1,
+        "forestry": 47959.67,
+        "palmOil": 1003.57,
+        "soy": 131275.23,
+        "cocoaAndCoffee": 8822.51,
+        "cereals": 13999.69,
+        "rootsAndTubers": 2996.95,
+        "otherCrops": 52407.85
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "beef": 1541157.6,
+        "forestry": 54570.71,
+        "palmOil": 943.97,
+        "soy": 113322.34,
+        "cocoaAndCoffee": 7558.44,
+        "cereals": 3793.25,
+        "rootsAndTubers": 574.52,
+        "otherCrops": 56647.86
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "beef": 1224270.8,
+        "forestry": 47446.22,
+        "palmOil": 492.96,
+        "soy": 109512.97,
+        "cocoaAndCoffee": 3568.22,
+        "cereals": 1710.08,
+        "rootsAndTubers": 236.53,
+        "otherCrops": 30974.15
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "beef": 1346133.2,
+        "forestry": 46362.07,
+        "palmOil": 701.59,
+        "soy": 115856.55,
+        "cocoaAndCoffee": 3403.22,
+        "cereals": 1696.96,
+        "rootsAndTubers": 230.01,
+        "otherCrops": 29114.77
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "beef": 1484560.9,
+        "forestry": 43433.81,
+        "palmOil": 562.23,
+        "soy": 143129.48,
+        "cocoaAndCoffee": 4698.96,
+        "cereals": 2387.26,
+        "rootsAndTubers": 353.36,
+        "otherCrops": 2202.43
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "beef": 1549581.1,
+        "forestry": 46630.78,
+        "palmOil": 393.47,
+        "soy": 121050.34,
+        "cocoaAndCoffee": 2344.05,
+        "cereals": 2595.11,
+        "rootsAndTubers": 390.97,
+        "otherCrops": 2114.77
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "beef": 1715304.1,
+        "forestry": 45220.52,
+        "palmOil": 816.12,
+        "soy": 97149.65,
+        "cocoaAndCoffee": 3738.76,
+        "cereals": 50525.1,
+        "rootsAndTubers": 4974.04,
+        "otherCrops": 29222.88
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "beef": 1145311.9,
+        "forestry": 43658.75,
+        "palmOil": 761.43,
+        "soy": 14299.89,
+        "cocoaAndCoffee": 5530.8,
+        "cereals": 53115.98,
+        "rootsAndTubers": 4668.3,
+        "otherCrops": 23622.53
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2001,
+      "values": {
+        "beef": 64002.93,
+        "forestry": 102.41,
+        "palmOil": 816.77,
+        "soy": 313.22,
+        "cocoaAndCoffee": 850.15,
+        "cereals": 1377.09,
+        "rootsAndTubers": 154.77,
+        "otherCrops": 837.39
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2002,
+      "values": {
+        "beef": 80527.48,
+        "forestry": 73.89,
+        "palmOil": 969.46,
+        "soy": null,
+        "cocoaAndCoffee": 1620.53,
+        "cereals": 809.75,
+        "rootsAndTubers": 203.51,
+        "otherCrops": 2019.16
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2003,
+      "values": {
+        "beef": 47617.17,
+        "forestry": 50.79,
+        "palmOil": 670.88,
+        "soy": null,
+        "cocoaAndCoffee": 745.05,
+        "cereals": 380.47,
+        "rootsAndTubers": 187.47,
+        "otherCrops": 1318.34
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2004,
+      "values": {
+        "beef": 123883.12,
+        "forestry": 122.61,
+        "palmOil": 1094.33,
+        "soy": null,
+        "cocoaAndCoffee": 1080.21,
+        "cereals": 292.77,
+        "rootsAndTubers": 1454.95,
+        "otherCrops": 2876.47
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2005,
+      "values": {
+        "beef": 90531.02,
+        "forestry": 187.1,
+        "palmOil": 761.23,
+        "soy": null,
+        "cocoaAndCoffee": 235.64,
+        "cereals": 1980.07,
+        "rootsAndTubers": 684.95,
+        "otherCrops": 2079.82
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2006,
+      "values": {
+        "beef": 83381.64,
+        "forestry": 158.64,
+        "palmOil": 1003.53,
+        "soy": null,
+        "cocoaAndCoffee": 760.92,
+        "cereals": 4301.9,
+        "rootsAndTubers": 2447.08,
+        "otherCrops": 1455.53
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2007,
+      "values": {
+        "beef": 137871.23,
+        "forestry": 144.25,
+        "palmOil": 2420.91,
+        "soy": 190.47,
+        "cocoaAndCoffee": 321.66,
+        "cereals": 1917.45,
+        "rootsAndTubers": 1543.16,
+        "otherCrops": 1421.98
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2008,
+      "values": {
+        "beef": 55604.19,
+        "forestry": 271.43,
+        "palmOil": 23609.45,
+        "soy": 2933.77,
+        "cocoaAndCoffee": 6856.34,
+        "cereals": 10585.1,
+        "rootsAndTubers": 8165.67,
+        "otherCrops": 20822.32
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2009,
+      "values": {
+        "beef": 51510.55,
+        "forestry": 297.78,
+        "palmOil": 14288.86,
+        "soy": 998.02,
+        "cocoaAndCoffee": 10118.84,
+        "cereals": 11527.38,
+        "rootsAndTubers": 4997.32,
+        "otherCrops": 24279.35
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2010,
+      "values": {
+        "beef": 91485.01,
+        "forestry": 260.17,
+        "palmOil": 2594.17,
+        "soy": null,
+        "cocoaAndCoffee": 1108.91,
+        "cereals": 2939.37,
+        "rootsAndTubers": 1262.68,
+        "otherCrops": 3160.11
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2011,
+      "values": {
+        "beef": 92789.09,
+        "forestry": 303.47,
+        "palmOil": 2573.97,
+        "soy": 31.93,
+        "cocoaAndCoffee": 2687.07,
+        "cereals": 106.72,
+        "rootsAndTubers": 1008.44,
+        "otherCrops": 3173.48
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2012,
+      "values": {
+        "beef": 89432.95,
+        "forestry": 632.71,
+        "palmOil": 5137.79,
+        "soy": 48.15,
+        "cocoaAndCoffee": 3480.51,
+        "cereals": 887.29,
+        "rootsAndTubers": 1537.39,
+        "otherCrops": 3167.45
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2013,
+      "values": {
+        "beef": 31898.43,
+        "forestry": 569.79,
+        "palmOil": 9761.01,
+        "soy": null,
+        "cocoaAndCoffee": 957.21,
+        "cereals": 12063.25,
+        "rootsAndTubers": 8128.42,
+        "otherCrops": 14999.13
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2014,
+      "values": {
+        "beef": 45444.92,
+        "forestry": 727.15,
+        "palmOil": 18024.71,
+        "soy": null,
+        "cocoaAndCoffee": 10705.59,
+        "cereals": 19943.04,
+        "rootsAndTubers": 5652.22,
+        "otherCrops": 13509.56
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2015,
+      "values": {
+        "beef": 28438.6,
+        "forestry": 496.86,
+        "palmOil": 16268.96,
+        "soy": 63.03,
+        "cocoaAndCoffee": 7703.68,
+        "cereals": 8539.69,
+        "rootsAndTubers": 239.25,
+        "otherCrops": 17701.57
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2016,
+      "values": {
+        "beef": 51509.31,
+        "forestry": 897.18,
+        "palmOil": 25173.97,
+        "soy": 1414.27,
+        "cocoaAndCoffee": 9318.31,
+        "cereals": 92.64,
+        "rootsAndTubers": null,
+        "otherCrops": 55764.6
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2017,
+      "values": {
+        "beef": 89089.05,
+        "forestry": 925.06,
+        "palmOil": 9850.88,
+        "soy": 6283.59,
+        "cocoaAndCoffee": 28411.25,
+        "cereals": 1724.92,
+        "rootsAndTubers": 5489.28,
+        "otherCrops": 81730.73
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2018,
+      "values": {
+        "beef": 103497.62,
+        "forestry": 731.76,
+        "palmOil": 1221.08,
+        "soy": 4154.14,
+        "cocoaAndCoffee": 26678.21,
+        "cereals": 23169.91,
+        "rootsAndTubers": 1769.64,
+        "otherCrops": 61740.26
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2019,
+      "values": {
+        "beef": 54383.05,
+        "forestry": 944.58,
+        "palmOil": 1255.73,
+        "soy": 3903.01,
+        "cocoaAndCoffee": 19877.72,
+        "cereals": 25252.1,
+        "rootsAndTubers": 703.06,
+        "otherCrops": 43114.85
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2020,
+      "values": {
+        "beef": 86930.49,
+        "forestry": 790.32,
+        "palmOil": 9140.3,
+        "soy": 12949.61,
+        "cocoaAndCoffee": 964.33,
+        "cereals": 46669.03,
+        "rootsAndTubers": 1630.57,
+        "otherCrops": 44318.49
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2021,
+      "values": {
+        "beef": 60750.65,
+        "forestry": 481.18,
+        "palmOil": 10001.21,
+        "soy": 16608.55,
+        "cocoaAndCoffee": 555.51,
+        "cereals": 39233.82,
+        "rootsAndTubers": 3280.75,
+        "otherCrops": 32688.44
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2022,
+      "values": {
+        "beef": 57326.56,
+        "forestry": 362.67,
+        "palmOil": 9484.76,
+        "soy": 17322.6,
+        "cocoaAndCoffee": 449.67,
+        "cereals": 65138.77,
+        "rootsAndTubers": 3630.01,
+        "otherCrops": 10875.39
+      }
+    },
+    {
+      "entity": "Colombia",
+      "code": "COL",
+      "year": 2023,
+      "values": {
+        "beef": 16691.89,
+        "forestry": 465.73,
+        "palmOil": 5390.94,
+        "soy": 7391.76,
+        "cocoaAndCoffee": 264.09,
+        "cereals": 24464.83,
+        "rootsAndTubers": 1388.39,
+        "otherCrops": 11878.73
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2001,
+      "values": {
+        "beef": 15869.61,
+        "forestry": null,
+        "palmOil": 6008.58,
+        "soy": null,
+        "cocoaAndCoffee": 76118.22,
+        "cereals": 12.89,
+        "rootsAndTubers": 4903.94,
+        "otherCrops": 20805.27
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2002,
+      "values": {
+        "beef": 16577.88,
+        "forestry": null,
+        "palmOil": 5748.38,
+        "soy": null,
+        "cocoaAndCoffee": 97445.82,
+        "cereals": 2792.12,
+        "rootsAndTubers": 5792.9,
+        "otherCrops": 18952.3
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2003,
+      "values": {
+        "beef": 7647.73,
+        "forestry": null,
+        "palmOil": 3629.53,
+        "soy": null,
+        "cocoaAndCoffee": 54490.42,
+        "cereals": 2010.31,
+        "rootsAndTubers": 4893.18,
+        "otherCrops": 14205.69
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2004,
+      "values": {
+        "beef": 260.15,
+        "forestry": null,
+        "palmOil": 562.28,
+        "soy": null,
+        "cocoaAndCoffee": 30736.65,
+        "cereals": 1322.8,
+        "rootsAndTubers": 4765.61,
+        "otherCrops": 13922.52
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2005,
+      "values": {
+        "beef": 605.03,
+        "forestry": null,
+        "palmOil": 2582.94,
+        "soy": 16.43,
+        "cocoaAndCoffee": 24427.41,
+        "cereals": 2770.15,
+        "rootsAndTubers": 15926.2,
+        "otherCrops": 26436.31
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2006,
+      "values": {
+        "beef": 2197.59,
+        "forestry": null,
+        "palmOil": 3178.73,
+        "soy": 0.9,
+        "cocoaAndCoffee": 37586.85,
+        "cereals": 2760.28,
+        "rootsAndTubers": 11534.28,
+        "otherCrops": 20868.92
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2007,
+      "values": {
+        "beef": 3398.86,
+        "forestry": null,
+        "palmOil": 2352.15,
+        "soy": null,
+        "cocoaAndCoffee": 31343.58,
+        "cereals": 733.52,
+        "rootsAndTubers": 1512.51,
+        "otherCrops": 2595.91
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2008,
+      "values": {
+        "beef": 3424.26,
+        "forestry": null,
+        "palmOil": 4879.79,
+        "soy": null,
+        "cocoaAndCoffee": 39136.84,
+        "cereals": 449.84,
+        "rootsAndTubers": 787.05,
+        "otherCrops": 3154.73
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2009,
+      "values": {
+        "beef": 479.81,
+        "forestry": null,
+        "palmOil": 4514.95,
+        "soy": null,
+        "cocoaAndCoffee": 63408.3,
+        "cereals": 15558.42,
+        "rootsAndTubers": 3560.45,
+        "otherCrops": 19950.37
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2010,
+      "values": {
+        "beef": 114.18,
+        "forestry": null,
+        "palmOil": 2549.54,
+        "soy": null,
+        "cocoaAndCoffee": 55815.57,
+        "cereals": 13489.22,
+        "rootsAndTubers": 2255.99,
+        "otherCrops": 21327.57
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2011,
+      "values": {
+        "beef": 70,
+        "forestry": null,
+        "palmOil": 2559.05,
+        "soy": null,
+        "cocoaAndCoffee": 75203.25,
+        "cereals": 14080.3,
+        "rootsAndTubers": 13976.45,
+        "otherCrops": 21049.86
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2012,
+      "values": {
+        "beef": 86.66,
+        "forestry": null,
+        "palmOil": 2909.11,
+        "soy": null,
+        "cocoaAndCoffee": 52210.14,
+        "cereals": 7862.67,
+        "rootsAndTubers": 13673.01,
+        "otherCrops": 20796.64
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2013,
+      "values": {
+        "beef": 472,
+        "forestry": null,
+        "palmOil": 5931.96,
+        "soy": 6.29,
+        "cocoaAndCoffee": 86488.19,
+        "cereals": 12740.38,
+        "rootsAndTubers": 44852.36,
+        "otherCrops": 44687.05
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2014,
+      "values": {
+        "beef": 1711.87,
+        "forestry": null,
+        "palmOil": 11799.72,
+        "soy": 6.86,
+        "cocoaAndCoffee": 199866.61,
+        "cereals": 22366.47,
+        "rootsAndTubers": 55257.63,
+        "otherCrops": 82859.42
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2015,
+      "values": {
+        "beef": 966.39,
+        "forestry": null,
+        "palmOil": 6149.24,
+        "soy": 4.2,
+        "cocoaAndCoffee": 96388.08,
+        "cereals": 2375.51,
+        "rootsAndTubers": 30887.67,
+        "otherCrops": 31697.12
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2016,
+      "values": {
+        "beef": 2204.53,
+        "forestry": null,
+        "palmOil": 7018.96,
+        "soy": null,
+        "cocoaAndCoffee": 149981.05,
+        "cereals": 7823.25,
+        "rootsAndTubers": 43075.58,
+        "otherCrops": 36718.85
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2017,
+      "values": {
+        "beef": 8490.99,
+        "forestry": null,
+        "palmOil": 1700.37,
+        "soy": 3.97,
+        "cocoaAndCoffee": 207240.69,
+        "cereals": 12398.98,
+        "rootsAndTubers": 79520.38,
+        "otherCrops": 100928.53
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2018,
+      "values": {
+        "beef": 11945.64,
+        "forestry": null,
+        "palmOil": 713.84,
+        "soy": 0.02,
+        "cocoaAndCoffee": 64426.9,
+        "cereals": 116.1,
+        "rootsAndTubers": 741.27,
+        "otherCrops": 1604.02
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2019,
+      "values": {
+        "beef": 8254.34,
+        "forestry": null,
+        "palmOil": 2875.16,
+        "soy": null,
+        "cocoaAndCoffee": 105468.89,
+        "cereals": 656.17,
+        "rootsAndTubers": 48337.1,
+        "otherCrops": 108664.58
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2020,
+      "values": {
+        "beef": 3922.32,
+        "forestry": null,
+        "palmOil": 7725.55,
+        "soy": 0.68,
+        "cocoaAndCoffee": 106586.76,
+        "cereals": 22854.48,
+        "rootsAndTubers": 47904.44,
+        "otherCrops": 89037.92
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2021,
+      "values": {
+        "beef": 2644.23,
+        "forestry": null,
+        "palmOil": 1924.42,
+        "soy": null,
+        "cocoaAndCoffee": 93773.25,
+        "cereals": 11771,
+        "rootsAndTubers": 38810.3,
+        "otherCrops": 62265.06
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2022,
+      "values": {
+        "beef": 2178.65,
+        "forestry": null,
+        "palmOil": 2899.81,
+        "soy": null,
+        "cocoaAndCoffee": 42887.73,
+        "cereals": 20463.07,
+        "rootsAndTubers": 43574.21,
+        "otherCrops": 81201.01
+      }
+    },
+    {
+      "entity": "Cote d'Ivoire",
+      "code": "CIV",
+      "year": 2023,
+      "values": {
+        "beef": 2973.65,
+        "forestry": null,
+        "palmOil": 3607.35,
+        "soy": 0.16,
+        "cocoaAndCoffee": 63306.46,
+        "cereals": 19279.83,
+        "rootsAndTubers": 46644.67,
+        "otherCrops": 82625.96
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2001,
+      "values": {
+        "beef": 49580.89,
+        "forestry": 100,
+        "palmOil": 51.06,
+        "soy": 1340.99,
+        "cocoaAndCoffee": null,
+        "cereals": 7207.65,
+        "rootsAndTubers": 5824.49,
+        "otherCrops": 28395.19
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2002,
+      "values": {
+        "beef": 48253.82,
+        "forestry": 100,
+        "palmOil": 792.96,
+        "soy": 677.75,
+        "cocoaAndCoffee": 410.88,
+        "cereals": 9464.1,
+        "rootsAndTubers": 15832.35,
+        "otherCrops": 44236.33
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2003,
+      "values": {
+        "beef": 61422.39,
+        "forestry": 100,
+        "palmOil": 2847.17,
+        "soy": 626.31,
+        "cocoaAndCoffee": null,
+        "cereals": 1103.38,
+        "rootsAndTubers": 14902.81,
+        "otherCrops": 33658.31
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2004,
+      "values": {
+        "beef": 75252.32,
+        "forestry": 100,
+        "palmOil": 3041.82,
+        "soy": 746.05,
+        "cocoaAndCoffee": null,
+        "cereals": 888.11,
+        "rootsAndTubers": 5361.64,
+        "otherCrops": 24281.33
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2005,
+      "values": {
+        "beef": 65872.38,
+        "forestry": 100,
+        "palmOil": 1987.87,
+        "soy": 549.88,
+        "cocoaAndCoffee": null,
+        "cereals": 509.56,
+        "rootsAndTubers": 2861.19,
+        "otherCrops": 11649.74
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2006,
+      "values": {
+        "beef": 49579.38,
+        "forestry": 100,
+        "palmOil": 11071.53,
+        "soy": 2975.06,
+        "cocoaAndCoffee": 5018.36,
+        "cereals": 99801.7,
+        "rootsAndTubers": 108649.05,
+        "otherCrops": 167893.31
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2007,
+      "values": {
+        "beef": 14395.27,
+        "forestry": 100,
+        "palmOil": 982.11,
+        "soy": 476.92,
+        "cocoaAndCoffee": null,
+        "cereals": 147614.77,
+        "rootsAndTubers": 230519.31,
+        "otherCrops": 57740.58
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2008,
+      "values": {
+        "beef": 7727.81,
+        "forestry": 66.67,
+        "palmOil": 455.33,
+        "soy": 375.98,
+        "cocoaAndCoffee": null,
+        "cereals": 128324.83,
+        "rootsAndTubers": 194544.84,
+        "otherCrops": 66926.11
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2009,
+      "values": {
+        "beef": 8426.47,
+        "forestry": 33.33,
+        "palmOil": 6955.12,
+        "soy": 660.09,
+        "cocoaAndCoffee": null,
+        "cereals": 202450.73,
+        "rootsAndTubers": 317247.03,
+        "otherCrops": 89030.16
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2010,
+      "values": {
+        "beef": 10095.6,
+        "forestry": 68.67,
+        "palmOil": 36227.39,
+        "soy": 2687.22,
+        "cocoaAndCoffee": 3367.53,
+        "cereals": 245676.56,
+        "rootsAndTubers": 247800.02,
+        "otherCrops": 252852.62
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2011,
+      "values": {
+        "beef": 4614.22,
+        "forestry": 13.92,
+        "palmOil": 25684.69,
+        "soy": 1319.07,
+        "cocoaAndCoffee": null,
+        "cereals": 158784.66,
+        "rootsAndTubers": 76717.63,
+        "otherCrops": 148481.34
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2012,
+      "values": {
+        "beef": 14672.06,
+        "forestry": 81.74,
+        "palmOil": 19694.09,
+        "soy": 1929.43,
+        "cocoaAndCoffee": 3099.08,
+        "cereals": 233521.73,
+        "rootsAndTubers": 110908.84,
+        "otherCrops": 185381.86
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2013,
+      "values": {
+        "beef": 13531.83,
+        "forestry": 108.73,
+        "palmOil": 8836.1,
+        "soy": 2395.37,
+        "cocoaAndCoffee": 3422.99,
+        "cereals": 198656.6,
+        "rootsAndTubers": 109180.28,
+        "otherCrops": 120960.33
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2014,
+      "values": {
+        "beef": 32007.2,
+        "forestry": 214.62,
+        "palmOil": 7561.3,
+        "soy": 824.04,
+        "cocoaAndCoffee": 17589.35,
+        "cereals": 155953.56,
+        "rootsAndTubers": 170283.56,
+        "otherCrops": 48531.5
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2015,
+      "values": {
+        "beef": 32437.16,
+        "forestry": 100.66,
+        "palmOil": 5832.94,
+        "soy": 448.51,
+        "cocoaAndCoffee": 26885.67,
+        "cereals": 137841.4,
+        "rootsAndTubers": 207869.7,
+        "otherCrops": 58159.1
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2016,
+      "values": {
+        "beef": 51388.13,
+        "forestry": 180.56,
+        "palmOil": 10864.9,
+        "soy": 640.78,
+        "cocoaAndCoffee": 29262.37,
+        "cereals": 87083.84,
+        "rootsAndTubers": 251664.55,
+        "otherCrops": 77575.18
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2017,
+      "values": {
+        "beef": 56742.55,
+        "forestry": 229.7,
+        "palmOil": 12127.6,
+        "soy": 1558.06,
+        "cocoaAndCoffee": 18342.05,
+        "cereals": 1255.79,
+        "rootsAndTubers": 196163.2,
+        "otherCrops": 40456.53
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2018,
+      "values": {
+        "beef": 58520.76,
+        "forestry": 93.05,
+        "palmOil": 9676.75,
+        "soy": 983.01,
+        "cocoaAndCoffee": 2105.86,
+        "cereals": 16686.64,
+        "rootsAndTubers": 113508.17,
+        "otherCrops": 20309.72
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2019,
+      "values": {
+        "beef": 50523.04,
+        "forestry": 120.96,
+        "palmOil": 7937.75,
+        "soy": 595.87,
+        "cocoaAndCoffee": 15293.21,
+        "cereals": 175612.94,
+        "rootsAndTubers": 141594.61,
+        "otherCrops": 16098.21
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2020,
+      "values": {
+        "beef": 40337.48,
+        "forestry": 116.12,
+        "palmOil": 6270.85,
+        "soy": 225.59,
+        "cocoaAndCoffee": 12498.08,
+        "cereals": 280049,
+        "rootsAndTubers": 127442.67,
+        "otherCrops": 32841.51
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2021,
+      "values": {
+        "beef": 42814.85,
+        "forestry": 66.67,
+        "palmOil": 9149.39,
+        "soy": 937.16,
+        "cocoaAndCoffee": 23686.08,
+        "cereals": 365226.62,
+        "rootsAndTubers": 214347.6,
+        "otherCrops": 48523.16
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2022,
+      "values": {
+        "beef": 51089.68,
+        "forestry": 162.49,
+        "palmOil": 8015.03,
+        "soy": 358.37,
+        "cocoaAndCoffee": 10676.08,
+        "cereals": 186408.27,
+        "rootsAndTubers": 208484.6,
+        "otherCrops": 43438.69
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2023,
+      "values": {
+        "beef": 44747.34,
+        "forestry": 123.19,
+        "palmOil": 7753.44,
+        "soy": 490.9,
+        "cocoaAndCoffee": 15713.37,
+        "cereals": 278791.38,
+        "rootsAndTubers": 183030.38,
+        "otherCrops": 40412.74
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2001,
+      "values": {
+        "beef": null,
+        "forestry": 148.98,
+        "palmOil": 6017.97,
+        "soy": null,
+        "cocoaAndCoffee": 17729.57,
+        "cereals": 758.88,
+        "rootsAndTubers": 3641.57,
+        "otherCrops": 15452.08
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2002,
+      "values": {
+        "beef": null,
+        "forestry": 405.56,
+        "palmOil": 13520.18,
+        "soy": null,
+        "cocoaAndCoffee": 39774.77,
+        "cereals": 0.17,
+        "rootsAndTubers": 5462.32,
+        "otherCrops": 14321.68
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2003,
+      "values": {
+        "beef": null,
+        "forestry": 172.96,
+        "palmOil": 6118.07,
+        "soy": null,
+        "cocoaAndCoffee": 10975.11,
+        "cereals": 543.36,
+        "rootsAndTubers": 429.64,
+        "otherCrops": 6224.69
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2004,
+      "values": {
+        "beef": 3581.64,
+        "forestry": 91.23,
+        "palmOil": 610.47,
+        "soy": null,
+        "cocoaAndCoffee": 9079.57,
+        "cereals": 1044.47,
+        "rootsAndTubers": 580.9,
+        "otherCrops": 1736.44
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2005,
+      "values": {
+        "beef": null,
+        "forestry": 423.58,
+        "palmOil": 1629.26,
+        "soy": 2256.62,
+        "cocoaAndCoffee": 21160.78,
+        "cereals": 5207.15,
+        "rootsAndTubers": 4497.92,
+        "otherCrops": 5442.15
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2006,
+      "values": {
+        "beef": 294.44,
+        "forestry": 127.63,
+        "palmOil": 739.73,
+        "soy": 1441.81,
+        "cocoaAndCoffee": 13556.03,
+        "cereals": 4048.79,
+        "rootsAndTubers": 3045.66,
+        "otherCrops": 2931.77
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2007,
+      "values": {
+        "beef": null,
+        "forestry": 171.79,
+        "palmOil": 4033.95,
+        "soy": 2538.98,
+        "cocoaAndCoffee": 16261.31,
+        "cereals": 9266.6,
+        "rootsAndTubers": 3792.85,
+        "otherCrops": 3198.33
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2008,
+      "values": {
+        "beef": 3048.06,
+        "forestry": 180.52,
+        "palmOil": 1124.21,
+        "soy": 1423.96,
+        "cocoaAndCoffee": 14359.27,
+        "cereals": 6265.06,
+        "rootsAndTubers": 2758.83,
+        "otherCrops": 8342.95
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2009,
+      "values": {
+        "beef": null,
+        "forestry": 115.86,
+        "palmOil": 2234.76,
+        "soy": 849.45,
+        "cocoaAndCoffee": 17375.35,
+        "cereals": 4279.78,
+        "rootsAndTubers": 1839.6,
+        "otherCrops": 9899.34
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2010,
+      "values": {
+        "beef": null,
+        "forestry": 175.11,
+        "palmOil": 250.77,
+        "soy": null,
+        "cocoaAndCoffee": 8137.42,
+        "cereals": 2149.97,
+        "rootsAndTubers": 1286.19,
+        "otherCrops": 8167.55
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2011,
+      "values": {
+        "beef": null,
+        "forestry": 98.79,
+        "palmOil": 524.36,
+        "soy": null,
+        "cocoaAndCoffee": 13671.95,
+        "cereals": 4955.24,
+        "rootsAndTubers": 4753.63,
+        "otherCrops": 11401.19
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2012,
+      "values": {
+        "beef": null,
+        "forestry": 116.44,
+        "palmOil": 859.79,
+        "soy": null,
+        "cocoaAndCoffee": 13305.76,
+        "cereals": 5146.98,
+        "rootsAndTubers": 6636.8,
+        "otherCrops": 8147.24
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2013,
+      "values": {
+        "beef": null,
+        "forestry": 376.6,
+        "palmOil": 6844.3,
+        "soy": 337.26,
+        "cocoaAndCoffee": 32363.27,
+        "cereals": 5393.62,
+        "rootsAndTubers": 14214.04,
+        "otherCrops": 18339.72
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2014,
+      "values": {
+        "beef": null,
+        "forestry": 630.01,
+        "palmOil": 3237.73,
+        "soy": 2767.59,
+        "cocoaAndCoffee": 55166.39,
+        "cereals": 6145.61,
+        "rootsAndTubers": 13897.27,
+        "otherCrops": 29766.38
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2015,
+      "values": {
+        "beef": null,
+        "forestry": 454.84,
+        "palmOil": 1867.7,
+        "soy": 1133.52,
+        "cocoaAndCoffee": 18318.68,
+        "cereals": 12751.1,
+        "rootsAndTubers": 7243.16,
+        "otherCrops": 13842.97
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2016,
+      "values": {
+        "beef": null,
+        "forestry": 586.64,
+        "palmOil": 2806.97,
+        "soy": 2766.34,
+        "cocoaAndCoffee": 34251.25,
+        "cereals": 41352.67,
+        "rootsAndTubers": 17596.2,
+        "otherCrops": 14049.75
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2017,
+      "values": {
+        "beef": 34559.44,
+        "forestry": 500.28,
+        "palmOil": 585.01,
+        "soy": 1130.91,
+        "cocoaAndCoffee": 32777.08,
+        "cereals": 25170.32,
+        "rootsAndTubers": 15103.08,
+        "otherCrops": 7208.24
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2018,
+      "values": {
+        "beef": 45490.75,
+        "forestry": 1068.04,
+        "palmOil": 718.26,
+        "soy": 1744.54,
+        "cocoaAndCoffee": 48882.06,
+        "cereals": 32627.67,
+        "rootsAndTubers": 13159.94,
+        "otherCrops": 6674.46
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2019,
+      "values": {
+        "beef": 17905.64,
+        "forestry": 244.99,
+        "palmOil": 352.89,
+        "soy": 1848.35,
+        "cocoaAndCoffee": 20255.96,
+        "cereals": 19126.41,
+        "rootsAndTubers": 10587.92,
+        "otherCrops": 16932.81
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2020,
+      "values": {
+        "beef": 11772.03,
+        "forestry": 602.19,
+        "palmOil": 339.89,
+        "soy": 519.29,
+        "cocoaAndCoffee": 33944.13,
+        "cereals": 4803.65,
+        "rootsAndTubers": 1933.4,
+        "otherCrops": 4014.66
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2021,
+      "values": {
+        "beef": 11672.15,
+        "forestry": 758.29,
+        "palmOil": 404.53,
+        "soy": 790.46,
+        "cocoaAndCoffee": 30354.01,
+        "cereals": 4912.75,
+        "rootsAndTubers": 2330.09,
+        "otherCrops": 9765.61
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2022,
+      "values": {
+        "beef": 13113.67,
+        "forestry": 1292.58,
+        "palmOil": 1174.27,
+        "soy": 2920.1,
+        "cocoaAndCoffee": null,
+        "cereals": 20164.45,
+        "rootsAndTubers": 8413.98,
+        "otherCrops": 18135.57
+      }
+    },
+    {
+      "entity": "Ghana",
+      "code": "GHA",
+      "year": 2023,
+      "values": {
+        "beef": 12185.95,
+        "forestry": 797.12,
+        "palmOil": 942.06,
+        "soy": 2303.05,
+        "cocoaAndCoffee": null,
+        "cereals": 17507.32,
+        "rootsAndTubers": 7464.96,
+        "otherCrops": 20089.54
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2001,
+      "values": {
+        "beef": 223.68,
+        "forestry": 24165.25,
+        "palmOil": 162990.02,
+        "soy": null,
+        "cocoaAndCoffee": 1705.55,
+        "cereals": 9837.14,
+        "rootsAndTubers": 68.08,
+        "otherCrops": 5328.28
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2002,
+      "values": {
+        "beef": 172.09,
+        "forestry": 31340.89,
+        "palmOil": 192542.98,
+        "soy": 404.43,
+        "cocoaAndCoffee": 2048.82,
+        "cereals": 11939.78,
+        "rootsAndTubers": 27.76,
+        "otherCrops": 9264.02
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2003,
+      "values": {
+        "beef": 563.27,
+        "forestry": 12434.43,
+        "palmOil": 119755.88,
+        "soy": 612.26,
+        "cocoaAndCoffee": null,
+        "cereals": 7443.87,
+        "rootsAndTubers": 6.84,
+        "otherCrops": 6073.32
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2004,
+      "values": {
+        "beef": 1400.95,
+        "forestry": 69352.78,
+        "palmOil": 406747.5,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 24426.53,
+        "rootsAndTubers": 12.39,
+        "otherCrops": 31790.49
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2005,
+      "values": {
+        "beef": 1570.47,
+        "forestry": 59173.5,
+        "palmOil": 440118.75,
+        "soy": null,
+        "cocoaAndCoffee": 10215.53,
+        "cereals": 22978.31,
+        "rootsAndTubers": 40.9,
+        "otherCrops": 27702.18
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2006,
+      "values": {
+        "beef": 2663.68,
+        "forestry": 61197.62,
+        "palmOil": 540404.2,
+        "soy": 2715.76,
+        "cocoaAndCoffee": 13008.41,
+        "cereals": 32128.95,
+        "rootsAndTubers": 366.88,
+        "otherCrops": 30735.07
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2007,
+      "values": {
+        "beef": 5545.15,
+        "forestry": 83970.21,
+        "palmOil": 486978.62,
+        "soy": 4015.85,
+        "cocoaAndCoffee": 14485.44,
+        "cereals": 26707.02,
+        "rootsAndTubers": 165.18,
+        "otherCrops": 22050.26
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2008,
+      "values": {
+        "beef": 4437.24,
+        "forestry": 74111.07,
+        "palmOil": 554809.9,
+        "soy": 2544.54,
+        "cocoaAndCoffee": 25766.76,
+        "cereals": 13899.49,
+        "rootsAndTubers": 453.92,
+        "otherCrops": 33948.73
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2009,
+      "values": {
+        "beef": 9110.29,
+        "forestry": 60958.64,
+        "palmOil": 807542,
+        "soy": 1651.44,
+        "cocoaAndCoffee": 6519.41,
+        "cereals": 65604.96,
+        "rootsAndTubers": 3410.72,
+        "otherCrops": 31950.35
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "beef": 2932.71,
+        "forestry": 100200.91,
+        "palmOil": 519178.1,
+        "soy": null,
+        "cocoaAndCoffee": 8222.91,
+        "cereals": 14370.42,
+        "rootsAndTubers": 1094.65,
+        "otherCrops": 56661.25
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2011,
+      "values": {
+        "beef": 6205.84,
+        "forestry": 116092.91,
+        "palmOil": 592841.25,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 25715.61,
+        "rootsAndTubers": 2576.5,
+        "otherCrops": 69518.48
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2012,
+      "values": {
+        "beef": 19006.58,
+        "forestry": 137828.11,
+        "palmOil": 806187.06,
+        "soy": 1935.59,
+        "cocoaAndCoffee": 10526.02,
+        "cereals": 98246.86,
+        "rootsAndTubers": 4908.57,
+        "otherCrops": 45357.05
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2013,
+      "values": {
+        "beef": 8650.64,
+        "forestry": 50988.45,
+        "palmOil": 385977.6,
+        "soy": 1763.6,
+        "cocoaAndCoffee": null,
+        "cereals": 55779.82,
+        "rootsAndTubers": null,
+        "otherCrops": 24102.4
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2014,
+      "values": {
+        "beef": 28734.91,
+        "forestry": 33346.25,
+        "palmOil": 481390.2,
+        "soy": null,
+        "cocoaAndCoffee": 726.47,
+        "cereals": 109109.17,
+        "rootsAndTubers": 103.61,
+        "otherCrops": 39685.92
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2015,
+      "values": {
+        "beef": 6402.78,
+        "forestry": 43666.06,
+        "palmOil": 314382.06,
+        "soy": 18762.86,
+        "cocoaAndCoffee": 3896.16,
+        "cereals": 23371.88,
+        "rootsAndTubers": 1354.32,
+        "otherCrops": 77311.79
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2016,
+      "values": {
+        "beef": 11515.19,
+        "forestry": 72710.3,
+        "palmOil": 261041.98,
+        "soy": null,
+        "cocoaAndCoffee": 5171.52,
+        "cereals": 28641.88,
+        "rootsAndTubers": 544.26,
+        "otherCrops": 147198.03
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2017,
+      "values": {
+        "beef": 4348.48,
+        "forestry": 49859.65,
+        "palmOil": 189772.02,
+        "soy": null,
+        "cocoaAndCoffee": 2702.75,
+        "cereals": 19748.74,
+        "rootsAndTubers": null,
+        "otherCrops": 93386.15
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2018,
+      "values": {
+        "beef": 5913.58,
+        "forestry": 35919.41,
+        "palmOil": 185446.38,
+        "soy": null,
+        "cocoaAndCoffee": 5621.32,
+        "cereals": 16491.93,
+        "rootsAndTubers": 652.13,
+        "otherCrops": 82860.02
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "beef": 9596.2,
+        "forestry": 37910.52,
+        "palmOil": 124941.66,
+        "soy": null,
+        "cocoaAndCoffee": 4082.1,
+        "cereals": 18668.26,
+        "rootsAndTubers": 5696.32,
+        "otherCrops": 74654.49
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2020,
+      "values": {
+        "beef": 10993.27,
+        "forestry": 18141.07,
+        "palmOil": 94225.01,
+        "soy": 1641.73,
+        "cocoaAndCoffee": 1030.01,
+        "cereals": 9876.59,
+        "rootsAndTubers": 807.69,
+        "otherCrops": 18633.55
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2021,
+      "values": {
+        "beef": 13682.51,
+        "forestry": 10654.35,
+        "palmOil": 54976.68,
+        "soy": 4278.33,
+        "cocoaAndCoffee": null,
+        "cereals": 15153.48,
+        "rootsAndTubers": 393.25,
+        "otherCrops": 14035.66
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2022,
+      "values": {
+        "beef": 9255.22,
+        "forestry": 5633.73,
+        "palmOil": 47497.35,
+        "soy": 7908.52,
+        "cocoaAndCoffee": 333.95,
+        "cereals": 3989.9,
+        "rootsAndTubers": 166.41,
+        "otherCrops": 13653.66
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2023,
+      "values": {
+        "beef": 8083.75,
+        "forestry": 5805.08,
+        "palmOil": 67376.75,
+        "soy": 3651.87,
+        "cocoaAndCoffee": 300.45,
+        "cereals": 10260.08,
+        "rootsAndTubers": 301.99,
+        "otherCrops": 10520.51
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2001,
+      "values": {
+        "beef": 8199.58,
+        "forestry": null,
+        "palmOil": 20427.98,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 12534.78,
+        "rootsAndTubers": 1336.57,
+        "otherCrops": 52123.45
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2002,
+      "values": {
+        "beef": 10757.24,
+        "forestry": null,
+        "palmOil": 16625.45,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 464.42,
+        "rootsAndTubers": 4.02,
+        "otherCrops": 64372.82
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2003,
+      "values": {
+        "beef": 11497.91,
+        "forestry": null,
+        "palmOil": 10598.22,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 136.62,
+        "rootsAndTubers": null,
+        "otherCrops": 33656.76
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2004,
+      "values": {
+        "beef": 16042.39,
+        "forestry": null,
+        "palmOil": 18465.75,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 237.13,
+        "rootsAndTubers": null,
+        "otherCrops": 33723.45
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2005,
+      "values": {
+        "beef": 14855.57,
+        "forestry": null,
+        "palmOil": 26473.76,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 459.26,
+        "rootsAndTubers": null,
+        "otherCrops": 32906.26
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2006,
+      "values": {
+        "beef": 10520,
+        "forestry": null,
+        "palmOil": 23644.65,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 39155.19,
+        "rootsAndTubers": 105.54,
+        "otherCrops": 26969.27
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2007,
+      "values": {
+        "beef": 8320.58,
+        "forestry": null,
+        "palmOil": 31319.69,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 15716.58,
+        "rootsAndTubers": 2387.14,
+        "otherCrops": 62138.2
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2008,
+      "values": {
+        "beef": 5875.18,
+        "forestry": 5365.33,
+        "palmOil": 27437.66,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 36221.82,
+        "rootsAndTubers": 1395.22,
+        "otherCrops": 45221.94
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2009,
+      "values": {
+        "beef": 6263.09,
+        "forestry": 42591.67,
+        "palmOil": 65384.98,
+        "soy": null,
+        "cocoaAndCoffee": 101.84,
+        "cereals": 20992.47,
+        "rootsAndTubers": 2386.92,
+        "otherCrops": 86820.47
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2010,
+      "values": {
+        "beef": 3292.93,
+        "forestry": 48487.81,
+        "palmOil": 30976.79,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 664.49,
+        "rootsAndTubers": 2842.62,
+        "otherCrops": 93599.26
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2011,
+      "values": {
+        "beef": 2942.11,
+        "forestry": 44115.39,
+        "palmOil": 89359.42,
+        "soy": null,
+        "cocoaAndCoffee": 321.54,
+        "cereals": 8952.53,
+        "rootsAndTubers": 67.59,
+        "otherCrops": 18623.27
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2012,
+      "values": {
+        "beef": 6958.11,
+        "forestry": 79818,
+        "palmOil": 134382.05,
+        "soy": null,
+        "cocoaAndCoffee": 298.35,
+        "cereals": 13837.67,
+        "rootsAndTubers": 105.52,
+        "otherCrops": 27587.57
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2013,
+      "values": {
+        "beef": 4153.18,
+        "forestry": 34569.18,
+        "palmOil": 76924.47,
+        "soy": null,
+        "cocoaAndCoffee": 159.51,
+        "cereals": 6377.84,
+        "rootsAndTubers": 67.95,
+        "otherCrops": 13488.61
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2014,
+      "values": {
+        "beef": 13490.85,
+        "forestry": 30899.33,
+        "palmOil": 84122.8,
+        "soy": null,
+        "cocoaAndCoffee": 243.92,
+        "cereals": 23067.02,
+        "rootsAndTubers": 159.55,
+        "otherCrops": 14478.56
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2015,
+      "values": {
+        "beef": 4804.53,
+        "forestry": 1653.33,
+        "palmOil": 107494.43,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": 327.36,
+        "rootsAndTubers": 0.39,
+        "otherCrops": 164.42
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2016,
+      "values": {
+        "beef": 7181.56,
+        "forestry": null,
+        "palmOil": 162770.9,
+        "soy": null,
+        "cocoaAndCoffee": 1.49,
+        "cereals": 785.94,
+        "rootsAndTubers": 0.54,
+        "otherCrops": 133.28
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2017,
+      "values": {
+        "beef": 7328.44,
+        "forestry": null,
+        "palmOil": 149241.45,
+        "soy": null,
+        "cocoaAndCoffee": 1.33,
+        "cereals": 875.29,
+        "rootsAndTubers": 0.41,
+        "otherCrops": 123.57
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2018,
+      "values": {
+        "beef": 7407,
+        "forestry": null,
+        "palmOil": 135963.4,
+        "soy": null,
+        "cocoaAndCoffee": 0.56,
+        "cereals": 536.49,
+        "rootsAndTubers": 0.18,
+        "otherCrops": 60.03
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2019,
+      "values": {
+        "beef": 11314.49,
+        "forestry": null,
+        "palmOil": 102727.67,
+        "soy": null,
+        "cocoaAndCoffee": 0.09,
+        "cereals": 155.79,
+        "rootsAndTubers": 0.08,
+        "otherCrops": 26.22
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2020,
+      "values": {
+        "beef": 17154.69,
+        "forestry": null,
+        "palmOil": 28531.06,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": null,
+        "rootsAndTubers": null,
+        "otherCrops": 11.06
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2021,
+      "values": {
+        "beef": 22920.74,
+        "forestry": null,
+        "palmOil": 28094.86,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": null,
+        "rootsAndTubers": null,
+        "otherCrops": null
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2022,
+      "values": {
+        "beef": 26220.6,
+        "forestry": null,
+        "palmOil": 21131.32,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": null,
+        "rootsAndTubers": null,
+        "otherCrops": null
+      }
+    },
+    {
+      "entity": "Malaysia",
+      "code": "MYS",
+      "year": 2023,
+      "values": {
+        "beef": 22098.67,
+        "forestry": null,
+        "palmOil": 27100.22,
+        "soy": null,
+        "cocoaAndCoffee": null,
+        "cereals": null,
+        "rootsAndTubers": null,
+        "otherCrops": null
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2001,
+      "values": {
+        "beef": 27678.51,
+        "forestry": 10.92,
+        "palmOil": 291.09,
+        "soy": null,
+        "cocoaAndCoffee": 975.83,
+        "cereals": 439.61,
+        "rootsAndTubers": 769.54,
+        "otherCrops": 3041.19
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2002,
+      "values": {
+        "beef": 31668.49,
+        "forestry": 25.51,
+        "palmOil": 185.64,
+        "soy": 3.88,
+        "cocoaAndCoffee": 430.56,
+        "cereals": 1574.44,
+        "rootsAndTubers": 237.63,
+        "otherCrops": 2026.01
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2003,
+      "values": {
+        "beef": 31587.99,
+        "forestry": 12.52,
+        "palmOil": 393.51,
+        "soy": 19.54,
+        "cocoaAndCoffee": 546.11,
+        "cereals": 760.83,
+        "rootsAndTubers": 331.28,
+        "otherCrops": 1641.81
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2004,
+      "values": {
+        "beef": 42363.79,
+        "forestry": 16.47,
+        "palmOil": 419.77,
+        "soy": 2.4,
+        "cocoaAndCoffee": 848.77,
+        "cereals": 3175.15,
+        "rootsAndTubers": 904.03,
+        "otherCrops": 2034.43
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2005,
+      "values": {
+        "beef": 65504.61,
+        "forestry": 23.16,
+        "palmOil": 1096.78,
+        "soy": 35.17,
+        "cocoaAndCoffee": 2417.5,
+        "cereals": 4889.82,
+        "rootsAndTubers": 1453.1,
+        "otherCrops": 5998.63
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2006,
+      "values": {
+        "beef": 37016.64,
+        "forestry": 17.16,
+        "palmOil": 1650.36,
+        "soy": 0.98,
+        "cocoaAndCoffee": 634.24,
+        "cereals": 2952.37,
+        "rootsAndTubers": 609.86,
+        "otherCrops": 2010.79
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2007,
+      "values": {
+        "beef": 52317.25,
+        "forestry": 24.01,
+        "palmOil": 4119.44,
+        "soy": 2.42,
+        "cocoaAndCoffee": 668.87,
+        "cereals": 2164.33,
+        "rootsAndTubers": 439.63,
+        "otherCrops": 3760.37
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2008,
+      "values": {
+        "beef": 58230.14,
+        "forestry": 23.5,
+        "palmOil": 3779.09,
+        "soy": 4.15,
+        "cocoaAndCoffee": 1612.32,
+        "cereals": 638.43,
+        "rootsAndTubers": 662.65,
+        "otherCrops": 5811.4
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2009,
+      "values": {
+        "beef": 87825.93,
+        "forestry": 30.43,
+        "palmOil": 2823.79,
+        "soy": 0.45,
+        "cocoaAndCoffee": 1612.09,
+        "cereals": 1511.83,
+        "rootsAndTubers": 1103.95,
+        "otherCrops": 7779.93
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2010,
+      "values": {
+        "beef": 38419.14,
+        "forestry": 30.01,
+        "palmOil": 7687.52,
+        "soy": 15.88,
+        "cocoaAndCoffee": 11312.58,
+        "cereals": 6032,
+        "rootsAndTubers": 4441.52,
+        "otherCrops": 12911.18
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2011,
+      "values": {
+        "beef": 3629.54,
+        "forestry": 42.47,
+        "palmOil": 2147.11,
+        "soy": 1.96,
+        "cocoaAndCoffee": 6458.6,
+        "cereals": 20129.84,
+        "rootsAndTubers": 7797.71,
+        "otherCrops": 26640.09
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2012,
+      "values": {
+        "beef": 8736.29,
+        "forestry": 60.49,
+        "palmOil": 7222.67,
+        "soy": 31.69,
+        "cocoaAndCoffee": 23089.63,
+        "cereals": 41770.1,
+        "rootsAndTubers": 16668.46,
+        "otherCrops": 42770.45
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2013,
+      "values": {
+        "beef": 5620.27,
+        "forestry": 109.38,
+        "palmOil": 11523.62,
+        "soy": 23.43,
+        "cocoaAndCoffee": 13924.11,
+        "cereals": 28958.71,
+        "rootsAndTubers": 10370.84,
+        "otherCrops": 26719.63
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2014,
+      "values": {
+        "beef": 10077.03,
+        "forestry": 132.48,
+        "palmOil": 10109.15,
+        "soy": 6.52,
+        "cocoaAndCoffee": 33129,
+        "cereals": 17524.62,
+        "rootsAndTubers": 686.02,
+        "otherCrops": 20989.37
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2015,
+      "values": {
+        "beef": 5630.38,
+        "forestry": 71.76,
+        "palmOil": 8742.28,
+        "soy": 2.56,
+        "cocoaAndCoffee": 28841.13,
+        "cereals": 13407.42,
+        "rootsAndTubers": 3206.11,
+        "otherCrops": 18125.32
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2016,
+      "values": {
+        "beef": 6161.95,
+        "forestry": 132.6,
+        "palmOil": 9736.73,
+        "soy": 8.94,
+        "cocoaAndCoffee": 36281.56,
+        "cereals": 13196.82,
+        "rootsAndTubers": 6641.81,
+        "otherCrops": 33407.54
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2017,
+      "values": {
+        "beef": 9047.03,
+        "forestry": 351.21,
+        "palmOil": 4705.63,
+        "soy": 14.73,
+        "cocoaAndCoffee": 21669.74,
+        "cereals": 25996.34,
+        "rootsAndTubers": 18673.66,
+        "otherCrops": 41617.55
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2018,
+      "values": {
+        "beef": 36789.37,
+        "forestry": 139.94,
+        "palmOil": 8925.98,
+        "soy": 14.23,
+        "cocoaAndCoffee": 8491.04,
+        "cereals": 4914.64,
+        "rootsAndTubers": 5960.86,
+        "otherCrops": 32036.51
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2019,
+      "values": {
+        "beef": 37844.42,
+        "forestry": 99.5,
+        "palmOil": 7309.55,
+        "soy": 5.64,
+        "cocoaAndCoffee": 11051.03,
+        "cereals": 13565.08,
+        "rootsAndTubers": 9832.17,
+        "otherCrops": 34013.56
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2020,
+      "values": {
+        "beef": 83202.09,
+        "forestry": 75.05,
+        "palmOil": 10008.18,
+        "soy": 171.26,
+        "cocoaAndCoffee": 6062.08,
+        "cereals": 6245.07,
+        "rootsAndTubers": 3708.24,
+        "otherCrops": 24067.88
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2021,
+      "values": {
+        "beef": 3699.35,
+        "forestry": 134.64,
+        "palmOil": 2246.03,
+        "soy": 64.18,
+        "cocoaAndCoffee": 2104.67,
+        "cereals": 2258.76,
+        "rootsAndTubers": 1521.22,
+        "otherCrops": 5042.3
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2022,
+      "values": {
+        "beef": 85319.05,
+        "forestry": 90.49,
+        "palmOil": 3036.29,
+        "soy": 167.3,
+        "cocoaAndCoffee": 6360.12,
+        "cereals": 2535.88,
+        "rootsAndTubers": 3100.61,
+        "otherCrops": 10085.39
+      }
+    },
+    {
+      "entity": "Peru",
+      "code": "PER",
+      "year": 2023,
+      "values": {
+        "beef": 49589.6,
+        "forestry": 124.33,
+        "palmOil": 2899.22,
+        "soy": 95.6,
+        "cocoaAndCoffee": 3448.58,
+        "cereals": 2277.64,
+        "rootsAndTubers": 1966.62,
+        "otherCrops": 7899.42
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2001,
+      "values": {
+        "beef": 1575930.1,
+        "forestry": 19269.74,
+        "palmOil": 3710.41,
+        "soy": 229063.42,
+        "cocoaAndCoffee": 5893.85,
+        "cereals": 79935.5,
+        "rootsAndTubers": 13735.01,
+        "otherCrops": 134894.97
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2002,
+      "values": {
+        "beef": 2330946.8,
+        "forestry": 20346.58,
+        "palmOil": 2832.38,
+        "soy": 338352.4,
+        "cocoaAndCoffee": 5696.01,
+        "cereals": 104246.74,
+        "rootsAndTubers": 10427.28,
+        "otherCrops": 119420.78
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2003,
+      "values": {
+        "beef": 2142785.2,
+        "forestry": 23041.2,
+        "palmOil": 2233.95,
+        "soy": 487538.4,
+        "cocoaAndCoffee": 7067.98,
+        "cereals": 123090.35,
+        "rootsAndTubers": 15943.46,
+        "otherCrops": 188781.19
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2004,
+      "values": {
+        "beef": 2738367.8,
+        "forestry": 26718.71,
+        "palmOil": 3356.29,
+        "soy": 521036.97,
+        "cocoaAndCoffee": 7012.68,
+        "cereals": 214282.3,
+        "rootsAndTubers": 12087.88,
+        "otherCrops": 221318.5
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2005,
+      "values": {
+        "beef": 2555629.2,
+        "forestry": 31017.69,
+        "palmOil": 4236.39,
+        "soy": 261951.84,
+        "cocoaAndCoffee": 8827.68,
+        "cereals": 253130.97,
+        "rootsAndTubers": 11132.09,
+        "otherCrops": 209697.31
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2006,
+      "values": {
+        "beef": 2064097.8,
+        "forestry": 31118.59,
+        "palmOil": 8739.45,
+        "soy": 212654.77,
+        "cocoaAndCoffee": 8842.42,
+        "cereals": 92227.53,
+        "rootsAndTubers": 12762.61,
+        "otherCrops": 147369.62
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2007,
+      "values": {
+        "beef": 1907007.1,
+        "forestry": 37865.63,
+        "palmOil": 22556.84,
+        "soy": 244547.22,
+        "cocoaAndCoffee": 6707.35,
+        "cereals": 274803.72,
+        "rootsAndTubers": 17372.32,
+        "otherCrops": 201405.08
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2008,
+      "values": {
+        "beef": 1734052.9,
+        "forestry": 40133.15,
+        "palmOil": 34102.31,
+        "soy": 363268.62,
+        "cocoaAndCoffee": 17476.31,
+        "cereals": 354705.2,
+        "rootsAndTubers": 35595.03,
+        "otherCrops": 237013.34
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2009,
+      "values": {
+        "beef": 1312295,
+        "forestry": 28292.15,
+        "palmOil": 20472.24,
+        "soy": 194287.14,
+        "cocoaAndCoffee": 23559.67,
+        "cereals": 292292.34,
+        "rootsAndTubers": 15519.7,
+        "otherCrops": 151179.69
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2010,
+      "values": {
+        "beef": 1780634.6,
+        "forestry": 37713.29,
+        "palmOil": 16812.45,
+        "soy": 292062.8,
+        "cocoaAndCoffee": 24776.33,
+        "cereals": 398809.44,
+        "rootsAndTubers": 13878.39,
+        "otherCrops": 160503.81
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2011,
+      "values": {
+        "beef": 1261807.8,
+        "forestry": 51218.97,
+        "palmOil": 11086.16,
+        "soy": 356630.25,
+        "cocoaAndCoffee": 13083.35,
+        "cereals": 215048.1,
+        "rootsAndTubers": 12374.54,
+        "otherCrops": 152358.58
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2012,
+      "values": {
+        "beef": 1575620.5,
+        "forestry": 83549.05,
+        "palmOil": 34346.12,
+        "soy": 374828.5,
+        "cocoaAndCoffee": 40313.96,
+        "cereals": 339037.9,
+        "rootsAndTubers": 28856.19,
+        "otherCrops": 239126.9
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2013,
+      "values": {
+        "beef": 1024573.9,
+        "forestry": 65008.07,
+        "palmOil": 25935.11,
+        "soy": 175047.48,
+        "cocoaAndCoffee": 21907.3,
+        "cereals": 276472.53,
+        "rootsAndTubers": 27222.69,
+        "otherCrops": 168764
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2014,
+      "values": {
+        "beef": 1482662.1,
+        "forestry": 74120.55,
+        "palmOil": 30393.78,
+        "soy": 223138.92,
+        "cocoaAndCoffee": 64653.8,
+        "cereals": 233595.98,
+        "rootsAndTubers": 15319.75,
+        "otherCrops": 136101.05
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2015,
+      "values": {
+        "beef": 1289159.4,
+        "forestry": 62091.05,
+        "palmOil": 26409.58,
+        "soy": 145495.84,
+        "cocoaAndCoffee": 48071.02,
+        "cereals": 108897.48,
+        "rootsAndTubers": 8331.16,
+        "otherCrops": 80243.92
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2016,
+      "values": {
+        "beef": 2090481.5,
+        "forestry": 85919.57,
+        "palmOil": 36090.32,
+        "soy": 223373.2,
+        "cocoaAndCoffee": 61546.35,
+        "cereals": 269506.97,
+        "rootsAndTubers": 15884.56,
+        "otherCrops": 213345.23
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2017,
+      "values": {
+        "beef": 1910411.9,
+        "forestry": 114252.13,
+        "palmOil": 17373.74,
+        "soy": 198093.69,
+        "cocoaAndCoffee": 67864.79,
+        "cereals": 287448.97,
+        "rootsAndTubers": 30794.7,
+        "otherCrops": 264574.06
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2018,
+      "values": {
+        "beef": 1604000.4,
+        "forestry": 81192.16,
+        "palmOil": 12245.1,
+        "soy": 173818.3,
+        "cocoaAndCoffee": 45081.83,
+        "cereals": 204696.58,
+        "rootsAndTubers": 16742.75,
+        "otherCrops": 205586.4
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2019,
+      "values": {
+        "beef": 1674128.5,
+        "forestry": 83062.16,
+        "palmOil": 10466.67,
+        "soy": 172546.48,
+        "cocoaAndCoffee": 35110.24,
+        "cereals": 224088.56,
+        "rootsAndTubers": 21085.22,
+        "otherCrops": 165803.77
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2020,
+      "values": {
+        "beef": 1868767,
+        "forestry": 74422.4,
+        "palmOil": 20897.35,
+        "soy": 221444.94,
+        "cocoaAndCoffee": 14149.01,
+        "cereals": 127407.27,
+        "rootsAndTubers": 19352.56,
+        "otherCrops": 120213.53
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2021,
+      "values": {
+        "beef": 1822913.8,
+        "forestry": 79336.74,
+        "palmOil": 12770.31,
+        "soy": 207047.47,
+        "cocoaAndCoffee": 6078.26,
+        "cereals": 124542.44,
+        "rootsAndTubers": 20114.4,
+        "otherCrops": 111401.88
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2022,
+      "values": {
+        "beef": 2036088.4,
+        "forestry": 79765.7,
+        "palmOil": 13636.46,
+        "soy": 160061.8,
+        "cocoaAndCoffee": 16026.5,
+        "cereals": 207336,
+        "rootsAndTubers": 31483.36,
+        "otherCrops": 101530.79
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2023,
+      "values": {
+        "beef": 1351073.1,
+        "forestry": 95931.73,
+        "palmOil": 9220.71,
+        "soy": 22772.07,
+        "cocoaAndCoffee": 10932.58,
+        "cereals": 148236.11,
+        "rootsAndTubers": 26153.03,
+        "otherCrops": 103442.71
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "beef": 1986771.8,
+        "forestry": 653048.7,
+        "palmOil": 213501.66,
+        "soy": 248471.73,
+        "cocoaAndCoffee": 117463.27,
+        "cereals": 297136.9,
+        "rootsAndTubers": 71681.36,
+        "otherCrops": 580088.56
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "beef": 2744668.2,
+        "forestry": 656016.2,
+        "palmOil": 247531.69,
+        "soy": 362176.9,
+        "cocoaAndCoffee": 171051.7,
+        "cereals": 350011.94,
+        "rootsAndTubers": 79265.17,
+        "otherCrops": 541251.7
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "beef": 2502877.2,
+        "forestry": 626467.44,
+        "palmOil": 168977.48,
+        "soy": 502083.28,
+        "cocoaAndCoffee": 94643.43,
+        "cereals": 323649.97,
+        "rootsAndTubers": 73782.89,
+        "otherCrops": 533173.44
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "beef": 3215815.8,
+        "forestry": 846619.1,
+        "palmOil": 454721.62,
+        "soy": 526912.2,
+        "cocoaAndCoffee": 61476.04,
+        "cereals": 554610.94,
+        "rootsAndTubers": 58967.62,
+        "otherCrops": 644110.56
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "beef": 2948671.5,
+        "forestry": 809817.3,
+        "palmOil": 499971.97,
+        "soy": 273759.7,
+        "cocoaAndCoffee": 79904.58,
+        "cereals": 612503,
+        "rootsAndTubers": 70515.93,
+        "otherCrops": 634214.56
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "beef": 2435233.8,
+        "forestry": 881312.2,
+        "palmOil": 611318.06,
+        "soy": 234558.6,
+        "cocoaAndCoffee": 104755.68,
+        "cereals": 578514.6,
+        "rootsAndTubers": 205205.84,
+        "otherCrops": 769673.4
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "beef": 2297569.8,
+        "forestry": 972373.56,
+        "palmOil": 576320.7,
+        "soy": 275876.38,
+        "cocoaAndCoffee": 95024.99,
+        "cereals": 801281.9,
+        "rootsAndTubers": 308860.38,
+        "otherCrops": 763717.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "beef": 2109345.2,
+        "forestry": 792430.44,
+        "palmOil": 647689.5,
+        "soy": 376665.8,
+        "cocoaAndCoffee": 149767.28,
+        "cereals": 858389.25,
+        "rootsAndTubers": 321926.47,
+        "otherCrops": 808908.7
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "beef": 1716967,
+        "forestry": 646526.6,
+        "palmOil": 932284.4,
+        "soy": 209321.9,
+        "cocoaAndCoffee": 161909.38,
+        "cereals": 870862.2,
+        "rootsAndTubers": 449171.03,
+        "otherCrops": 813080.75
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "beef": 2135042.8,
+        "forestry": 517161.28,
+        "palmOil": 628664.2,
+        "soy": 325558.84,
+        "cocoaAndCoffee": 118352.47,
+        "cereals": 924953.1,
+        "rootsAndTubers": 347790.9,
+        "otherCrops": 936392.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "beef": 1593944.9,
+        "forestry": 537026.75,
+        "palmOil": 744543,
+        "soy": 390819.56,
+        "cocoaAndCoffee": 122617.58,
+        "cereals": 611027.56,
+        "rootsAndTubers": 189637.27,
+        "otherCrops": 803915.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "beef": 1953886.5,
+        "forestry": 656961.5,
+        "palmOil": 1045099.75,
+        "soy": 459270.22,
+        "cocoaAndCoffee": 160503.81,
+        "cereals": 942425.8,
+        "rootsAndTubers": 254080.5,
+        "otherCrops": 1040372.44
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "beef": 1328672.9,
+        "forestry": 540373.3,
+        "palmOil": 555717.8,
+        "soy": 225012.11,
+        "cocoaAndCoffee": 171024.94,
+        "cereals": 757953.2,
+        "rootsAndTubers": 281422.44,
+        "otherCrops": 816052.1
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "beef": 2128742.5,
+        "forestry": 937682.75,
+        "palmOil": 679845.4,
+        "soy": 296905.66,
+        "cocoaAndCoffee": 367711.97,
+        "cereals": 821058.9,
+        "rootsAndTubers": 361172.47,
+        "otherCrops": 891723.94
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "beef": 1827535.1,
+        "forestry": 844046.5,
+        "palmOil": 493056.88,
+        "soy": 202735.03,
+        "cocoaAndCoffee": 221226.23,
+        "cereals": 566891.75,
+        "rootsAndTubers": 310101.1,
+        "otherCrops": 652337.75
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "beef": 2829457,
+        "forestry": 999582.5,
+        "palmOil": 524611.25,
+        "soy": 264382.72,
+        "cocoaAndCoffee": 346203.78,
+        "cereals": 690321,
+        "rootsAndTubers": 434389.56,
+        "otherCrops": 1054770.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "beef": 2626452.2,
+        "forestry": 650345.8,
+        "palmOil": 451079.4,
+        "soy": 227661.39,
+        "cocoaAndCoffee": 403825.34,
+        "cereals": 702796.7,
+        "rootsAndTubers": 516525.84,
+        "otherCrops": 1168173.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "beef": 2235690.5,
+        "forestry": 569861.56,
+        "palmOil": 406995.34,
+        "soy": 200260.11,
+        "cocoaAndCoffee": 227223,
+        "cereals": 561552.4,
+        "rootsAndTubers": 279927.88,
+        "otherCrops": 725025.25
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "beef": 2242158.5,
+        "forestry": 522568.97,
+        "palmOil": 288372.28,
+        "soy": 205136.36,
+        "cocoaAndCoffee": 219736.95,
+        "cereals": 692064.06,
+        "rootsAndTubers": 302738.4,
+        "otherCrops": 792969
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "beef": 2369634.5,
+        "forestry": 462588,
+        "palmOil": 190255.6,
+        "soy": 241050.3,
+        "cocoaAndCoffee": 195479.8,
+        "cereals": 643393.25,
+        "rootsAndTubers": 284141.03,
+        "otherCrops": 572030.5
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "beef": 2371824.2,
+        "forestry": 561855.4,
+        "palmOil": 142589.97,
+        "soy": 233279.28,
+        "cocoaAndCoffee": 179519.39,
+        "cereals": 700638.1,
+        "rootsAndTubers": 348172.5,
+        "otherCrops": 567995
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "beef": 2628400.8,
+        "forestry": 617459.06,
+        "palmOil": 130549.4,
+        "soy": 197311.9,
+        "cocoaAndCoffee": 92512.13,
+        "cereals": 680055.1,
+        "rootsAndTubers": 355325.06,
+        "otherCrops": 649368.25
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "beef": 1913740.4,
+        "forestry": 585095.7,
+        "palmOil": 147967.45,
+        "soy": 52916.07,
+        "cocoaAndCoffee": 117592.37,
+        "cereals": 701549.06,
+        "rootsAndTubers": 341069.56,
+        "otherCrops": 602334.94
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "factory-farmed-meat",
+  "title": "Factory-Farmed Meat",
+  "everydayObject": "A packaged burger, chicken breast, or pork chop on your plate",
+  "category": "food",
+  "tags": ["animal-welfare", "factory-farming", "confinement", "emissions"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": true,
+    "severity": "moderate",
+    "label": "Contains documented statistics and descriptions of intensive animal confinement and slaughter.",
+    "blurMediaByDefault": true
+  },
+  "surface": {
+    "headline": "A convenient, everyday source of protein",
+    "summary": "Supermarket packaging and food advertising present meat as a clean, wholesome staple sourced from sunny green pastures and idyllic family farms.",
+    "commonPerceptions": [
+      "Farmed animals roam outdoors with room to move freely.",
+      "Modern meat production is small-scale or strictly humane by default.",
+      "Meat has a similar environmental footprint to most other foods."
+    ]
+  },
+  "reality": {
+    "headline": "Industrial confinement at an almost unimaginable scale",
+    "summary": "The vast majority of meat worldwide comes from intensive industrial farms where billions of animals spend short lives in extreme crowding, restricted movement, or indoor sheds bred for rapid weight gain rather than health.",
+    "keyFacts": [
+      {
+        "statement": "Over 86.3 billion major land animals were slaughtered globally for meat in 2024 alone, including 78.5 billion chickens and 1.49 billion pigs.",
+        "citationId": "owid-fao-slaughter"
+      },
+      {
+        "statement": "Selective breeding in industrial poultry has pushed broiler chickens to grow so rapidly that skeletal disorders and restricted mobility are widespread before slaughter at roughly six weeks of age.",
+        "citationId": "owid-animal-welfare"
+      },
+      {
+        "statement": "Beef from beef herds generates roughly 99.5 kg of CO2-equivalents per kilogram of food—more than 30 times tofu (3.2 kg) and 100 times peas (1.0 kg).",
+        "citationId": "owid-food-ghg"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "land-animals-slaughtered-2024",
+      "label": "Land animals slaughtered (2024)",
+      "value": "86.3B",
+      "unit": "animals / year",
+      "context": "Combined global slaughter across chickens, ducks, pigs, sheep, goats, turkeys, and cattle—excluding tens of billions of farmed and wild-caught fish.",
+      "citationId": "owid-fao-slaughter",
+      "datasetId": "animals-slaughtered-for-meat"
+    },
+    {
+      "id": "chickens-slaughtered-2024",
+      "label": "Chickens slaughtered (2024)",
+      "value": "78.5B",
+      "unit": "chickens / year",
+      "context": "Chickens account for over 90% of all land animals killed for meat globally each year.",
+      "citationId": "owid-fao-slaughter",
+      "datasetId": "animals-slaughtered-for-meat"
+    },
+    {
+      "id": "beef-supply-chain-emissions",
+      "label": "Beef carbon footprint",
+      "value": "99.5",
+      "unit": "kg CO2eq per kg",
+      "context": "Driven primarily by farm-level methane and deforestation/land-use change rather than transport or packaging.",
+      "citationId": "owid-food-ghg",
+      "datasetId": "food-emissions-supply-chain"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Breeding & Hatcheries",
+      "locationHint": "Industrial breeding facilities worldwide",
+      "whatHappens": "Animals are genetically selected for maximum growth speed and feed conversion ratio.",
+      "hiddenCost": "Rapid weight gain strains hearts, lungs, and legs; surplus or low-value offspring are routinely culled.",
+      "citationId": "owid-animal-welfare"
+    },
+    {
+      "order": 2,
+      "stage": "Intensive Grow-Out & Confinement",
+      "locationHint": "Windowless sheds, feedlots, and gestation/farrowing crates",
+      "whatHappens": "Thousands of birds or hundreds of pigs are raised indoors in densely stocked pens on high-calorie feed crops.",
+      "hiddenCost": "Animals lack space to express natural behaviors such as foraging, rooting, or spreading wings; routine antibiotic use fuels resistance.",
+      "citationId": "owid-animal-welfare"
+    },
+    {
+      "order": 3,
+      "stage": "Transport & Slaughter",
+      "locationHint": "High-throughput processing plants",
+      "whatHappens": "Animals are loaded into cramped transport trucks and processed on high-speed automated slaughter lines.",
+      "hiddenCost": "Heat stress, injury during transit, and high line speeds create severe animal welfare failures and hazardous conditions for slaughterhouse workers.",
+      "citationId": "owid-fao-slaughter"
+    },
+    {
+      "order": 4,
+      "stage": "Packaging & Retail",
+      "locationHint": "Supermarkets & fast-food chains",
+      "whatHappens": "Cuts are trimmed, plastic-wrapped, and marketed with pastoral imagery that conceals the production system.",
+      "hiddenCost": "Consumers see a uniform, low-priced product while environmental, public-health, and welfare costs remain externalized.",
+      "citationId": "owid-food-ghg"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "animals-slaughtered-for-meat",
+      "title": "Global Land Animals Slaughtered for Meat (1961–2024)",
+      "subtitle": "Annual slaughter counts across major species show the rapid industrialization of meat production.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World"],
+      "seriesKeys": ["chicken", "duck", "pig", "sheep", "goat", "turkey", "cattle"],
+      "note": "Counts exclude pre-slaughter farm mortality and aquatic animals."
+    },
+    {
+      "datasetId": "food-emissions-supply-chain",
+      "title": "Greenhouse Gas Footprint by Food & Supply Chain Stage",
+      "subtitle": "Comparing animal products against plant proteins per kilogram of food.",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": [
+        "Beef (beef herd)",
+        "Pig Meat",
+        "Poultry Meat",
+        "Eggs",
+        "Tofu",
+        "Peas"
+      ],
+      "seriesKeys": [
+        "landUseChange",
+        "farm",
+        "animalFeed",
+        "processing",
+        "transport",
+        "retail",
+        "packaging",
+        "losses"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Shift meals toward plant proteins",
+      "description": "Replacing even a portion of beef, pork, and poultry meals with legumes, tofu, tempeh, or whole grains directly reduces both animal demand and emissions.",
+      "impactLevel": "individual",
+      "learnMoreUrl": "https://ourworldindata.org/environmental-impacts-of-food"
+    },
+    {
+      "title": "Support higher-welfare standards and confinement bans",
+      "description": "Advocate for policies banning extreme confinement (such as gestation crates and overcrowded broiler sheds) and requiring transparent labeling of farming systems.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/animal-welfare"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-fao-slaughter",
+      "title": "Land animals slaughtered for meat (1961–2024)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/animals-slaughtered-for-meat",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-animal-welfare",
+      "title": "Animal Welfare Research & Data Explorer",
+      "publisher": "Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/animal-welfare",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-food-ghg",
+      "title": "Food: greenhouse gas emissions across the supply chain (Poore & Nemecek, 2018)",
+      "publisher": "Science via Our World in Data",
+      "year": 2018,
+      "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}
