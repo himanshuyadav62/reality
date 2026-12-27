@@ -3,7 +3,12 @@
   "title": "Smartphones & Rechargeable Tech",
   "everydayObject": "A sleek smartphone, laptop, or wireless gadget upgraded every 2–3 years",
   "category": "tech",
-  "tags": ["electronics", "cobalt-mining", "e-waste", "batteries"],
+  "tags": [
+    "electronics",
+    "cobalt-mining",
+    "e-waste",
+    "batteries"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -19,7 +24,16 @@
       "Digital devices have a tiny physical footprint compared to heavy industry.",
       "Trade-in and recycling bins recover almost all materials from old electronics.",
       "Battery minerals are sourced uniformly from automated industrial mines."
-    ]
+    ],
+    "media": {
+      "url": "/media/smartphone-cobalt-and-ewaste/surface.jpg",
+      "alt": "Modern glass-and-metal smartphone held cleanly in a user's hand",
+      "caption": "What we see: a seamless pocket device marketed for upgrades every two to three years.",
+      "credit": "NeONBRAND / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+      "license": "CC0-1.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Concentrated high-risk mineral extraction on one end, unrecycled toxic waste on the other",
@@ -37,7 +51,16 @@
         "statement": "Only 22.3% of global electronic waste was formally recycled in 2022—and just 0.71% in Africa compared to 52.1% in Northern America.",
         "citationId": "owid-ewaste"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/smartphone-cobalt-and-ewaste/reality.jpg",
+      "alt": "Two workers standing amid thick black smoke while burning discarded electronic cables to recover copper at Agbogbloshie, Ghana",
+      "caption": "Documented reality: informal e-waste workers burning electronic cables in toxic smoke at Agbogbloshie in Accra, Ghana, to recover scrap copper.",
+      "credit": "Muntaka Chasant / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agbogbloshie,_Ghana_-_September_2019.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -100,8 +123,15 @@
       "title": "Global Mined Cobalt Production & DRC Concentration (1995–2025)",
       "subtitle": "Annual mined cobalt in tonnes highlights surging battery demand and overwhelming reliance on the DRC.",
       "recommendedChart": "line",
-      "defaultEntities": ["World", "Democratic Republic of Congo", "China", "Australia"],
-      "seriesKeys": ["cobaltTonnes"]
+      "defaultEntities": [
+        "World",
+        "Democratic Republic of Congo",
+        "China",
+        "Australia"
+      ],
+      "seriesKeys": [
+        "cobaltTonnes"
+      ]
     },
     {
       "datasetId": "ewaste-recycling-rate",
@@ -117,7 +147,9 @@
         "Latin America and the Caribbean (UN)",
         "Africa (UN)"
       ],
-      "seriesKeys": ["ewasteRecycledPct"]
+      "seriesKeys": [
+        "ewasteRecycledPct"
+      ]
     }
   ],
   "alternatives": [

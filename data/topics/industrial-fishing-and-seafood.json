@@ -3,13 +3,18 @@
   "title": "Industrial Fishing & Farmed Seafood",
   "everydayObject": "A restaurant fish fillet, canned tuna, or shrimp platter",
   "category": "food",
-  "tags": ["seafood", "overfishing", "aquaculture", "animal-welfare"],
+  "tags": [
+    "seafood",
+    "overfishing",
+    "aquaculture",
+    "animal-welfare"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
     "required": true,
     "severity": "moderate",
-    "label": "Covers marine ecosystem depletion, industrial fish farming crowding, and mass aquatic slaughter.",
+    "label": "Includes documentary photography of mass industrial purse-seine fish capture and data on overfishing and marine stock depletion.",
     "blurMediaByDefault": true
   },
   "surface": {
@@ -19,7 +24,16 @@
       "Wild oceans are vast enough to keep replenishing industrial fishing fleets.",
       "Farmed fish ('aquaculture') eliminates pressure on wild marine ecosystems.",
       "Fish and shrimp have minimal welfare or climate impacts compared to land livestock."
-    ]
+    ],
+    "media": {
+      "url": "/media/industrial-fishing-and-seafood/surface.jpg",
+      "alt": "Assorted pieces of prepared sushi arranged neatly on a serving plate",
+      "caption": "What we see: clean, bite-sized seafood portions far removed from open-ocean industrial fleets.",
+      "credit": "Dbarak / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assorted_sushi.png",
+      "license": "CC0-1.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Depleted ocean fisheries and crowded underwater factory farms",
@@ -37,7 +51,16 @@
         "statement": "Farmed shrimp carries a supply-chain footprint of 26.9 kg CO2eq per kilogram—more than double pork (12.3 kg) and nearly triple poultry (9.9 kg)—while coastal shrimp ponds have cleared vast areas of carbon-rich mangroves.",
         "citationId": "owid-food-ghg"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/industrial-fishing-and-seafood/reality.jpg",
+      "alt": "Massive industrial purse-seine fishing net packed tightly with tens of thousands of silver fish alongside a trawler",
+      "caption": "Documented reality: an industrial purse-seine net hauling hundreds of tons of densely packed fish out of the sea in a single sweep.",
+      "credit": "C. Ortiz Rojas / NOAA (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_purse_seine.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": true
+    }
   },
   "metrics": [
     {
@@ -107,15 +130,23 @@
         "Southeast Pacific (FAO)",
         "Northeast Pacific (FAO)"
       ],
-      "seriesKeys": ["biologicallySustainablePct", "overexploitedPct"]
+      "seriesKeys": [
+        "biologicallySustainablePct",
+        "overexploitedPct"
+      ]
     },
     {
       "datasetId": "capture-vs-aquaculture",
       "title": "Wild Capture Fisheries vs. Industrial Aquaculture (1960–2024)",
       "subtitle": "Wild catch plateaued in the 1990s while farmed seafood grew 68-fold to meet surging global demand.",
       "recommendedChart": "area",
-      "defaultEntities": ["World"],
-      "seriesKeys": ["captureFisheriesTonnes", "aquacultureTonnes"]
+      "defaultEntities": [
+        "World"
+      ],
+      "seriesKeys": [
+        "captureFisheriesTonnes",
+        "aquacultureTonnes"
+      ]
     }
   ],
   "alternatives": [

@@ -3,7 +3,12 @@
   "title": "Leather Goods & Cattle-Driven Fashion",
   "everydayObject": "A leather jacket, pair of dress shoes, handbag, or car seat",
   "category": "fashion",
-  "tags": ["leather", "deforestation", "animal-welfare", "tanneries"],
+  "tags": [
+    "leather",
+    "deforestation",
+    "animal-welfare",
+    "tanneries"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -19,7 +24,16 @@
       "Leather has no extra impact because hides are merely waste from beef production.",
       "Because leather comes from animal skin, it biodegrades cleanly like raw nature.",
       "Luxury leather tags guarantee traceable, deforestation-free cattle ranches."
-    ]
+    ],
+    "media": {
+      "url": "/media/leather-and-cattle-fashion/surface.jpg",
+      "alt": "Polished black leather biker jacket with metallic zippers",
+      "caption": "What we see: a sleek, durable fashion accessory marketed as timeless luxury.",
+      "credit": "A7N8X / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giubbotto_Chiodo.jpg",
+      "license": "CC-BY-SA-3.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "A high-value subsidy to the #1 driver of tropical deforestation, processed with toxic heavy metals",
@@ -37,7 +51,16 @@
         "statement": "Most commercial leather is chemically stabilized using chromium salts and synthetic finishes that prevent natural biodegradation and expose tannery workers and surrounding waterways in low-wage hubs to toxic effluent.",
         "citationId": "fashion-transparency-index"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/leather-and-cattle-fashion/reality.jpg",
+      "alt": "Workers sorting a tall stack of processed animal hides inside an industrial Brazilian leather tannery",
+      "caption": "Documented reality: stacks of raw cattle hides processed inside an industrial leather tannery linked to global cattle supply chains.",
+      "credit": "Alexarosatti / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JBS_Tannery.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -100,16 +123,34 @@
       "title": "Cattle vs. All Other Commodities in Global Deforestation (2001–2023)",
       "subtitle": "Annual forest loss in hectares highlights how cattle dominates global commodity-driven deforestation.",
       "recommendedChart": "area",
-      "defaultEntities": ["World", "Brazil", "South America"],
-      "seriesKeys": ["beef", "forestry", "palmOil", "soy", "cocoaAndCoffee"]
+      "defaultEntities": [
+        "World",
+        "Brazil",
+        "South America"
+      ],
+      "seriesKeys": [
+        "beef",
+        "forestry",
+        "palmOil",
+        "soy",
+        "cocoaAndCoffee"
+      ]
     },
     {
       "datasetId": "animals-slaughtered-for-meat",
       "title": "Global Cattle Slaughter Over Time (1961–2024)",
       "subtitle": "Annual cattle slaughter counts worldwide and across leading beef/hide exporters.",
       "recommendedChart": "line",
-      "defaultEntities": ["World", "China", "Brazil", "United States", "European Union (27)"],
-      "seriesKeys": ["cattle"]
+      "defaultEntities": [
+        "World",
+        "China",
+        "Brazil",
+        "United States",
+        "European Union (27)"
+      ],
+      "seriesKeys": [
+        "cattle"
+      ]
     }
   ],
   "alternatives": [

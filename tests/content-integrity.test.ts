@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { stat } from "node:fs/promises";
+import path from "node:path";
 import { describe, it } from "node:test";
 import {
   getAllDatasets,
@@ -68,6 +70,36 @@ describe("synced datasets and curated topics integrity", () => {
           assert.ok(
             entities.has(entity),
             `Topic '${topic.slug}' chart references unknown entity '${entity}' in '${dataset.id}'`,
+          );
+        }
+      }
+    }
+  });
+
+  it("ensures every topic has verified Surface and Reality documentary imagery on disk", async () => {
+    const topics = await getAllTopics();
+
+    for (const topic of topics) {
+      assert.ok(
+        topic.surface.media,
+        `Topic '${topic.slug}' should define surface.media`,
+      );
+      assert.ok(
+        topic.reality.media,
+        `Topic '${topic.slug}' should define reality.media`,
+      );
+
+      for (const media of [topic.surface.media, topic.reality.media]) {
+        assert.ok(
+          media.sourceUrl,
+          `Topic '${topic.slug}' media '${media.url}' should include a sourceUrl for attribution`,
+        );
+        if (media.url.startsWith("/")) {
+          const diskPath = path.join(process.cwd(), "public", media.url.slice(1));
+          const fileStat = await stat(diskPath);
+          assert.ok(
+            fileStat.isFile() && fileStat.size > 0,
+            `Topic '${topic.slug}' media file '${media.url}' must exist on disk`,
           );
         }
       }

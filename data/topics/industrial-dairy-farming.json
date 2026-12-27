@@ -3,13 +3,18 @@
   "title": "Industrial Dairy Farming",
   "everydayObject": "A glass of milk, morning latte, or block of supermarket cheese",
   "category": "food",
-  "tags": ["dairy", "animal-welfare", "confinement", "water-footprint"],
+  "tags": [
+    "dairy",
+    "animal-welfare",
+    "confinement",
+    "water-footprint"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
     "required": true,
     "severity": "moderate",
-    "label": "Describes standard industrial dairy practices including intensive confinement, calf separation, and culling of spent cows.",
+    "label": "Includes documentary photography and data on industrial dairy milking systems, calf separation, and herd turnover.",
     "blurMediaByDefault": true
   },
   "surface": {
@@ -19,7 +24,16 @@
       "Cows produce milk continuously without needing to give birth.",
       "Dairy cows spend most of their lives grazing outdoors on grass.",
       "Dairy milk has a comparable environmental footprint to plant-based milks."
-    ]
+    ],
+    "media": {
+      "url": "/media/industrial-dairy-farming/surface.jpg",
+      "alt": "Black-and-white Holstein dairy cow standing in a sunny meadow filled with yellow wildflowers",
+      "caption": "What we see: the pastoral green-meadow image commonly featured on milk cartons and dairy advertising.",
+      "credit": "Keith Weller / USDA (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cow_female_black_white.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Repeated pregnancies, early calf separation, and an outsized land and water footprint",
@@ -37,7 +51,16 @@
         "statement": "Concentrated dairy products like cheese emit 23.9 kg CO2eq per kilogram—nearly double pork (12.3 kg) and more than double poultry (9.9 kg).",
         "citationId": "owid-food-ghg"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/industrial-dairy-farming/reality.jpg",
+      "alt": "Rows of Holstein dairy cows locked nose-to-tail in metal stalls on an automated circular rotary milking carousel",
+      "caption": "Documented reality: dairy cows confined in an automated industrial rotary milking parlor designed for continuous high-volume extraction.",
+      "credit": "Thomas Fries / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-07-25_Melkkarussel_-_Hemme_Milch_(5).jpg",
+      "license": "CC-BY-SA-3.0",
+      "isGraphic": true
+    }
   },
   "metrics": [
     {
@@ -107,7 +130,12 @@
         "Almond milk",
         "Rice milk"
       ],
-      "seriesKeys": ["landUse", "ghgEmissions", "freshwaterUse", "eutrophication"]
+      "seriesKeys": [
+        "landUse",
+        "ghgEmissions",
+        "freshwaterUse",
+        "eutrophication"
+      ]
     },
     {
       "datasetId": "milk-production-tonnes",
@@ -122,7 +150,9 @@
         "China",
         "Brazil"
       ],
-      "seriesKeys": ["milkTonnes"]
+      "seriesKeys": [
+        "milkTonnes"
+      ]
     }
   ],
   "alternatives": [

@@ -32,6 +32,11 @@ export const CATEGORY_META: Record<
 export const LicenseSchema = z.enum([
   "CC-BY-4.0",
   "CC-BY-3.0",
+  "CC-BY-2.5",
+  "CC-BY-2.0",
+  "CC-BY-SA-4.0",
+  "CC-BY-SA-3.0",
+  "CC-BY-SA-2.0",
   "CC0-1.0",
   "ODbL-1.0",
   "PUBLIC-DOMAIN",

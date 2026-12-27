@@ -3,7 +3,12 @@
   "title": "Lithium & The Battery Boom",
   "everydayObject": "An electric car battery pack, cordless gadget, or portable power bank",
   "category": "tech",
-  "tags": ["lithium", "batteries", "mining", "critical-minerals"],
+  "tags": [
+    "lithium",
+    "batteries",
+    "mining",
+    "critical-minerals"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -18,7 +23,16 @@
       "Replacing every gas car one-for-one with a massive electric SUV eliminates industrial extraction.",
       "Battery minerals are abundant everywhere and mined with minimal local ecosystem impact.",
       "Dead battery packs are already closed-loop recycled at scale."
-    ]
+    ],
+    "media": {
+      "url": "/media/lithium-and-battery-boom/surface.jpg",
+      "alt": "Sleek modern electric sedan parked outdoors",
+      "caption": "What we see: a silent, zero-tailpipe-emission electric vehicle on city streets.",
+      "credit": "Vauxford / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Tesla_Model_3_Performance_AWD_Front.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "A 31-fold extraction surge concentrated in fragile deserts and high-risk mining regions",
@@ -36,7 +50,16 @@
         "statement": "Paired with cobalt—68.5% mined in the Democratic Republic of Congo in 2025—and a 22.3% global e-waste recycling rate, oversized batteries magnify mineral demand unless paired with right-sized transit and recycling.",
         "citationId": "owid-cobalt"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/lithium-and-battery-boom/reality.jpg",
+      "alt": "NASA satellite image of geometric turquoise lithium brine evaporation ponds spreading across Chile's Salar de Atacama salt flat",
+      "caption": "Documented reality: industrial lithium brine evaporation ponds drawing groundwater across Chile's arid Salar de Atacama basin.",
+      "credit": "NASA Earth Observatory (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salar_de_Atacama_Lithium_salt_ponds_2018.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -107,15 +130,24 @@
         "Zimbabwe",
         "Argentina"
       ],
-      "seriesKeys": ["lithiumTonnes"]
+      "seriesKeys": [
+        "lithiumTonnes"
+      ]
     },
     {
       "datasetId": "cobalt-production",
       "title": "Parallel Battery Mineral Concentration: Global Cobalt Output (1995–2025)",
       "subtitle": "Mined cobalt in tonnes shows how battery scale-up concentrates pressure on the DRC.",
       "recommendedChart": "area",
-      "defaultEntities": ["World", "Democratic Republic of Congo", "China", "Australia"],
-      "seriesKeys": ["cobaltTonnes"]
+      "defaultEntities": [
+        "World",
+        "Democratic Republic of Congo",
+        "China",
+        "Australia"
+      ],
+      "seriesKeys": [
+        "cobaltTonnes"
+      ]
     }
   ],
   "alternatives": [

@@ -3,13 +3,19 @@
   "title": "Ocean Plastics & Exported Waste",
   "everydayObject": "A grab-and-go bottled water, iced drink cup, or plastic sachet",
   "category": "plastics",
-  "tags": ["ocean-plastic", "waste-inequality", "bottled-water", "pollution"],
+  "tags": [
+    "ocean-plastic",
+    "waste-inequality",
+    "bottled-water",
+    "pollution"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
-    "required": false,
-    "severity": "none",
-    "blurMediaByDefault": false
+    "required": true,
+    "severity": "graphic",
+    "label": "Includes documentary photography of a dead seabird chick whose stomach is filled with ingested marine plastic debris.",
+    "blurMediaByDefault": true
   },
   "surface": {
     "headline": "Clean, sealed refreshment that disappears once binned",
@@ -18,7 +24,16 @@
       "Countries with the highest ocean plastic emissions are also the biggest per-person plastic consumers.",
       "High-income nations recycle or safely contain all of their own plastic waste domestically.",
       "Individual beach cleanups alone can keep pace with single-use packaging growth."
-    ]
+    ],
+    "media": {
+      "url": "/media/ocean-plastics-and-bottled-drinks/surface.jpg",
+      "alt": "Supermarket shelves stacked with rows of disposable plastic water bottles",
+      "caption": "What we see: convenient chilled bottled water sold by the million every minute.",
+      "credit": "John Hill / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottled_drinking_water.Chercen,_Xinjiang,_China.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "High-income nations generate vastly more plastic per person, while coastal and riverine nations bear the ocean leakage",
@@ -36,7 +51,16 @@
         "statement": "National ocean-emission counts exclude plastic scrap exported overseas by wealthy nations, which frequently ends up mismanaged in importing countries—while 22.5% of all global plastic waste remained mismanaged in 2019.",
         "citationId": "owid-plastic-fate"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/ocean-plastics-and-bottled-drinks/reality.jpg",
+      "alt": "Decomposed remains of a Laysan albatross chick on Midway Atoll with plastic bottle caps and a disposable lighter visible inside its stomach",
+      "caption": "Documented reality: a Laysan albatross chick on Midway Atoll that died after ingesting floating plastic bottle caps, lighters, and marine debris.",
+      "credit": "Chris Jordan / U.S. Fish & Wildlife Service (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albatross_at_Midway_Atoll_Refuge_(8080507529).jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": true
+    }
   },
   "metrics": [
     {
@@ -110,7 +134,9 @@
         "Indonesia",
         "India"
       ],
-      "seriesKeys": ["plasticWasteKgPerDay"]
+      "seriesKeys": [
+        "plasticWasteKgPerDay"
+      ]
     },
     {
       "datasetId": "ocean-plastic-emissions",
@@ -125,7 +151,9 @@
         "Europe",
         "Oceania"
       ],
-      "seriesKeys": ["oceanPlasticTonnes"]
+      "seriesKeys": [
+        "oceanPlasticTonnes"
+      ]
     }
   ],
   "alternatives": [

@@ -3,7 +3,12 @@
   "title": "Single-Use Plastic Packaging",
   "everydayObject": "A bottled drink, takeout container, or disposable plastic wrapper",
   "category": "plastics",
-  "tags": ["plastics", "recycling-myth", "packaging", "pollution"],
+  "tags": [
+    "plastics",
+    "recycling-myth",
+    "packaging",
+    "pollution"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -18,7 +23,16 @@
       "Putting plastic in a recycling bin means most of it gets turned into new products.",
       "Plastic production has plateaued thanks to modern sustainability pledges.",
       "Litter is primarily an individual disposal problem rather than a production-scale crisis."
-    ]
+    ],
+    "media": {
+      "url": "/media/single-use-plastics/surface.jpg",
+      "alt": "Shopper placing fresh vegetables into a thin clear disposable plastic produce bag",
+      "caption": "What we see: a weightless plastic bag or wrapper used for minutes and forgotten at the bin.",
+      "credit": "USDA (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagging_vegetables.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Over 90% of plastic waste is never recycled—it is buried, burned, or leaked into ecosystems",
@@ -36,7 +50,16 @@
         "statement": "In the United States, the formal plastic recycling rate in 2019 was just 4.5%, with 72.9% sent directly to landfills.",
         "citationId": "owid-plastic-fate"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/single-use-plastics/reality.jpg",
+      "alt": "Towering mound of discarded blue single-use plastic bottles piled high at an open waste sorting site",
+      "caption": "Documented reality: a mountain of discarded single-use plastic bottles accumulating at an open waste site — over 90% of plastic ever made was never recycled.",
+      "credit": "Capricorn94 / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plastic_bottles_landfill.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -99,8 +122,12 @@
       "title": "Exponential Rise in Global Plastics Production (1950–2019)",
       "subtitle": "Annual production of polymer resin and synthetic fibers in tonnes.",
       "recommendedChart": "area",
-      "defaultEntities": ["World"],
-      "seriesKeys": ["annualProductionTonnes"]
+      "defaultEntities": [
+        "World"
+      ],
+      "seriesKeys": [
+        "annualProductionTonnes"
+      ]
     },
     {
       "datasetId": "plastic-waste-fate-share",
@@ -115,7 +142,12 @@
         "India",
         "Sub-Saharan Africa"
       ],
-      "seriesKeys": ["recycledPct", "incineratedPct", "landfilledPct", "mismanagedPct"]
+      "seriesKeys": [
+        "recycledPct",
+        "incineratedPct",
+        "landfilledPct",
+        "mismanagedPct"
+      ]
     }
   ],
   "alternatives": [

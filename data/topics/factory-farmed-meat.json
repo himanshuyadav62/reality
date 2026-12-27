@@ -3,13 +3,18 @@
   "title": "Factory-Farmed Meat",
   "everydayObject": "A packaged burger, chicken breast, or pork chop on your plate",
   "category": "food",
-  "tags": ["animal-welfare", "factory-farming", "confinement", "emissions"],
+  "tags": [
+    "animal-welfare",
+    "factory-farming",
+    "confinement",
+    "emissions"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
     "required": true,
-    "severity": "moderate",
-    "label": "Contains documented statistics and descriptions of intensive animal confinement and slaughter.",
+    "severity": "graphic",
+    "label": "Includes documentary photography and data on intensive factory-farm confinement and industrial livestock slaughter.",
     "blurMediaByDefault": true
   },
   "surface": {
@@ -19,7 +24,16 @@
       "Farmed animals roam outdoors with room to move freely.",
       "Modern meat production is small-scale or strictly humane by default.",
       "Meat has a similar environmental footprint to most other foods."
-    ]
+    ],
+    "media": {
+      "url": "/media/factory-farmed-meat/surface.jpg",
+      "alt": "Seared beef fillet steak plated with mushrooms and herbs on white porcelain",
+      "caption": "What we see: a polished restaurant or supermarket cut of meat with no trace of the industrial barn behind it.",
+      "credit": "Archie MacDonald52 / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_fillet_steak_with_mushrooms.jpg",
+      "license": "CC-BY-SA-3.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Industrial confinement at an almost unimaginable scale",
@@ -37,7 +51,16 @@
         "statement": "Beef from beef herds generates roughly 99.5 kg of CO2-equivalents per kilogram of food—more than 30 times tofu (3.2 kg) and 100 times peas (1.0 kg).",
         "citationId": "owid-food-ghg"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/factory-farmed-meat/reality.jpg",
+      "alt": "Fast-growing broiler chickens crowded on soiled litter inside a dim, windowless industrial poultry shed",
+      "caption": "Documented reality: industrial broiler chickens bred for rapid weight gain inside a crowded, windowless factory shed.",
+      "credit": "Animals Uncovered / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broilers_Australia_June_2018.jpg",
+      "license": "CC-BY-4.0",
+      "isGraphic": true
+    }
   },
   "metrics": [
     {
@@ -108,8 +131,18 @@
       "title": "Global Land Animals Slaughtered for Meat (1961–2024)",
       "subtitle": "Annual slaughter counts across major species show the rapid industrialization of meat production.",
       "recommendedChart": "area",
-      "defaultEntities": ["World"],
-      "seriesKeys": ["chicken", "duck", "pig", "sheep", "goat", "turkey", "cattle"],
+      "defaultEntities": [
+        "World"
+      ],
+      "seriesKeys": [
+        "chicken",
+        "duck",
+        "pig",
+        "sheep",
+        "goat",
+        "turkey",
+        "cattle"
+      ],
       "note": "Counts exclude pre-slaughter farm mortality and aquatic animals."
     },
     {

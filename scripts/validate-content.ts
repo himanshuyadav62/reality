@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readFile } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import {
   getAllDatasets,
@@ -82,6 +82,28 @@ async function main() {
             `Topic '${topic.slug}' chart '${chart.title}' references unknown entity '${entity}' in dataset '${dataset.id}'.`,
           );
         }
+      }
+    }
+
+    const mediaAssets = [
+      { kind: "surface", media: topic.surface.media },
+      { kind: "reality", media: topic.reality.media },
+    ] as const;
+
+    for (const { kind, media } of mediaAssets) {
+      if (!media || !media.url.startsWith("/")) continue;
+      const diskPath = path.join(process.cwd(), "public", media.url.slice(1));
+      try {
+        const fileStat = await stat(diskPath);
+        if (!fileStat.isFile() || fileStat.size === 0) {
+          errors.push(
+            `Topic '${topic.slug}' ${kind}.media file '${media.url}' is empty or not a file.`,
+          );
+        }
+      } catch {
+        errors.push(
+          `Topic '${topic.slug}' ${kind}.media file '${media.url}' is missing from public/.`,
+        );
       }
     }
   }
