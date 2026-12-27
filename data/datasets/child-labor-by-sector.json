@@ -1,0 +1,107 @@
+{
+  "id": "child-labor-by-sector",
+  "title": "Distribution of Child Labor by Economic Sector",
+  "description": "Share of child labor occurring in agriculture (cotton, cocoa, crops), industry (mining, garments, manufacturing), and services.",
+  "category": "fashion",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/distribution-of-child-labor-by-economic-sector",
+    "dataUrl": "https://ourworldindata.org/grapher/distribution-of-child-labor-by-economic-sector.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/distribution-of-child-labor-by-economic-sector.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "International Labour Organization and UNICEF (2025)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:19.248Z",
+    "sourceLastUpdated": "2026-04-08"
+  },
+  "yearRange": {
+    "min": 2024,
+    "max": 2024
+  },
+  "entities": [
+    "Central and Southern Asia (UN SDG)",
+    "Eastern and South-Eastern Asia (UN SDG)",
+    "Latin America and the Caribbean (UN SDG)",
+    "Northern Africa and Western Asia (UN SDG)",
+    "Sub-Saharan Africa (UN SDG)",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "agriculture",
+      "label": "Agriculture",
+      "unit": "%"
+    },
+    {
+      "key": "industry",
+      "label": "Industry",
+      "unit": "%"
+    },
+    {
+      "key": "services",
+      "label": "Services",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2024,
+      "values": {
+        "agriculture": 46,
+        "industry": 26,
+        "services": 28
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2024,
+      "values": {
+        "agriculture": 48,
+        "industry": 18,
+        "services": 34
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN SDG)",
+      "code": "UNSDG_LAC",
+      "year": 2024,
+      "values": {
+        "agriculture": 46.464645,
+        "industry": 16.161615,
+        "services": 37.373737
+      }
+    },
+    {
+      "entity": "Northern Africa and Western Asia (UN SDG)",
+      "code": "UNSDG_NAWA",
+      "year": 2024,
+      "values": {
+        "agriculture": 42,
+        "industry": 17,
+        "services": 41
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2024,
+      "values": {
+        "agriculture": 70,
+        "industry": 8,
+        "services": 22
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "agriculture": 60.639362,
+        "industry": 12.687312,
+        "services": 26.673326
+      }
+    }
+  ]
+}

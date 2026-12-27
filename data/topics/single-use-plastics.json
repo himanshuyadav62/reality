@@ -1,0 +1,163 @@
+{
+  "slug": "single-use-plastics",
+  "title": "Single-Use Plastic Packaging",
+  "everydayObject": "A bottled drink, takeout container, or disposable plastic wrapper",
+  "category": "plastics",
+  "tags": ["plastics", "recycling-myth", "packaging", "pollution"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": false,
+    "severity": "none",
+    "blurMediaByDefault": false
+  },
+  "surface": {
+    "headline": "Lightweight, hygienic, and 'recyclable'",
+    "summary": "Stamped with a chasing-arrows symbol and tossed into a blue bin, single-use plastic bottles and wrappers feel guilt-free—as if they vanish neatly into a circular loop.",
+    "commonPerceptions": [
+      "Putting plastic in a recycling bin means most of it gets turned into new products.",
+      "Plastic production has plateaued thanks to modern sustainability pledges.",
+      "Litter is primarily an individual disposal problem rather than a production-scale crisis."
+    ]
+  },
+  "reality": {
+    "headline": "Over 90% of plastic waste is never recycled—it is buried, burned, or leaked into ecosystems",
+    "summary": "Global plastic production expanded 230-fold between 1950 and 2019, led by short-lived packaging designed for minutes of use that persists in landfills, incinerators, and oceans for centuries.",
+    "keyFacts": [
+      {
+        "statement": "Global annual plastic production surged from 2.0 million tonnes in 1950 to 459.7 million tonnes in 2019, with packaging alone consuming 142.6 million tonnes that year.",
+        "citationId": "owid-plastics-production"
+      },
+      {
+        "statement": "In 2019, only 9.3% of global plastic waste was actually recycled—while 49.2% was landfilled, 22.5% was mismanaged (openly burned or leaked into the environment), and 19.0% was incinerated.",
+        "citationId": "owid-plastic-fate"
+      },
+      {
+        "statement": "In the United States, the formal plastic recycling rate in 2019 was just 4.5%, with 72.9% sent directly to landfills.",
+        "citationId": "owid-plastic-fate"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "global-plastic-recycled-2019",
+      "label": "Global plastic waste recycled (2019)",
+      "value": "9.3%",
+      "unit": "of plastic waste",
+      "context": "More than 90% of plastic waste globally is landfilled (49.2%), mismanaged (22.5%), or incinerated (19.0%).",
+      "citationId": "owid-plastic-fate",
+      "datasetId": "plastic-waste-fate-share"
+    },
+    {
+      "id": "annual-plastics-2019",
+      "label": "Annual plastic produced (2019)",
+      "value": "459.7M",
+      "unit": "tonnes / year",
+      "context": "A 230-fold increase since 1950 (2.0 million tonnes), with packaging representing the single largest sector.",
+      "citationId": "owid-plastics-production",
+      "datasetId": "global-plastics-production"
+    },
+    {
+      "id": "us-plastic-recycled-2019",
+      "label": "US plastic waste recycled (2019)",
+      "value": "4.5%",
+      "unit": "of plastic waste",
+      "context": "Despite widespread curbside bins, 72.9% of US plastic waste ended up in landfills and 19.1% was incinerated.",
+      "citationId": "owid-plastic-fate",
+      "datasetId": "plastic-waste-fate-share"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Fossil-Fuel Extraction & Cracking",
+      "locationHint": "Oil, gas, and petrochemical plants",
+      "whatHappens": "Natural gas and crude oil feedstocks are cracked into ethylene and propylene monomers and polymerized into virgin resin pellets.",
+      "hiddenCost": "Cheap virgin petrochemical resin continuously undercuts recycled plastic on price, discouraging circularity.",
+      "citationId": "owid-plastics-production"
+    },
+    {
+      "order": 2,
+      "stage": "Single-Use Packaging Conversion",
+      "locationHint": "Bottling & food-packaging plants",
+      "whatHappens": "Resin is molded into multi-layer films, wrappers, and bottles engineered for minutes of convenience.",
+      "hiddenCost": "Multi-layer and dyed plastics are technically or economically unrecyclable, yet carry confusing resin symbols.",
+      "citationId": "owid-plastic-sector"
+    },
+    {
+      "order": 3,
+      "stage": "Sorting, Export & End-of-Life Disposal",
+      "locationHint": "Landfills, incinerators, and mismanaged dumpsites",
+      "whatHappens": "Collected waste is sorted; contaminated or low-value plastics are landfilled, burned, or exported to countries with limited waste infrastructure.",
+      "hiddenCost": "22.5% of global plastic waste becomes mismanaged—entering rivers, oceans, and food chains as persistent microplastics.",
+      "citationId": "owid-plastic-fate"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "global-plastics-production",
+      "title": "Exponential Rise in Global Plastics Production (1950–2019)",
+      "subtitle": "Annual production of polymer resin and synthetic fibers in tonnes.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World"],
+      "seriesKeys": ["annualProductionTonnes"]
+    },
+    {
+      "datasetId": "plastic-waste-fate-share",
+      "title": "What Actually Happens to Plastic Waste by Region (2000–2019)",
+      "subtitle": "Share of plastic waste recycled versus landfilled, incinerated, and mismanaged.",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": [
+        "World",
+        "United States",
+        "Europe",
+        "China",
+        "India",
+        "Sub-Saharan Africa"
+      ],
+      "seriesKeys": ["recycledPct", "incineratedPct", "landfilledPct", "mismanagedPct"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Eliminate repeat single-use defaults (bottles, bags, takeout)",
+      "description": "Switching to refillable water bottles, tap filtration, and reusable containers cuts upstream demand rather than relying on low-yield recycling.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Support Extended Producer Responsibility (EPR) & bottle-deposit systems",
+      "description": "Deposit-return laws and mandatory producer-funded reuse targets dramatically outperform voluntary recycling labels.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/plastic-pollution"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-plastics-production",
+      "title": "Global plastics production (1950–2019)",
+      "publisher": "Geyer et al. (2017) & OECD (2022) via Our World in Data",
+      "year": 2023,
+      "url": "https://ourworldindata.org/grapher/global-plastics-production",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-plastic-fate",
+      "title": "Share of plastic waste recycled, landfilled, incinerated, and mismanaged (2000–2019)",
+      "publisher": "OECD Global Plastics Outlook (2023) via Our World in Data",
+      "year": 2023,
+      "url": "https://ourworldindata.org/grapher/share-plastic-fate",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-plastic-sector",
+      "title": "Global plastic production and use by sector (1990–2019)",
+      "publisher": "OECD Global Plastics Outlook via Our World in Data",
+      "year": 2023,
+      "url": "https://ourworldindata.org/grapher/plastic-production-by-sector",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

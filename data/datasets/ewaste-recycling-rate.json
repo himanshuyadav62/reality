@@ -1,0 +1,1171 @@
+{
+  "id": "ewaste-recycling-rate",
+  "title": "Electronic Waste Recycling Rate",
+  "description": "Percentage of discarded electronic waste formally collected and recycled across global regions.",
+  "category": "tech",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/electronic-waste-recycling-rate",
+    "dataUrl": "https://ourworldindata.org/grapher/electronic-waste-recycling-rate.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/electronic-waste-recycling-rate.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "United Nations Statistics Division and United Nations Environment Programme",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:19.606Z",
+    "sourceLastUpdated": "2026-07-31"
+  },
+  "yearRange": {
+    "min": 2010,
+    "max": 2022
+  },
+  "entities": [
+    "Africa (UN)",
+    "Asia (UN)",
+    "Central and Southern Asia (UN SDG)",
+    "Eastern and South-Eastern Asia (UN SDG)",
+    "Europe (UN)",
+    "Europe and Northern America (UN SDG)",
+    "Latin America and the Caribbean (UN)",
+    "Least Developed Countries (LDCs)",
+    "Northern America (UN)",
+    "Oceania (UN)",
+    "Sub-Saharan Africa (UN SDG)",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "ewasteRecycledPct",
+      "label": "E-waste recycled",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 0.11
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 0.11
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 0
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 0
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 0
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 0.72
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 0.71
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 0.7
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 0.72
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 0.73
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 0.73
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 0.72
+      }
+    },
+    {
+      "entity": "Africa (UN)",
+      "code": "UN_AFR",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 0.71
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 7.77
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 6.42
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 4.65
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 12.41
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 11.28
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 11.64
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 11.9
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 11.85
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 11.94
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 11.99
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 12.16
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 12.06
+      }
+    },
+    {
+      "entity": "Asia (UN)",
+      "code": "UN_ASI",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 11.84
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 0
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 0.83
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 1.09
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 1.09
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 1.1
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 1.1
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 1.11
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 1.11
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 10.57
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 8.74
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 6.33
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 16.95
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 15.36
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 15.03
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 15.25
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 15.17
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 15.38
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 15.48
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 15.8
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 15.69
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 15.62
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 38.82
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 37.57
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 35.41
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 34.91
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 34.29
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 37.2
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 42.28
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 41.96
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 42.53
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 43.38
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 43.33
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 42.83
+      }
+    },
+    {
+      "entity": "Europe (UN)",
+      "code": "UN_EUR",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 42.77
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 44.7
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 44.18
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 43.05
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 43.05
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 37.52
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 44.92
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 47.05
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 46.43
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 46.67
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 46.63
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 46.63
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 46.34
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 46.31
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 0.91
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 0.87
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 1.2
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 2.33
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 2.24
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 2.42
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 2.29
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 2.41
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 2.5
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 2.72
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 2.69
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 2.75
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN)",
+      "code": "UN_LAC",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 2.75
+      }
+    },
+    {
+      "entity": "Least Developed Countries (LDCs)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 0.08
+      }
+    },
+    {
+      "entity": "Least Developed Countries (LDCs)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 0.13
+      }
+    },
+    {
+      "entity": "Least Developed Countries (LDCs)",
+      "code": null,
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 0.15
+      }
+    },
+    {
+      "entity": "Least Developed Countries (LDCs)",
+      "code": null,
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 0.15
+      }
+    },
+    {
+      "entity": "Least Developed Countries (LDCs)",
+      "code": null,
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 0.15
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 54.75
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 55.36
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 55.82
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 56.52
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 42.83
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 57.55
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 54.83
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 53.72
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 53.45
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 51.98
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 52.06
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 52.11
+      }
+    },
+    {
+      "entity": "Northern America (UN)",
+      "code": "UN_NAM",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 52.13
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 8.07
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 7.63
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 7.64
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 8.86
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 8.86
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 8.86
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 8.86
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 41.57
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 41.42
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 41.42
+      }
+    },
+    {
+      "entity": "Oceania (UN)",
+      "code": "UN_OCE",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 41.35
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 0.21
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 0.2
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 0.01
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 0.01
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 0.01
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 1.28
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 1.25
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 1.22
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 1.26
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 1.27
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 1.26
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 1.24
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 1.23
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "ewasteRecycledPct": 23.31
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "ewasteRecycledPct": 22.1
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "ewasteRecycledPct": 20.59
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "ewasteRecycledPct": 23.52
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "ewasteRecycledPct": 20.45
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "ewasteRecycledPct": 23.38
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "ewasteRecycledPct": 23.99
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "ewasteRecycledPct": 23.4
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "ewasteRecycledPct": 23.21
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "ewasteRecycledPct": 23.31
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "ewasteRecycledPct": 23.1
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "ewasteRecycledPct": 22.68
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "ewasteRecycledPct": 22.3
+      }
+    }
+  ]
+}

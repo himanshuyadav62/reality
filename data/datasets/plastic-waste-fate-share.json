@@ -1,0 +1,2256 @@
+{
+  "id": "plastic-waste-fate-share",
+  "title": "Share of Plastic Waste Recycled, Incinerated, Landfilled, and Mismanaged",
+  "description": "Percentage breakdown of end-of-life disposal fate for plastic waste across global regions.",
+  "category": "plastics",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/share-plastic-fate",
+    "dataUrl": "https://ourworldindata.org/grapher/share-plastic-fate.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/share-plastic-fate.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "OECD (2023)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:19.930Z",
+    "sourceLastUpdated": "2023-09-21"
+  },
+  "yearRange": {
+    "min": 2000,
+    "max": 2019
+  },
+  "entities": [
+    "Americas (excl. USA)",
+    "Asia (excl. China and India)",
+    "China",
+    "Europe",
+    "India",
+    "Middle East & North Africa",
+    "Oceania",
+    "Sub-Saharan Africa",
+    "United States",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "recycledPct",
+      "label": "Recycled",
+      "unit": "%"
+    },
+    {
+      "key": "incineratedPct",
+      "label": "Incinerated",
+      "unit": "%"
+    },
+    {
+      "key": "landfilledPct",
+      "label": "Landfilled",
+      "unit": "%"
+    },
+    {
+      "key": "mismanagedPct",
+      "label": "Mismanaged",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2000,
+      "values": {
+        "recycledPct": 4.721963,
+        "incineratedPct": 1.2200574,
+        "landfilledPct": 61.355328,
+        "mismanagedPct": 32.702644
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2001,
+      "values": {
+        "recycledPct": 4.9725046,
+        "incineratedPct": 1.2086724,
+        "landfilledPct": 61.167557,
+        "mismanagedPct": 32.65127
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2002,
+      "values": {
+        "recycledPct": 5.22747,
+        "incineratedPct": 1.1975662,
+        "landfilledPct": 60.96441,
+        "mismanagedPct": 32.610558
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2003,
+      "values": {
+        "recycledPct": 5.4825106,
+        "incineratedPct": 1.186352,
+        "landfilledPct": 60.7847,
+        "mismanagedPct": 32.54644
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "recycledPct": 5.7400074,
+        "incineratedPct": 1.1752826,
+        "landfilledPct": 60.603745,
+        "mismanagedPct": 32.480965
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2005,
+      "values": {
+        "recycledPct": 5.9932656,
+        "incineratedPct": 1.1643187,
+        "landfilledPct": 60.456074,
+        "mismanagedPct": 32.38634
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "recycledPct": 6.2488875,
+        "incineratedPct": 1.1536299,
+        "landfilledPct": 60.298767,
+        "mismanagedPct": 32.298714
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2007,
+      "values": {
+        "recycledPct": 6.5048146,
+        "incineratedPct": 1.1429298,
+        "landfilledPct": 60.153797,
+        "mismanagedPct": 32.198456
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "recycledPct": 6.750381,
+        "incineratedPct": 1.131332,
+        "landfilledPct": 60.091694,
+        "mismanagedPct": 32.026604
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "recycledPct": 7.0017624,
+        "incineratedPct": 1.1201167,
+        "landfilledPct": 59.998127,
+        "mismanagedPct": 31.879993
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2010,
+      "values": {
+        "recycledPct": 7.2607164,
+        "incineratedPct": 1.1110171,
+        "landfilledPct": 59.91195,
+        "mismanagedPct": 31.71632
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "recycledPct": 7.517997,
+        "incineratedPct": 1.1020877,
+        "landfilledPct": 59.863525,
+        "mismanagedPct": 31.516386
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2012,
+      "values": {
+        "recycledPct": 7.7693286,
+        "incineratedPct": 1.0941856,
+        "landfilledPct": 59.823048,
+        "mismanagedPct": 31.313433
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "recycledPct": 8.0173,
+        "incineratedPct": 1.0871824,
+        "landfilledPct": 59.80876,
+        "mismanagedPct": 31.086758
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2014,
+      "values": {
+        "recycledPct": 8.261709,
+        "incineratedPct": 1.0832841,
+        "landfilledPct": 59.78581,
+        "mismanagedPct": 30.8692
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "recycledPct": 8.545545,
+        "incineratedPct": 1.0632468,
+        "landfilledPct": 59.805756,
+        "mismanagedPct": 30.58546
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2016,
+      "values": {
+        "recycledPct": 8.805077,
+        "incineratedPct": 1.0594409,
+        "landfilledPct": 59.943398,
+        "mismanagedPct": 30.192081
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "recycledPct": 9.050159,
+        "incineratedPct": 1.0606065,
+        "landfilledPct": 60.065014,
+        "mismanagedPct": 29.824228
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "recycledPct": 9.3020315,
+        "incineratedPct": 1.0537329,
+        "landfilledPct": 60.19925,
+        "mismanagedPct": 29.444986
+      }
+    },
+    {
+      "entity": "Americas (excl. USA)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "recycledPct": 9.554245,
+        "incineratedPct": 1.1592599,
+        "landfilledPct": 60.10561,
+        "mismanagedPct": 29.180882
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2000,
+      "values": {
+        "recycledPct": 3.826082,
+        "incineratedPct": 10.439383,
+        "landfilledPct": 48.82608,
+        "mismanagedPct": 36.908466
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2001,
+      "values": {
+        "recycledPct": 4.0782595,
+        "incineratedPct": 10.978967,
+        "landfilledPct": 48.051964,
+        "mismanagedPct": 36.890785
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2002,
+      "values": {
+        "recycledPct": 4.3347645,
+        "incineratedPct": 11.516974,
+        "landfilledPct": 47.304955,
+        "mismanagedPct": 36.843292
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2003,
+      "values": {
+        "recycledPct": 4.5875983,
+        "incineratedPct": 12.036433,
+        "landfilledPct": 46.59634,
+        "mismanagedPct": 36.779625
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "recycledPct": 4.8415866,
+        "incineratedPct": 12.546595,
+        "landfilledPct": 45.916195,
+        "mismanagedPct": 36.695618
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2005,
+      "values": {
+        "recycledPct": 5.084951,
+        "incineratedPct": 13.035167,
+        "landfilledPct": 45.280056,
+        "mismanagedPct": 36.599823
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "recycledPct": 5.3303037,
+        "incineratedPct": 13.520215,
+        "landfilledPct": 44.667194,
+        "mismanagedPct": 36.482292
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2007,
+      "values": {
+        "recycledPct": 5.573142,
+        "incineratedPct": 13.991865,
+        "landfilledPct": 44.084095,
+        "mismanagedPct": 36.3509
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "recycledPct": 5.789884,
+        "incineratedPct": 14.406245,
+        "landfilledPct": 43.564274,
+        "mismanagedPct": 36.239586
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "recycledPct": 6.0158916,
+        "incineratedPct": 14.830825,
+        "landfilledPct": 43.054558,
+        "mismanagedPct": 36.098736
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2010,
+      "values": {
+        "recycledPct": 6.261683,
+        "incineratedPct": 15.259307,
+        "landfilledPct": 42.53648,
+        "mismanagedPct": 35.94254
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "recycledPct": 6.5045176,
+        "incineratedPct": 15.73903,
+        "landfilledPct": 42.03982,
+        "mismanagedPct": 35.716637
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2012,
+      "values": {
+        "recycledPct": 6.7315044,
+        "incineratedPct": 16.145636,
+        "landfilledPct": 41.591534,
+        "mismanagedPct": 35.531315
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "recycledPct": 6.9581046,
+        "incineratedPct": 16.596796,
+        "landfilledPct": 41.14312,
+        "mismanagedPct": 35.301987
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2014,
+      "values": {
+        "recycledPct": 7.181574,
+        "incineratedPct": 16.968782,
+        "landfilledPct": 40.732525,
+        "mismanagedPct": 35.11712
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "recycledPct": 7.4340363,
+        "incineratedPct": 17.335096,
+        "landfilledPct": 40.330025,
+        "mismanagedPct": 34.90084
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2016,
+      "values": {
+        "recycledPct": 7.6610985,
+        "incineratedPct": 17.633564,
+        "landfilledPct": 39.994568,
+        "mismanagedPct": 34.71078
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "recycledPct": 7.8878145,
+        "incineratedPct": 17.935816,
+        "landfilledPct": 39.662506,
+        "mismanagedPct": 34.513863
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "recycledPct": 8.143374,
+        "incineratedPct": 18.534632,
+        "landfilledPct": 39.17216,
+        "mismanagedPct": 34.149826
+      }
+    },
+    {
+      "entity": "Asia (excl. China and India)",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "recycledPct": 8.351267,
+        "incineratedPct": 18.513683,
+        "landfilledPct": 39.389225,
+        "mismanagedPct": 33.74583
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2000,
+      "values": {
+        "recycledPct": 4.7811875,
+        "incineratedPct": 8.821573,
+        "landfilledPct": 25.594213,
+        "mismanagedPct": 60.80302
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2001,
+      "values": {
+        "recycledPct": 5.210237,
+        "incineratedPct": 9.609698,
+        "landfilledPct": 26.125334,
+        "mismanagedPct": 59.054737
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2002,
+      "values": {
+        "recycledPct": 5.6417065,
+        "incineratedPct": 10.40487,
+        "landfilledPct": 26.660315,
+        "mismanagedPct": 57.293114
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2003,
+      "values": {
+        "recycledPct": 6.072641,
+        "incineratedPct": 11.204407,
+        "landfilledPct": 27.199493,
+        "mismanagedPct": 55.52346
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2004,
+      "values": {
+        "recycledPct": 6.505385,
+        "incineratedPct": 12.010196,
+        "landfilledPct": 27.742596,
+        "mismanagedPct": 53.74183
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2005,
+      "values": {
+        "recycledPct": 6.9324255,
+        "incineratedPct": 12.820912,
+        "landfilledPct": 28.291878,
+        "mismanagedPct": 51.95479
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2006,
+      "values": {
+        "recycledPct": 7.361401,
+        "incineratedPct": 13.638992,
+        "landfilledPct": 28.845243,
+        "mismanagedPct": 50.154366
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2007,
+      "values": {
+        "recycledPct": 7.7904778,
+        "incineratedPct": 14.462738,
+        "landfilledPct": 29.40313,
+        "mismanagedPct": 48.343662
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2008,
+      "values": {
+        "recycledPct": 8.205644,
+        "incineratedPct": 15.287558,
+        "landfilledPct": 29.97066,
+        "mismanagedPct": 46.53614
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2009,
+      "values": {
+        "recycledPct": 8.62724,
+        "incineratedPct": 16.121347,
+        "landfilledPct": 30.541138,
+        "mismanagedPct": 44.71028
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "recycledPct": 9.063556,
+        "incineratedPct": 16.963223,
+        "landfilledPct": 31.11112,
+        "mismanagedPct": 42.862106
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2011,
+      "values": {
+        "recycledPct": 9.495494,
+        "incineratedPct": 17.809065,
+        "landfilledPct": 31.687883,
+        "mismanagedPct": 41.007553
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2012,
+      "values": {
+        "recycledPct": 9.926935,
+        "incineratedPct": 18.663284,
+        "landfilledPct": 32.27022,
+        "mismanagedPct": 39.13956
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2013,
+      "values": {
+        "recycledPct": 10.358366,
+        "incineratedPct": 19.526173,
+        "landfilledPct": 32.857323,
+        "mismanagedPct": 37.258137
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2014,
+      "values": {
+        "recycledPct": 10.742684,
+        "incineratedPct": 20.402582,
+        "landfilledPct": 33.468746,
+        "mismanagedPct": 35.385983
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2015,
+      "values": {
+        "recycledPct": 11.2197,
+        "incineratedPct": 21.266891,
+        "landfilledPct": 34.049118,
+        "mismanagedPct": 33.464287
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2016,
+      "values": {
+        "recycledPct": 11.647163,
+        "incineratedPct": 22.14718,
+        "landfilledPct": 34.65433,
+        "mismanagedPct": 31.551325
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2017,
+      "values": {
+        "recycledPct": 12.039127,
+        "incineratedPct": 23.042185,
+        "landfilledPct": 35.280148,
+        "mismanagedPct": 29.63854
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "recycledPct": 12.4892435,
+        "incineratedPct": 23.932241,
+        "landfilledPct": 35.887497,
+        "mismanagedPct": 27.691025
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "recycledPct": 12.801141,
+        "incineratedPct": 23.762764,
+        "landfilledPct": 36.384026,
+        "mismanagedPct": 27.052065
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2000,
+      "values": {
+        "recycledPct": 4.4350724,
+        "incineratedPct": 14.542094,
+        "landfilledPct": 68.04814,
+        "mismanagedPct": 12.974696
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2001,
+      "values": {
+        "recycledPct": 4.8575726,
+        "incineratedPct": 15.765711,
+        "landfilledPct": 66.773056,
+        "mismanagedPct": 12.603666
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2002,
+      "values": {
+        "recycledPct": 5.2840734,
+        "incineratedPct": 17.000341,
+        "landfilledPct": 65.48679,
+        "mismanagedPct": 12.22879
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2003,
+      "values": {
+        "recycledPct": 5.7134585,
+        "incineratedPct": 18.240553,
+        "landfilledPct": 64.19448,
+        "mismanagedPct": 11.851511
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2004,
+      "values": {
+        "recycledPct": 6.1474333,
+        "incineratedPct": 19.489176,
+        "landfilledPct": 62.892788,
+        "mismanagedPct": 11.470601
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2005,
+      "values": {
+        "recycledPct": 6.5762663,
+        "incineratedPct": 20.743938,
+        "landfilledPct": 61.59235,
+        "mismanagedPct": 11.087446
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2006,
+      "values": {
+        "recycledPct": 7.005127,
+        "incineratedPct": 22.00949,
+        "landfilledPct": 60.284615,
+        "mismanagedPct": 10.700763
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2007,
+      "values": {
+        "recycledPct": 7.4335413,
+        "incineratedPct": 23.282541,
+        "landfilledPct": 58.972286,
+        "mismanagedPct": 10.311633
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2008,
+      "values": {
+        "recycledPct": 7.8578277,
+        "incineratedPct": 24.552296,
+        "landfilledPct": 57.66781,
+        "mismanagedPct": 9.922061
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2009,
+      "values": {
+        "recycledPct": 8.282662,
+        "incineratedPct": 25.83552,
+        "landfilledPct": 56.353157,
+        "mismanagedPct": 9.528665
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2010,
+      "values": {
+        "recycledPct": 8.717985,
+        "incineratedPct": 27.131308,
+        "landfilledPct": 55.02,
+        "mismanagedPct": 9.1307125
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2011,
+      "values": {
+        "recycledPct": 9.1653,
+        "incineratedPct": 28.428936,
+        "landfilledPct": 53.676853,
+        "mismanagedPct": 8.728911
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2012,
+      "values": {
+        "recycledPct": 9.597319,
+        "incineratedPct": 29.726814,
+        "landfilledPct": 52.350063,
+        "mismanagedPct": 8.325814
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2013,
+      "values": {
+        "recycledPct": 10.011501,
+        "incineratedPct": 31.043758,
+        "landfilledPct": 51.025467,
+        "mismanagedPct": 7.9192724
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2014,
+      "values": {
+        "recycledPct": 10.433878,
+        "incineratedPct": 32.365795,
+        "landfilledPct": 49.69049,
+        "mismanagedPct": 7.509836
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2015,
+      "values": {
+        "recycledPct": 10.883846,
+        "incineratedPct": 33.69418,
+        "landfilledPct": 48.32668,
+        "mismanagedPct": 7.095291
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2016,
+      "values": {
+        "recycledPct": 11.286401,
+        "incineratedPct": 35.048588,
+        "landfilledPct": 46.983017,
+        "mismanagedPct": 6.6819925
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2017,
+      "values": {
+        "recycledPct": 11.679832,
+        "incineratedPct": 36.413742,
+        "landfilledPct": 45.640324,
+        "mismanagedPct": 6.266093
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2018,
+      "values": {
+        "recycledPct": 12.079297,
+        "incineratedPct": 37.823994,
+        "landfilledPct": 44.25621,
+        "mismanagedPct": 5.840492
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2019,
+      "values": {
+        "recycledPct": 12.384406,
+        "incineratedPct": 37.74739,
+        "landfilledPct": 44.200645,
+        "mismanagedPct": 5.667553
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2000,
+      "values": {
+        "recycledPct": 5.072351,
+        "incineratedPct": 1.6886452,
+        "landfilledPct": 25.098991,
+        "mismanagedPct": 68.140015
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2001,
+      "values": {
+        "recycledPct": 5.5181284,
+        "incineratedPct": 1.8104163,
+        "landfilledPct": 25.648989,
+        "mismanagedPct": 67.02249
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2002,
+      "values": {
+        "recycledPct": 5.967143,
+        "incineratedPct": 1.9341495,
+        "landfilledPct": 26.202644,
+        "mismanagedPct": 65.896065
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2003,
+      "values": {
+        "recycledPct": 6.414317,
+        "incineratedPct": 2.058212,
+        "landfilledPct": 26.76012,
+        "mismanagedPct": 64.76735
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2004,
+      "values": {
+        "recycledPct": 6.862617,
+        "incineratedPct": 2.1836534,
+        "landfilledPct": 27.321568,
+        "mismanagedPct": 63.632145
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2005,
+      "values": {
+        "recycledPct": 7.3041263,
+        "incineratedPct": 2.3092675,
+        "landfilledPct": 27.888737,
+        "mismanagedPct": 62.497868
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2006,
+      "values": {
+        "recycledPct": 7.7485833,
+        "incineratedPct": 2.4366627,
+        "landfilledPct": 28.459888,
+        "mismanagedPct": 61.354866
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2007,
+      "values": {
+        "recycledPct": 8.192793,
+        "incineratedPct": 2.5648549,
+        "landfilledPct": 29.035206,
+        "mismanagedPct": 60.207165
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2008,
+      "values": {
+        "recycledPct": 8.615771,
+        "incineratedPct": 2.6906817,
+        "landfilledPct": 29.619452,
+        "mismanagedPct": 59.074097
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2009,
+      "values": {
+        "recycledPct": 9.048954,
+        "incineratedPct": 2.819237,
+        "landfilledPct": 30.2063,
+        "mismanagedPct": 57.925507
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2010,
+      "values": {
+        "recycledPct": 9.512734,
+        "incineratedPct": 2.9519951,
+        "landfilledPct": 30.789373,
+        "mismanagedPct": 56.745895
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2011,
+      "values": {
+        "recycledPct": 9.96875,
+        "incineratedPct": 3.0845609,
+        "landfilledPct": 31.378803,
+        "mismanagedPct": 55.567894
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2012,
+      "values": {
+        "recycledPct": 10.419898,
+        "incineratedPct": 3.2184002,
+        "landfilledPct": 31.975199,
+        "mismanagedPct": 54.386494
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2013,
+      "values": {
+        "recycledPct": 10.86092,
+        "incineratedPct": 3.3541617,
+        "landfilledPct": 32.58064,
+        "mismanagedPct": 53.20428
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2014,
+      "values": {
+        "recycledPct": 11.294253,
+        "incineratedPct": 3.4897249,
+        "landfilledPct": 33.191742,
+        "mismanagedPct": 52.024284
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2015,
+      "values": {
+        "recycledPct": 11.762998,
+        "incineratedPct": 3.6219814,
+        "landfilledPct": 33.79184,
+        "mismanagedPct": 50.82319
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2016,
+      "values": {
+        "recycledPct": 12.197806,
+        "incineratedPct": 3.757444,
+        "landfilledPct": 34.408554,
+        "mismanagedPct": 49.636204
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2017,
+      "values": {
+        "recycledPct": 12.617458,
+        "incineratedPct": 3.893275,
+        "landfilledPct": 35.036797,
+        "mismanagedPct": 48.452465
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2018,
+      "values": {
+        "recycledPct": 13.01899,
+        "incineratedPct": 4.031769,
+        "landfilledPct": 35.67953,
+        "mismanagedPct": 47.26972
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2019,
+      "values": {
+        "recycledPct": 13.333093,
+        "incineratedPct": 4.1608157,
+        "landfilledPct": 36.29173,
+        "mismanagedPct": 46.214355
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2000,
+      "values": {
+        "recycledPct": 2.8385525,
+        "incineratedPct": 0.40831554,
+        "landfilledPct": 50.668125,
+        "mismanagedPct": 46.085022
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2001,
+      "values": {
+        "recycledPct": 2.9783854,
+        "incineratedPct": 0.40893823,
+        "landfilledPct": 50.852,
+        "mismanagedPct": 45.760677
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2002,
+      "values": {
+        "recycledPct": 3.120995,
+        "incineratedPct": 0.41152158,
+        "landfilledPct": 51.035587,
+        "mismanagedPct": 45.43191
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2003,
+      "values": {
+        "recycledPct": 3.2624445,
+        "incineratedPct": 0.4132549,
+        "landfilledPct": 51.21977,
+        "mismanagedPct": 45.104546
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "recycledPct": 3.4045367,
+        "incineratedPct": 0.4158622,
+        "landfilledPct": 51.40464,
+        "mismanagedPct": 44.77496
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2005,
+      "values": {
+        "recycledPct": 3.5428393,
+        "incineratedPct": 0.41720885,
+        "landfilledPct": 51.59214,
+        "mismanagedPct": 44.4478
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "recycledPct": 3.6822584,
+        "incineratedPct": 0.42017192,
+        "landfilledPct": 51.780476,
+        "mismanagedPct": 44.117092
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2007,
+      "values": {
+        "recycledPct": 3.8210428,
+        "incineratedPct": 0.42305285,
+        "landfilledPct": 51.969532,
+        "mismanagedPct": 43.78638
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "recycledPct": 3.950186,
+        "incineratedPct": 0.42023295,
+        "landfilledPct": 52.162098,
+        "mismanagedPct": 43.467472
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "recycledPct": 4.083425,
+        "incineratedPct": 0.4205537,
+        "landfilledPct": 52.3542,
+        "mismanagedPct": 43.141823
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2010,
+      "values": {
+        "recycledPct": 4.2234116,
+        "incineratedPct": 0.42449844,
+        "landfilledPct": 52.54405,
+        "mismanagedPct": 42.808033
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "recycledPct": 4.3600283,
+        "incineratedPct": 0.42627904,
+        "landfilledPct": 52.73554,
+        "mismanagedPct": 42.478146
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2012,
+      "values": {
+        "recycledPct": 4.493245,
+        "incineratedPct": 0.42845225,
+        "landfilledPct": 52.931305,
+        "mismanagedPct": 42.146996
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "recycledPct": 4.6259875,
+        "incineratedPct": 0.43187827,
+        "landfilledPct": 53.12904,
+        "mismanagedPct": 41.813095
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2014,
+      "values": {
+        "recycledPct": 4.758251,
+        "incineratedPct": 0.43362233,
+        "landfilledPct": 53.325848,
+        "mismanagedPct": 41.482277
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "recycledPct": 4.9017944,
+        "incineratedPct": 0.43537682,
+        "landfilledPct": 53.515106,
+        "mismanagedPct": 41.147713
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2016,
+      "values": {
+        "recycledPct": 5.042626,
+        "incineratedPct": 0.44025955,
+        "landfilledPct": 53.706734,
+        "mismanagedPct": 40.81038
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "recycledPct": 5.1716475,
+        "incineratedPct": 0.44278595,
+        "landfilledPct": 53.90462,
+        "mismanagedPct": 40.480946
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "recycledPct": 5.3062506,
+        "incineratedPct": 0.44417846,
+        "landfilledPct": 54.100113,
+        "mismanagedPct": 40.149452
+      }
+    },
+    {
+      "entity": "Middle East & North Africa",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "recycledPct": 5.4478326,
+        "incineratedPct": 0.6075314,
+        "landfilledPct": 54.14757,
+        "mismanagedPct": 39.797066
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2000,
+      "values": {
+        "recycledPct": 3.8013997,
+        "incineratedPct": 9.345559,
+        "landfilledPct": 75.05197,
+        "mismanagedPct": 11.801067
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2001,
+      "values": {
+        "recycledPct": 3.9639761,
+        "incineratedPct": 9.463215,
+        "landfilledPct": 75.031746,
+        "mismanagedPct": 11.541275
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2002,
+      "values": {
+        "recycledPct": 4.1322722,
+        "incineratedPct": 9.582663,
+        "landfilledPct": 75.00371,
+        "mismanagedPct": 11.281355
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2003,
+      "values": {
+        "recycledPct": 4.2974424,
+        "incineratedPct": 9.702051,
+        "landfilledPct": 74.97963,
+        "mismanagedPct": 11.020874
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2004,
+      "values": {
+        "recycledPct": 4.4636645,
+        "incineratedPct": 9.822365,
+        "landfilledPct": 74.95399,
+        "mismanagedPct": 10.759826
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2005,
+      "values": {
+        "recycledPct": 4.620853,
+        "incineratedPct": 9.942406,
+        "landfilledPct": 74.939285,
+        "mismanagedPct": 10.497309
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2006,
+      "values": {
+        "recycledPct": 4.781365,
+        "incineratedPct": 10.063928,
+        "landfilledPct": 74.92044,
+        "mismanagedPct": 10.234269
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2007,
+      "values": {
+        "recycledPct": 4.940778,
+        "incineratedPct": 10.185877,
+        "landfilledPct": 74.90288,
+        "mismanagedPct": 9.970468
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2008,
+      "values": {
+        "recycledPct": 5.0769835,
+        "incineratedPct": 10.305142,
+        "landfilledPct": 74.91332,
+        "mismanagedPct": 9.704555
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2009,
+      "values": {
+        "recycledPct": 5.225511,
+        "incineratedPct": 10.426499,
+        "landfilledPct": 74.90961,
+        "mismanagedPct": 9.438383
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2010,
+      "values": {
+        "recycledPct": 5.391036,
+        "incineratedPct": 10.549659,
+        "landfilledPct": 74.88691,
+        "mismanagedPct": 9.172496
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2011,
+      "values": {
+        "recycledPct": 5.549219,
+        "incineratedPct": 10.6718645,
+        "landfilledPct": 74.874275,
+        "mismanagedPct": 8.904644
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2012,
+      "values": {
+        "recycledPct": 5.7029896,
+        "incineratedPct": 10.794298,
+        "landfilledPct": 74.86841,
+        "mismanagedPct": 8.634302
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2013,
+      "values": {
+        "recycledPct": 5.8584156,
+        "incineratedPct": 10.917622,
+        "landfilledPct": 74.8613,
+        "mismanagedPct": 8.362585
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2014,
+      "values": {
+        "recycledPct": 6.0145235,
+        "incineratedPct": 11.04042,
+        "landfilledPct": 74.85518,
+        "mismanagedPct": 8.089958
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2015,
+      "values": {
+        "recycledPct": 6.195937,
+        "incineratedPct": 11.162097,
+        "landfilledPct": 74.8245,
+        "mismanagedPct": 7.8174677
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2016,
+      "values": {
+        "recycledPct": 6.3603725,
+        "incineratedPct": 11.284588,
+        "landfilledPct": 74.81101,
+        "mismanagedPct": 7.5440946
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2017,
+      "values": {
+        "recycledPct": 6.5187745,
+        "incineratedPct": 11.407856,
+        "landfilledPct": 74.805275,
+        "mismanagedPct": 7.2680383
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2018,
+      "values": {
+        "recycledPct": 6.6881332,
+        "incineratedPct": 11.530375,
+        "landfilledPct": 74.789566,
+        "mismanagedPct": 6.9919286
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2019,
+      "values": {
+        "recycledPct": 6.8709826,
+        "incineratedPct": 11.508256,
+        "landfilledPct": 74.86611,
+        "mismanagedPct": 6.7546487
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2000,
+      "values": {
+        "recycledPct": 3.0122259,
+        "incineratedPct": 0,
+        "landfilledPct": 27.664951,
+        "mismanagedPct": 69.32282
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2001,
+      "values": {
+        "recycledPct": 3.1577353,
+        "incineratedPct": 0,
+        "landfilledPct": 27.804375,
+        "mismanagedPct": 69.03789
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2002,
+      "values": {
+        "recycledPct": 3.3036993,
+        "incineratedPct": 0,
+        "landfilledPct": 27.945591,
+        "mismanagedPct": 68.75071
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2003,
+      "values": {
+        "recycledPct": 3.4496167,
+        "incineratedPct": 0,
+        "landfilledPct": 28.08633,
+        "mismanagedPct": 68.46405
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2004,
+      "values": {
+        "recycledPct": 3.5955374,
+        "incineratedPct": 0,
+        "landfilledPct": 28.228214,
+        "mismanagedPct": 68.17625
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2005,
+      "values": {
+        "recycledPct": 3.7399182,
+        "incineratedPct": 0,
+        "landfilledPct": 28.37006,
+        "mismanagedPct": 67.89002
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2006,
+      "values": {
+        "recycledPct": 3.8841133,
+        "incineratedPct": 0,
+        "landfilledPct": 28.513758,
+        "mismanagedPct": 67.60213
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2007,
+      "values": {
+        "recycledPct": 4.0282083,
+        "incineratedPct": 0,
+        "landfilledPct": 28.657686,
+        "mismanagedPct": 67.31412
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2008,
+      "values": {
+        "recycledPct": 4.1703157,
+        "incineratedPct": 0,
+        "landfilledPct": 28.797554,
+        "mismanagedPct": 67.03213
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2009,
+      "values": {
+        "recycledPct": 4.3130527,
+        "incineratedPct": 0,
+        "landfilledPct": 28.94027,
+        "mismanagedPct": 66.74668
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2010,
+      "values": {
+        "recycledPct": 4.4576178,
+        "incineratedPct": 0,
+        "landfilledPct": 29.085146,
+        "mismanagedPct": 66.45724
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2011,
+      "values": {
+        "recycledPct": 4.601472,
+        "incineratedPct": 0,
+        "landfilledPct": 29.228577,
+        "mismanagedPct": 66.16995
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2012,
+      "values": {
+        "recycledPct": 4.742198,
+        "incineratedPct": 0,
+        "landfilledPct": 29.374424,
+        "mismanagedPct": 65.88338
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2013,
+      "values": {
+        "recycledPct": 4.880434,
+        "incineratedPct": 0,
+        "landfilledPct": 29.522799,
+        "mismanagedPct": 65.59676
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2014,
+      "values": {
+        "recycledPct": 5.020707,
+        "incineratedPct": 0,
+        "landfilledPct": 29.669046,
+        "mismanagedPct": 65.31025
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2015,
+      "values": {
+        "recycledPct": 5.169435,
+        "incineratedPct": 0,
+        "landfilledPct": 29.81374,
+        "mismanagedPct": 65.01682
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2016,
+      "values": {
+        "recycledPct": 5.3148503,
+        "incineratedPct": 0,
+        "landfilledPct": 29.956776,
+        "mismanagedPct": 64.72837
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2017,
+      "values": {
+        "recycledPct": 5.4564695,
+        "incineratedPct": 0,
+        "landfilledPct": 30.102037,
+        "mismanagedPct": 64.44149
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "recycledPct": 5.595348,
+        "incineratedPct": 0,
+        "landfilledPct": 30.249432,
+        "mismanagedPct": 64.15522
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa",
+      "code": null,
+      "year": 2019,
+      "values": {
+        "recycledPct": 5.719333,
+        "incineratedPct": 0.50530356,
+        "landfilledPct": 30.167953,
+        "mismanagedPct": 63.60742
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2000,
+      "values": {
+        "recycledPct": 2.3450744,
+        "incineratedPct": 15.26663,
+        "landfilledPct": 74.41185,
+        "mismanagedPct": 7.9764495
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2001,
+      "values": {
+        "recycledPct": 2.4553702,
+        "incineratedPct": 15.470107,
+        "landfilledPct": 74.322945,
+        "mismanagedPct": 7.7515783
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2002,
+      "values": {
+        "recycledPct": 2.5685005,
+        "incineratedPct": 15.676426,
+        "landfilledPct": 74.2296,
+        "mismanagedPct": 7.5254703
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2003,
+      "values": {
+        "recycledPct": 2.6816757,
+        "incineratedPct": 15.881963,
+        "landfilledPct": 74.13729,
+        "mismanagedPct": 7.299079
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2004,
+      "values": {
+        "recycledPct": 2.797141,
+        "incineratedPct": 16.088884,
+        "landfilledPct": 74.04251,
+        "mismanagedPct": 7.071456
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2005,
+      "values": {
+        "recycledPct": 2.9077706,
+        "incineratedPct": 16.295376,
+        "landfilledPct": 73.95384,
+        "mismanagedPct": 6.8430123
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2006,
+      "values": {
+        "recycledPct": 3.0194216,
+        "incineratedPct": 16.504599,
+        "landfilledPct": 73.86286,
+        "mismanagedPct": 6.613124
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2007,
+      "values": {
+        "recycledPct": 3.1306255,
+        "incineratedPct": 16.714314,
+        "landfilledPct": 73.772354,
+        "mismanagedPct": 6.382708
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2008,
+      "values": {
+        "recycledPct": 3.2331533,
+        "incineratedPct": 16.91763,
+        "landfilledPct": 73.696,
+        "mismanagedPct": 6.1532216
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2009,
+      "values": {
+        "recycledPct": 3.3390625,
+        "incineratedPct": 17.125454,
+        "landfilledPct": 73.61326,
+        "mismanagedPct": 5.922219
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "recycledPct": 3.4539638,
+        "incineratedPct": 17.337303,
+        "landfilledPct": 73.51878,
+        "mismanagedPct": 5.6899505
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2011,
+      "values": {
+        "recycledPct": 3.571022,
+        "incineratedPct": 17.546066,
+        "landfilledPct": 73.425804,
+        "mismanagedPct": 5.457105
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2012,
+      "values": {
+        "recycledPct": 3.6815884,
+        "incineratedPct": 17.757292,
+        "landfilledPct": 73.339096,
+        "mismanagedPct": 5.222023
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2013,
+      "values": {
+        "recycledPct": 3.7851892,
+        "incineratedPct": 17.972448,
+        "landfilledPct": 73.256905,
+        "mismanagedPct": 4.98546
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2014,
+      "values": {
+        "recycledPct": 3.8899853,
+        "incineratedPct": 18.185287,
+        "landfilledPct": 73.17524,
+        "mismanagedPct": 4.749489
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2015,
+      "values": {
+        "recycledPct": 4.0129786,
+        "incineratedPct": 18.395073,
+        "landfilledPct": 73.07819,
+        "mismanagedPct": 4.513753
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2016,
+      "values": {
+        "recycledPct": 4.1291475,
+        "incineratedPct": 18.607126,
+        "landfilledPct": 72.98541,
+        "mismanagedPct": 4.2783055
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2017,
+      "values": {
+        "recycledPct": 4.245349,
+        "incineratedPct": 18.82063,
+        "landfilledPct": 72.89149,
+        "mismanagedPct": 4.0425444
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2018,
+      "values": {
+        "recycledPct": 4.3634415,
+        "incineratedPct": 19.035501,
+        "landfilledPct": 72.79523,
+        "mismanagedPct": 3.8058374
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "recycledPct": 4.4888835,
+        "incineratedPct": 19.078594,
+        "landfilledPct": 72.880005,
+        "mismanagedPct": 3.5525227
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "recycledPct": 3.7033865,
+        "incineratedPct": 10.872603,
+        "landfilledPct": 59.4045,
+        "mismanagedPct": 26.019512
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "recycledPct": 3.9859352,
+        "incineratedPct": 11.335859,
+        "landfilledPct": 58.639404,
+        "mismanagedPct": 26.0388
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "recycledPct": 4.2745633,
+        "incineratedPct": 11.796123,
+        "landfilledPct": 57.870537,
+        "mismanagedPct": 26.058777
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "recycledPct": 4.564884,
+        "incineratedPct": 12.255621,
+        "landfilledPct": 57.134747,
+        "mismanagedPct": 26.044748
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "recycledPct": 4.8600082,
+        "incineratedPct": 12.712106,
+        "landfilledPct": 56.40845,
+        "mismanagedPct": 26.019432
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "recycledPct": 5.150596,
+        "incineratedPct": 13.169611,
+        "landfilledPct": 55.727764,
+        "mismanagedPct": 25.952032
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "recycledPct": 5.4449744,
+        "incineratedPct": 13.623553,
+        "landfilledPct": 55.05003,
+        "mismanagedPct": 25.881449
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "recycledPct": 5.740547,
+        "incineratedPct": 14.075387,
+        "landfilledPct": 54.39653,
+        "mismanagedPct": 25.787539
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "recycledPct": 6.0234685,
+        "incineratedPct": 14.530793,
+        "landfilledPct": 53.83452,
+        "mismanagedPct": 25.611214
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "recycledPct": 6.314106,
+        "incineratedPct": 14.980321,
+        "landfilledPct": 53.255886,
+        "mismanagedPct": 25.449688
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "recycledPct": 6.6227803,
+        "incineratedPct": 15.421235,
+        "landfilledPct": 52.645576,
+        "mismanagedPct": 25.310413
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "recycledPct": 6.935222,
+        "incineratedPct": 15.873149,
+        "landfilledPct": 52.06659,
+        "mismanagedPct": 25.125038
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "recycledPct": 7.238834,
+        "incineratedPct": 16.322397,
+        "landfilledPct": 51.550865,
+        "mismanagedPct": 24.887909
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "recycledPct": 7.5376887,
+        "incineratedPct": 16.779276,
+        "landfilledPct": 51.072365,
+        "mismanagedPct": 24.610676
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "recycledPct": 7.836343,
+        "incineratedPct": 17.219265,
+        "landfilledPct": 50.5555,
+        "mismanagedPct": 24.388899
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "recycledPct": 8.164696,
+        "incineratedPct": 17.625141,
+        "landfilledPct": 50.12707,
+        "mismanagedPct": 24.083096
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "recycledPct": 8.450203,
+        "incineratedPct": 18.084925,
+        "landfilledPct": 49.837975,
+        "mismanagedPct": 23.626896
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "recycledPct": 8.747166,
+        "incineratedPct": 18.57843,
+        "landfilledPct": 49.4748,
+        "mismanagedPct": 23.199598
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "recycledPct": 9.036769,
+        "incineratedPct": 19.0839,
+        "landfilledPct": 49.18138,
+        "mismanagedPct": 22.697952
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "recycledPct": 9.292344,
+        "incineratedPct": 19.048033,
+        "landfilledPct": 49.205143,
+        "mismanagedPct": 22.45448
+      }
+    }
+  ]
+}

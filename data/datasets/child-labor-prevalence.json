@@ -1,0 +1,522 @@
+{
+  "id": "child-labor-prevalence",
+  "title": "Share of Children Aged 5–17 in Child Labor",
+  "description": "Global and regional percentage of children aged 5–17 engaged in child labor across agriculture, industry, and services.",
+  "category": "fashion",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/share-of-children-in-child-labor",
+    "dataUrl": "https://ourworldindata.org/grapher/share-of-children-in-child-labor.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/share-of-children-in-child-labor.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "International Labour Organization and UNICEF (2025); International Labour Organization (2013)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:19.088Z",
+    "sourceLastUpdated": "2026-04-08"
+  },
+  "yearRange": {
+    "min": 2000,
+    "max": 2024
+  },
+  "entities": [
+    "Africa (ILO)",
+    "Americas (ILO)",
+    "Arab States (ILO)",
+    "Asia and the Pacific (ILO)",
+    "Central and Southern Asia (UN SDG)",
+    "Eastern and South-Eastern Asia (UN SDG)",
+    "Europe and Central Asia (ILO)",
+    "Europe and Northern America (UN SDG)",
+    "High-income countries",
+    "Latin America and the Caribbean (ILO)",
+    "Latin America and the Caribbean (UN SDG)",
+    "Low-income countries",
+    "Lower-middle-income countries",
+    "Northern Africa and Western Asia (UN SDG)",
+    "Oceania (UN SDG)",
+    "Sub-Saharan Africa (ILO)",
+    "Sub-Saharan Africa (UN SDG)",
+    "Upper-middle-income countries",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "childLaborShare",
+      "label": "Children in child labor (ages 5–17)",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Africa (ILO)",
+      "code": "ILO_AFR",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 19.6
+      }
+    },
+    {
+      "entity": "Africa (ILO)",
+      "code": "ILO_AFR",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 21.6
+      }
+    },
+    {
+      "entity": "Africa (ILO)",
+      "code": "ILO_AFR",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 19.8
+      }
+    },
+    {
+      "entity": "Americas (ILO)",
+      "code": "ILO_AMR",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 5.3
+      }
+    },
+    {
+      "entity": "Americas (ILO)",
+      "code": "ILO_AMR",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 4.3
+      }
+    },
+    {
+      "entity": "Americas (ILO)",
+      "code": "ILO_AMR",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 3.9
+      }
+    },
+    {
+      "entity": "Arab States (ILO)",
+      "code": "ILO_ARB",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 2.9
+      }
+    },
+    {
+      "entity": "Arab States (ILO)",
+      "code": "ILO_ARB",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 5.8
+      }
+    },
+    {
+      "entity": "Arab States (ILO)",
+      "code": "ILO_ARB",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 5.6
+      }
+    },
+    {
+      "entity": "Asia and the Pacific (ILO)",
+      "code": "ILO_ASP",
+      "year": 2008,
+      "values": {
+        "childLaborShare": 13.3
+      }
+    },
+    {
+      "entity": "Asia and the Pacific (ILO)",
+      "code": "ILO_ASP",
+      "year": 2012,
+      "values": {
+        "childLaborShare": 9.3
+      }
+    },
+    {
+      "entity": "Asia and the Pacific (ILO)",
+      "code": "ILO_ASP",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 7.4
+      }
+    },
+    {
+      "entity": "Asia and the Pacific (ILO)",
+      "code": "ILO_ASP",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 5.6
+      }
+    },
+    {
+      "entity": "Asia and the Pacific (ILO)",
+      "code": "ILO_ASP",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 3.1
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 5.5
+      }
+    },
+    {
+      "entity": "Central and Southern Asia (UN SDG)",
+      "code": "UNSDG_CSA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 3.4
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 6.2
+      }
+    },
+    {
+      "entity": "Eastern and South-Eastern Asia (UN SDG)",
+      "code": "UNSDG_ESEA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 3.1
+      }
+    },
+    {
+      "entity": "Europe and Central Asia (ILO)",
+      "code": "ILO_ECA",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 4.1
+      }
+    },
+    {
+      "entity": "Europe and Central Asia (ILO)",
+      "code": "ILO_ECA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 5.7
+      }
+    },
+    {
+      "entity": "Europe and Central Asia (ILO)",
+      "code": "ILO_ECA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 3.3
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 2.3
+      }
+    },
+    {
+      "entity": "Europe and Northern America (UN SDG)",
+      "code": "UNSDG_ENA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 0.8
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 1.2
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 0.9
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 0.7
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (ILO)",
+      "code": "ILO_LAC",
+      "year": 2008,
+      "values": {
+        "childLaborShare": 10
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (ILO)",
+      "code": "ILO_LAC",
+      "year": 2012,
+      "values": {
+        "childLaborShare": 8.8
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (ILO)",
+      "code": "ILO_LAC",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 7.3
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (ILO)",
+      "code": "ILO_LAC",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 6
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (ILO)",
+      "code": "ILO_LAC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 5.5
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN SDG)",
+      "code": "UNSDG_LAC",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 6
+      }
+    },
+    {
+      "entity": "Latin America and the Caribbean (UN SDG)",
+      "code": "UNSDG_LAC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 5.5
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 19.4
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 26.2
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 23.5
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 8.5
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 9
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 7.5
+      }
+    },
+    {
+      "entity": "Northern Africa and Western Asia (UN SDG)",
+      "code": "UNSDG_NAWA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 7.8
+      }
+    },
+    {
+      "entity": "Northern Africa and Western Asia (UN SDG)",
+      "code": "UNSDG_NAWA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 8.3
+      }
+    },
+    {
+      "entity": "Oceania (UN SDG)",
+      "code": "UNSDG_OC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 6.7
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (ILO)",
+      "code": "ILO_SSA",
+      "year": 2008,
+      "values": {
+        "childLaborShare": 25.3
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (ILO)",
+      "code": "ILO_SSA",
+      "year": 2012,
+      "values": {
+        "childLaborShare": 21.4
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (ILO)",
+      "code": "ILO_SSA",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 22.4
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (ILO)",
+      "code": "ILO_SSA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 23.9
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (ILO)",
+      "code": "ILO_SSA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 21.5
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 23.9
+      }
+    },
+    {
+      "entity": "Sub-Saharan Africa (UN SDG)",
+      "code": "UNSDG_SSA",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 21.5
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 6.6
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 4.9
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 3.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "childLaborShare": 16
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "childLaborShare": 14.2
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "childLaborShare": 13.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "childLaborShare": 10.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "childLaborShare": 9.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "childLaborShare": 9.6
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "childLaborShare": 7.8
+      }
+    }
+  ]
+}

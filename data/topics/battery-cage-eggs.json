@@ -1,0 +1,171 @@
+{
+  "slug": "battery-cage-eggs",
+  "title": "Battery-Cage Eggs",
+  "everydayObject": "A carton of standard grocery-store eggs",
+  "category": "food",
+  "tags": ["animal-welfare", "eggs", "battery-cages", "confinement"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": true,
+    "severity": "moderate",
+    "label": "Includes welfare-science estimates of chronic pain and confinement in industrial egg farming.",
+    "blurMediaByDefault": true
+  },
+  "surface": {
+    "headline": "A cheap, everyday breakfast staple",
+    "summary": "Egg cartons often show illustrations of hens scratching in open barnyards, making eggs seem like a harmless byproduct rather than an intensive confinement industry.",
+    "commonPerceptions": [
+      "Hens naturally lay an egg every day in comfortable coops.",
+      "Because eggs do not require slaughtering the hen immediately, welfare harm is minimal.",
+      "Labels like 'farm fresh' or 'natural' guarantee hens are kept out of cages."
+    ]
+  },
+  "reality": {
+    "headline": "Hundreds of millions of hens spend their entire lives in wire cages smaller than a sheet of paper",
+    "summary": "In conventional battery cages, laying hens cannot spread their wings, perch, dust-bathe, or build a nest. Quantitative pain assessments estimate that caged hens endure hundreds of additional hours of physical pain over their lives compared to aviary systems.",
+    "keyFacts": [
+      {
+        "statement": "Welfare Footprint Institute researchers estimate an average hen in a battery cage experiences roughly 420 hours of annoying pain, 253 hours of hurtful pain, and 27 hours of disabling pain over her lifetime—nearly triple the total pain hours of a cage-free aviary.",
+        "citationId": "owid-hen-pain"
+      },
+      {
+        "statement": "Even as Europe has shifted rapidly away from cages (Germany reached 99% cage-free in 2025), 164.8 million laying hens in the United States (2025) and over 1.2 billion in China (2018) remained in cages.",
+        "citationId": "owid-hen-housing"
+      },
+      {
+        "statement": "Male chicks hatched in egg-laying breeds cannot lay eggs and do not grow quickly enough for meat, leading to routine day-one culling in most countries.",
+        "citationId": "owid-animal-welfare"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "battery-cage-pain-hours",
+      "label": "Estimated pain in battery cages",
+      "value": "700.5",
+      "unit": "hours per hen",
+      "context": "Combined annoying (420.1h), hurtful (253.4h), and disabling (27.0h) lifetime pain—versus 248.5 total hours in cage-free aviaries.",
+      "citationId": "owid-hen-pain",
+      "datasetId": "hen-pain-by-system"
+    },
+    {
+      "id": "us-caged-hens-2025",
+      "label": "US laying hens still in cages (2025)",
+      "value": "164.8M",
+      "unit": "hens",
+      "context": "Compared to 136.6 million cage-free hens in the US in 2025, showing over half of US laying hens remained caged.",
+      "citationId": "owid-hen-housing",
+      "datasetId": "laying-hens-housing"
+    },
+    {
+      "id": "germany-cage-free-shift",
+      "label": "Germany cage-free share (2025)",
+      "value": "99.3%",
+      "unit": "of laying hens",
+      "context": "57.4 million cage-free hens vs. 414,388 caged—demonstrating that phasing out cages at national scale is achievable.",
+      "citationId": "owid-hen-housing",
+      "datasetId": "laying-hens-housing"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Commercial Hatcheries",
+      "locationHint": "Specialized layer hatcheries",
+      "whatHappens": "Female chicks are sorted for egg production; beak trimming is frequently performed to prevent stress-induced pecking.",
+      "hiddenCost": "Male chicks are culled shortly after hatching in jurisdictions without in-ovo sexing mandates.",
+      "citationId": "owid-animal-welfare"
+    },
+    {
+      "order": 2,
+      "stage": "Battery-Cage Laying Barns",
+      "locationHint": "Stacked multi-tier wire cage facilities",
+      "whatHappens": "Hens are kept in stacked wire cages for 12–18 months, laying roughly 300 eggs per year.",
+      "hiddenCost": "Severe restriction of movement, osteoporosis and keel-bone fractures from high calcium demand, and inability to perform basic behaviors.",
+      "citationId": "owid-hen-pain"
+    },
+    {
+      "order": 3,
+      "stage": "Grading, Marketing & End-of-Lay",
+      "locationHint": "Packing stations and retail shelves",
+      "whatHappens": "Eggs are washed, graded, and packed into cartons while spent hens whose laying slows are sent to slaughter.",
+      "hiddenCost": "Unregulated marketing phrases like 'farm fresh' often obscure caged production systems.",
+      "citationId": "owid-hen-housing"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "hen-pain-by-system",
+      "title": "Lifetime Hours of Pain by Egg Housing System",
+      "subtitle": "Comparison of annoying, hurtful, and disabling pain hours per hen across housing systems (Welfare Footprint Institute).",
+      "recommendedChart": "stacked-bar",
+      "defaultEntities": ["Battery cages", "Furnished cages", "Cage-free aviary"],
+      "seriesKeys": ["annoying", "hurtful", "disabling"]
+    },
+    {
+      "datasetId": "laying-hens-housing",
+      "title": "Caged vs. Cage-Free Laying Hens Across Major Producers",
+      "subtitle": "Country-level contrast shows where battery-cage bans have transformed egg farming and where confinement dominates.",
+      "recommendedChart": "comparison",
+      "defaultEntities": [
+        "United States",
+        "United Kingdom",
+        "Germany",
+        "Brazil",
+        "China",
+        "India"
+      ],
+      "seriesKeys": ["inCages", "cageFree"],
+      "note": "Latest reported year varies by country (2017–2025 depending on official statistics)."
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Try plant-based egg alternatives for baking and cooking",
+      "description": "Flax/chia binders, chickpea-flour scrambles, and modern plant-based egg substitutes avoid hen confinement and chick culling entirely.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Verify audited welfare standards rather than marketing buzzwords",
+      "description": "Look past vague claims like 'natural' or 'farm fresh' and check for audited pasture-raised standards or corporate cage-free commitments.",
+      "impactLevel": "community",
+      "learnMoreUrl": "https://ourworldindata.org/grapher/laying-hens-cages-and-cage-free"
+    },
+    {
+      "title": "Support national bans on battery cages and chick culling",
+      "description": "Countries like Austria and Germany proved legislation can rapidly transition entire egg industries away from conventional cages.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://ourworldindata.org/animal-welfare"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-hen-pain",
+      "title": "Levels of pain endured by the average hen in different production systems",
+      "publisher": "Welfare Footprint Institute (2021) via Our World in Data",
+      "year": 2021,
+      "url": "https://ourworldindata.org/grapher/pain-levels-hen-systems",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-hen-housing",
+      "title": "Laying hens in cages and cage-free housing",
+      "publisher": "European Commission, USDA, Defra & Welfare Footprint Institute via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/laying-hens-cages-and-cage-free",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-animal-welfare",
+      "title": "Animal Welfare – Chick Culling & Laying Hens",
+      "publisher": "Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/animal-welfare",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

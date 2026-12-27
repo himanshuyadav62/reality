@@ -1,0 +1,5758 @@
+{
+  "id": "cobalt-production",
+  "title": "Global Mined Cobalt Production",
+  "description": "Annual mined cobalt production by country and region, illustrating extreme supply concentration in the Democratic Republic of Congo for lithium-ion batteries.",
+  "category": "tech",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/cobalt-production",
+    "dataUrl": "https://ourworldindata.org/grapher/cobalt-production.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/cobalt-production.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Energy Institute – Statistical Review of World Energy (2026)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:19.429Z",
+    "sourceLastUpdated": "2026-06-30"
+  },
+  "yearRange": {
+    "min": 1995,
+    "max": 2025
+  },
+  "entities": [
+    "Asia",
+    "Australia",
+    "Canada",
+    "China",
+    "Cuba",
+    "Democratic Republic of Congo",
+    "Europe",
+    "High-income countries",
+    "Indonesia",
+    "Low-income countries",
+    "Lower-middle-income countries",
+    "Madagascar",
+    "Morocco",
+    "New Caledonia",
+    "North America",
+    "Oceania",
+    "Papua New Guinea",
+    "Philippines",
+    "Russia",
+    "South Africa",
+    "Upper-middle-income countries",
+    "World",
+    "Zambia"
+  ],
+  "series": [
+    {
+      "key": "cobaltTonnes",
+      "label": "Cobalt production",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 1794
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 990
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 849.99996
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 690
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 900
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 740
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 799.99995
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 1650
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 1449.9998999999998
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 2009.9999999999998
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 3050
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 3389.9999
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 3490
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 3690
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 3889.9999
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 5200
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 6700
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 8500
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 10099.999
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 7729
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 7250
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 6650
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 7450
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 7100
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 7950
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 7472.504599999999
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 8629.723
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 16000.778
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 25773.510000000002
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 41123.062
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 50402.42
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 824
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 942
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 1219
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 1269
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 1010.3448999999999
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 3598.48
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 4311.9397
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 4854
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 5120
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 4550
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 4110
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 5050
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 4740
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 4790
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 4630
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 3850
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 3850
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 5880
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 6400
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 6201.256
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 6030
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 5470
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 5800
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 4900
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 5700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 5600
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 5295
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 5790
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 5220
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 4780
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 3700
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 5339
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 5714
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 5709
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 5861
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 5323
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 5298
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 5326
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 5148
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 4327
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 5060
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 5767
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 7115
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 8692
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 8953
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 3919
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 4636
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 6836
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 3698
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 4005
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 3907
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 4339
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 4216
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 3704
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 3524
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 3336
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 4474
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 4361
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 3060
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 4220
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 3350
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 980
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 190
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 200
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 40
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 250
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 90
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 150
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 1000
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 700
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 1260
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 2100
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 1840
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 1840
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 1840
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 1840
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 1500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 1500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 2200
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 2600
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 2800
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 2600
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 2300
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 2500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 2500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 2200
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 2200
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 1750
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 2300
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 1591
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 2011.0000000000002
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 2358
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 2665
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 2537
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 2852
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 3425
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 3442
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 3274
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 3554
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 4798
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 5602
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 4540
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 4800
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 5100
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 4700
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 3700
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 3900
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 3900
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 3800
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 3793.2464999999997
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 3968.839
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 3790.9954
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 3237.2038000000002
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 3608.6493
+      }
+    },
+    {
+      "entity": "Cuba",
+      "code": "CUB",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 3070.616
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 1670
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 5000
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 7000
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 11000
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 12000
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 14600
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 14800
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 20200
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 24500
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 27100
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 25400
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 42461
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 56103
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 84005
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 99475
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 86433
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 76572
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 76474.95999999999
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 84400.475
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 69038.29000000001
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 90319.405
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 109402.3
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 77963.7
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 86591
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 93144
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 115371
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 139838
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 200779
+      }
+    },
+    {
+      "entity": "Democratic Republic of Congo",
+      "code": "COD",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 187469.4
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 3300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 3300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 3600
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 3900
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 6000
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 6200
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 6200
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 6200
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 5500
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 5900
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 9700
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 8000
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 9200
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 8700
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 8700
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 7700
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 10763.0005
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 11056
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 11228
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 11730
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 11333.345
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 14096.479000000001
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 15637.938999999998
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 17382
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 18149
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 18336
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 17946.001
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 20094
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 21982
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 22053
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 16649
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 17536
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 19886
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 18548
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 19895
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 20448.256
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 20209
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 18374
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 18184
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 16628
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 17039
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 21971
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 19156
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 19953
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 20712
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 18438
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 16508
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 814
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 800
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 650
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 1600
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 3200
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 3600
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 4700
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 329
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 2100
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 9600
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 19000
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 35000
+      }
+    },
+    {
+      "entity": "Indonesia",
+      "code": "IDN",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 44000
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 1670
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 5000
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 7000
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 11000
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 12000
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 14600
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 14800
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 20200
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 24500
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 27100
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 25400
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 42461
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 56103
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 84170
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 99975
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 87033
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 78972
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 79874.96
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 88400.475
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 72838.295
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 93372.406
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 112254.295
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 80860.7
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 87424
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 95144
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 118671.00499999999
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 143338
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 203879.00999999998
+      }
+    },
+    {
+      "entity": "Low-income countries",
+      "code": "OWID_LIC",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 191369.40000000002
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 3468
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 5394
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 4741.9996
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 5248
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 5240.999699999999
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 3844
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 5424.000300000001
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 5443
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 4602
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 7681.9997
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 7128.999699999999
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 7258
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 6490
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 6312.999699999999
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 8489
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 11757.999
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 9862
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 7904
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 8932
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 8846
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 7734
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 9901.868999999999
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 8482.815
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 6671
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 5674.000300000001
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 5643
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 4996.000300000001
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 4932
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 6083
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 5326
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 5217.382
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 165
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 500
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 600
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 2400
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 3400
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 3800
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 3053
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 2852
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 2897
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 833
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 3300
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 3100
+      }
+    },
+    {
+      "entity": "Madagascar",
+      "code": "MDG",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 3900
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 537
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 565
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 714
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 287
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 863
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 967
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 1242
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 1453
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 1391
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 1600
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 1600
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 2600
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 1800
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 1700
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 2610
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 3110
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 2160
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 2150
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 2250
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 2729.8689999999997
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 2523.9153
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 1806
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 2397
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 2416
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 1796
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 1690
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 1506
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 1286
+      }
+    },
+    {
+      "entity": "Morocco",
+      "code": "MAR",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 1098.1381
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 1100
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 1100
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 1000
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 1000
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 1100
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 1200
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 1400
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 2780
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 2602
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 2726
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 1769
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 1629
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 2250
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 2110
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 2850
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 3100
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 2670
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 3190
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 4040
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 3640
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 3188
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 2780
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 2104
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 1703
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 2197
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 1500
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 1903
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 2572
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 1608
+      }
+    },
+    {
+      "entity": "New Caledonia",
+      "code": "NCL",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 1608
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 6930.0003
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 7725.0004
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 8067
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 8526
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 7859.9997
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 8150
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 8751
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 8590
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 7601
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 8614
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 10565.001
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 12717
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 13232
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 12953
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 8519
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 9436.000999999998
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 11936
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 8398
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 8005.000000000001
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 7607.000400000001
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 8339.001
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 8116
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 7604
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 7024
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 7135.9997
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 8267.246
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 8329.839
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 6850.995
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 7457.204
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 6958.649
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 6570.616
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 1924
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 2041.9999999999998
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 2218.9999
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 2269
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 2110.3450000000003
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 4798.48
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 5711.9400000000005
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 7634
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 7722
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 7276
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 5879
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 6679
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 6990
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 6899.9996
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 6630
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 6700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 6950
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 9019
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 10603.001
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 12375.256
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 12175
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 10848
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 11890
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 10284
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 10313
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 10736.9995
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 9748
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 10683
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 10861.9995
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 9018.001
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 8108.000000000001
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 469
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 1012.9999999999999
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 2134
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 2505
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 2190
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 3310
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 3280
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 2910
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 2940
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 2953
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 2990
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 3070
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 2630
+      }
+    },
+    {
+      "entity": "Papua New Guinea",
+      "code": "PNG",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 2800
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 0
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 100
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 100
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 300
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 900
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 1000
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 1200
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 1400
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 2100
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 2000
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 2700
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 2800
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 4300
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 4750
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 5100
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 4922.5044
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 4329.723000000001
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 4650.777
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 4473.510700000001
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 4123.0599999999995
+      }
+    },
+    {
+      "entity": "Philippines",
+      "code": "PHL",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 4402.42
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 3500
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 3300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 3300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 3600
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 3900
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 4000
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 4600
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 6000
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 6200
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 6200
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 6200
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 5500
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 5900
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 6100
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 6300
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 9700
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 8000
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 9200
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 8700
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 8700
+      }
+    },
+    {
+      "entity": "Russia",
+      "code": "RUS",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 7700
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 288
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 350
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 465
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 435
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 450
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 580
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 560
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 520
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 480
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 610
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 620
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 600
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 600
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 590
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 610
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 1800
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 1600
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 2500
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 3000
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 3000
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 2900
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 2300
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 2300
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 2300
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 2100
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 1800
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 355
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 250
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 378
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 611
+      }
+    },
+    {
+      "entity": "South Africa",
+      "code": "ZAF",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 987.6217
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 3672.9999000000003
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 3350.9998
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 3673
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 3790
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 3886.9998
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 4172
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 4785
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 5612
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 5204
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 6174
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 8467.999000000002
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 9592
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 8630
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 8280
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 9100
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 11800
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 13400
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 15700
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 17100
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 14429
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 14150.001
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 12850
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 13650
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 12900
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 13849.999
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 13065.751
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 12953.562
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 20041.772999999997
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 29388.714
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 45342.71
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 54460.659999999996
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 20654
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 23015
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 24303
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 26941
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 29013.344
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 34799.48
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 39669.939999999995
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 44904
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 44579
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 54255
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 60607
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 66331
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 66381.996
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 82928
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 93532
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 129461.98999999999
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 148242
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 135436
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 131582
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 130733.21999999999
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 137217.47
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 118418.44
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 137319.21
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 150927.29
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 120029.70000000001
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 131468.75
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 136681.56
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 167673.77
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 205778.72
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 278472.72
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 273641.45
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 1995,
+      "values": {
+        "cobaltTonnes": 2931
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 1996,
+      "values": {
+        "cobaltTonnes": 4829
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 1997,
+      "values": {
+        "cobaltTonnes": 4027.9999999999995
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 1998,
+      "values": {
+        "cobaltTonnes": 4961
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 1999,
+      "values": {
+        "cobaltTonnes": 4378
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2000,
+      "values": {
+        "cobaltTonnes": 2877
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2001,
+      "values": {
+        "cobaltTonnes": 4182
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2002,
+      "values": {
+        "cobaltTonnes": 3990
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2003,
+      "values": {
+        "cobaltTonnes": 3211
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2004,
+      "values": {
+        "cobaltTonnes": 6082
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2005,
+      "values": {
+        "cobaltTonnes": 5529
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2006,
+      "values": {
+        "cobaltTonnes": 4658
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2007,
+      "values": {
+        "cobaltTonnes": 4690
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2008,
+      "values": {
+        "cobaltTonnes": 4613
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2009,
+      "values": {
+        "cobaltTonnes": 5879
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2010,
+      "values": {
+        "cobaltTonnes": 8648
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2011,
+      "values": {
+        "cobaltTonnes": 7702
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2012,
+      "values": {
+        "cobaltTonnes": 5435
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2013,
+      "values": {
+        "cobaltTonnes": 5919
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2014,
+      "values": {
+        "cobaltTonnes": 4562
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2015,
+      "values": {
+        "cobaltTonnes": 2979
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2016,
+      "values": {
+        "cobaltTonnes": 4982
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2017,
+      "values": {
+        "cobaltTonnes": 2648.8999999999996
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2018,
+      "values": {
+        "cobaltTonnes": 1585
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2019,
+      "values": {
+        "cobaltTonnes": 367
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2020,
+      "values": {
+        "cobaltTonnes": 287
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2021,
+      "values": {
+        "cobaltTonnes": 247
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2022,
+      "values": {
+        "cobaltTonnes": 252
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2023,
+      "values": {
+        "cobaltTonnes": 1507
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2024,
+      "values": {
+        "cobaltTonnes": 1410
+      }
+    },
+    {
+      "entity": "Zambia",
+      "code": "ZMB",
+      "year": 2025,
+      "values": {
+        "cobaltTonnes": 1319.2440000000001
+      }
+    }
+  ]
+}

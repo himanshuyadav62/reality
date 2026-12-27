@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-12-27T11:22:19.931Z",
+  "datasets": [
+    {
+      "id": "animals-slaughtered-for-meat",
+      "file": "animals-slaughtered-for-meat.json",
+      "category": "food",
+      "title": "Land Animals Slaughtered for Meat",
+      "recordCount": 960,
+      "entityCount": 15,
+      "yearRange": {
+        "min": 1961,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "b1e308be4e68af409cdaa1d53fe184dfe7e19542c7f1e60927edc974b604d3e0",
+      "fetchedAt": "2026-12-27T11:22:18.176Z"
+    },
+    {
+      "id": "child-labor-by-sector",
+      "file": "child-labor-by-sector.json",
+      "category": "fashion",
+      "title": "Distribution of Child Labor by Economic Sector",
+      "recordCount": 6,
+      "entityCount": 6,
+      "yearRange": {
+        "min": 2024,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "57c820155edae0ee1f53e45b9d7bc0f69e9a6ee8e5e84790797c4b1fcbc99332",
+      "fetchedAt": "2026-12-27T11:22:19.248Z"
+    },
+    {
+      "id": "child-labor-prevalence",
+      "file": "child-labor-prevalence.json",
+      "category": "fashion",
+      "title": "Share of Children Aged 5–17 in Child Labor",
+      "recordCount": 59,
+      "entityCount": 19,
+      "yearRange": {
+        "min": 2000,
+        "max": 2024
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "72c2f31ec84413fcaf49db44649856ad1857559fdc57dfc5c987ec4592b98af7",
+      "fetchedAt": "2026-12-27T11:22:19.088Z"
+    },
+    {
+      "id": "cobalt-production",
+      "file": "cobalt-production.json",
+      "category": "tech",
+      "title": "Global Mined Cobalt Production",
+      "recordCount": 713,
+      "entityCount": 23,
+      "yearRange": {
+        "min": 1995,
+        "max": 2025
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "d2ba194cb6ed369d9cd0af5409efc5482c9868c3b58308627b29a22e024cc432",
+      "fetchedAt": "2026-12-27T11:22:19.429Z"
+    },
+    {
+      "id": "ewaste-recycling-rate",
+      "file": "ewaste-recycling-rate.json",
+      "category": "tech",
+      "title": "Electronic Waste Recycling Rate",
+      "recordCount": 141,
+      "entityCount": 12,
+      "yearRange": {
+        "min": 2010,
+        "max": 2022
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "b6dc97831fb87e15e723b7fb45c9131dece963acf44ed6df702d4ebf546384be",
+      "fetchedAt": "2026-12-27T11:22:19.606Z"
+    },
+    {
+      "id": "food-emissions-supply-chain",
+      "file": "food-emissions-supply-chain.json",
+      "category": "food",
+      "title": "Food Greenhouse Gas Emissions Across the Supply Chain",
+      "recordCount": 43,
+      "entityCount": 43,
+      "yearRange": {
+        "min": 2018,
+        "max": 2018
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "0aca00135b08b3d262386ce3db0c91e6a1020b8f25c6d08e672f15abb3f4e8cd",
+      "fetchedAt": "2026-12-27T11:22:18.704Z"
+    },
+    {
+      "id": "global-plastics-production",
+      "file": "global-plastics-production.json",
+      "category": "plastics",
+      "title": "Global Annual Plastics Production (1950–2019)",
+      "recordCount": 69,
+      "entityCount": 1,
+      "yearRange": {
+        "min": 1950,
+        "max": 2019
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "49a0f95d6f2790189601574e05426b9ddeb5d57580d722aa85d4776c541e8060",
+      "fetchedAt": "2026-12-27T11:22:19.773Z"
+    },
+    {
+      "id": "hen-pain-by-system",
+      "file": "hen-pain-by-system.json",
+      "category": "food",
+      "title": "Hours of Pain Endured by an Average Laying Hen by Housing System",
+      "recordCount": 3,
+      "entityCount": 3,
+      "yearRange": {
+        "min": 2021,
+        "max": 2021
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "86ffd50784d288753bb21e3b7e80a9cf875c2c75f7139ca4d8d2c0daea14b786",
+      "fetchedAt": "2026-12-27T11:22:18.527Z"
+    },
+    {
+      "id": "laying-hens-housing",
+      "file": "laying-hens-housing.json",
+      "category": "food",
+      "title": "Laying Hens in Cages vs. Cage-Free Housing",
+      "recordCount": 142,
+      "entityCount": 16,
+      "yearRange": {
+        "min": 2010,
+        "max": 2025
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "6c8d90576350ca10bc56f247df86345ccad070c8b5a9b97a8e341bd7348aa5ff",
+      "fetchedAt": "2026-12-27T11:22:18.350Z"
+    },
+    {
+      "id": "plastic-use-by-sector",
+      "file": "plastic-use-by-sector.json",
+      "category": "fashion",
+      "title": "Global Plastic Use by Sector (Including Textiles & Packaging)",
+      "recordCount": 30,
+      "entityCount": 1,
+      "yearRange": {
+        "min": 1990,
+        "max": 2019
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "1c925f5393ee6a64023ae9cf1380e58ab053016424235d268c7e2e1c32f61f4f",
+      "fetchedAt": "2026-12-27T11:22:18.920Z"
+    },
+    {
+      "id": "plastic-waste-fate-share",
+      "file": "plastic-waste-fate-share.json",
+      "category": "plastics",
+      "title": "Share of Plastic Waste Recycled, Incinerated, Landfilled, and Mismanaged",
+      "recordCount": 200,
+      "entityCount": 10,
+      "yearRange": {
+        "min": 2000,
+        "max": 2019
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "0f831689ce019c08d6014cd26045650090c7b45688f8cbe93f7ef6f9687604a8",
+      "fetchedAt": "2026-12-27T11:22:19.930Z"
+    }
+  ]
+}

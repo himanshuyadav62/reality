@@ -1,0 +1,754 @@
+{
+  "id": "food-emissions-supply-chain",
+  "title": "Food Greenhouse Gas Emissions Across the Supply Chain",
+  "description": "Kilograms of CO2-equivalents per kilogram of food product broken down across land use change, farming, animal feed, processing, transport, retail, packaging, and losses.",
+  "category": "food",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/food-emissions-supply-chain",
+    "dataUrl": "https://ourworldindata.org/grapher/food-emissions-supply-chain.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/food-emissions-supply-chain.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Joseph Poore and Thomas Nemecek (2018).",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:18.704Z",
+    "sourceLastUpdated": "2018-01-01"
+  },
+  "yearRange": {
+    "min": 2018,
+    "max": 2018
+  },
+  "entities": [
+    "Apples",
+    "Bananas",
+    "Barley",
+    "Beef (beef herd)",
+    "Beef (dairy herd)",
+    "Beet Sugar",
+    "Berries & Grapes",
+    "Brassicas",
+    "Cane Sugar",
+    "Cassava",
+    "Cheese",
+    "Citrus Fruit",
+    "Coffee",
+    "Dark Chocolate",
+    "Eggs",
+    "Fish (farmed)",
+    "Groundnuts",
+    "Lamb & Mutton",
+    "Maize",
+    "Milk",
+    "Nuts",
+    "Oatmeal",
+    "Olive Oil",
+    "Onions & Leeks",
+    "Other Fruit",
+    "Other Pulses",
+    "Other Vegetables",
+    "Palm Oil",
+    "Peas",
+    "Pig Meat",
+    "Potatoes",
+    "Poultry Meat",
+    "Rapeseed Oil",
+    "Rice",
+    "Root Vegetables",
+    "Shrimps (farmed)",
+    "Soy milk",
+    "Soybean Oil",
+    "Sunflower Oil",
+    "Tofu",
+    "Tomatoes",
+    "Wheat & Rye",
+    "Wine"
+  ],
+  "series": [
+    {
+      "key": "landUseChange",
+      "label": "Land use change",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "farm",
+      "label": "Farm",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "animalFeed",
+      "label": "Animal feed",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "processing",
+      "label": "Processing",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "transport",
+      "label": "Transport",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "retail",
+      "label": "Retail",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "packaging",
+      "label": "Packaging",
+      "unit": "kg CO2eq/kg"
+    },
+    {
+      "key": "losses",
+      "label": "Losses",
+      "unit": "kg CO2eq/kg"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Apples",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.028951464,
+        "farm": 0.22581576,
+        "animalFeed": 0,
+        "processing": 0.003820138,
+        "transport": 0.095804475,
+        "retail": 0.016577622,
+        "packaging": 0.04452641,
+        "losses": 0.07080787
+      }
+    },
+    {
+      "entity": "Bananas",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.025533872,
+        "farm": 0.26961836,
+        "animalFeed": 0,
+        "processing": 0.06014592,
+        "transport": 0.29583037,
+        "retail": 0.020980708,
+        "packaging": 0.06567028,
+        "losses": 0.17518462
+      }
+    },
+    {
+      "entity": "Barley",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.00867555,
+        "farm": 0.17637672,
+        "animalFeed": 0,
+        "processing": 0.1277026,
+        "transport": 0.035351165,
+        "retail": 0.26358712,
+        "packaging": 0.4967864,
+        "losses": 0.07069195
+      }
+    },
+    {
+      "entity": "Beef (beef herd)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 23.237535,
+        "farm": 56.22806,
+        "animalFeed": 2.6809785,
+        "processing": 1.811083,
+        "transport": 0.4941246,
+        "retail": 0.23353784,
+        "packaging": 0.35208446,
+        "losses": 14.439998
+      }
+    },
+    {
+      "entity": "Beef (dairy herd)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 1.2660223,
+        "farm": 21.91553,
+        "animalFeed": 3.5036733,
+        "processing": 1.5476644,
+        "transport": 0.5924098,
+        "retail": 0.2540323,
+        "packaging": 0.3745491,
+        "losses": 3.8475146
+      }
+    },
+    {
+      "entity": "Beet Sugar",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.0000519,
+        "farm": 0.5357213,
+        "animalFeed": 0,
+        "processing": 0.24188545,
+        "transport": 0.6285439,
+        "retail": 0.039322365,
+        "packaging": 0.09028904,
+        "losses": 0.27626252
+      }
+    },
+    {
+      "entity": "Berries & Grapes",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.024600998,
+        "farm": 0.7178481,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.23639177,
+        "retail": 0.017056879,
+        "packaging": 0.21109232,
+        "losses": 0.3248951
+      }
+    },
+    {
+      "entity": "Brassicas",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.002242361,
+        "farm": 0.27774537,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.09464088,
+        "retail": 0.016843896,
+        "packaging": 0.04530306,
+        "losses": 0.07778087
+      }
+    },
+    {
+      "entity": "Cane Sugar",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 1.2630405,
+        "farm": 0.49126986,
+        "animalFeed": 0,
+        "processing": 0.037380975,
+        "transport": 0.7945103,
+        "retail": 0.036723007,
+        "packaging": 0.08427718,
+        "losses": 0.4917223
+      }
+    },
+    {
+      "entity": "Cassava",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.58943564,
+        "farm": 0.21999362,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.0935974,
+        "retail": 0.039322365,
+        "packaging": 0.04482198,
+        "losses": 0.32850394
+      }
+    },
+    {
+      "entity": "Cheese",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 4.4674764,
+        "farm": 13.095539,
+        "animalFeed": 2.3530576,
+        "processing": 0.7403863,
+        "transport": 0.13855666,
+        "retail": 0.33333775,
+        "packaging": 0.17209093,
+        "losses": 2.5771365
+      }
+    },
+    {
+      "entity": "Citrus Fruit",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.14595366,
+        "farm": 0.30673254,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.093855314,
+        "retail": 0.016685298,
+        "packaging": 0.044735126,
+        "losses": 0.07157008
+      }
+    },
+    {
+      "entity": "Coffee",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 3.8187985,
+        "farm": 10.75444,
+        "animalFeed": 0,
+        "processing": 0.61318517,
+        "transport": 0.13452813,
+        "retail": 0.052486792,
+        "packaging": 1.6874963,
+        "losses": 11.466971
+      }
+    },
+    {
+      "entity": "Dark Chocolate",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 25.814833,
+        "farm": 6.687002,
+        "animalFeed": 0,
+        "processing": 0.3337439,
+        "transport": 0.1108714,
+        "retail": 0.037652217,
+        "packaging": 0.7224336,
+        "losses": 12.940208
+      }
+    },
+    {
+      "entity": "Eggs",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.71038127,
+        "farm": 1.3196366,
+        "animalFeed": 2.2050123,
+        "processing": 0,
+        "transport": 0.08406393,
+        "retail": 0.03561594,
+        "packaging": 0.16143735,
+        "losses": 0.15332346
+      }
+    },
+    {
+      "entity": "Fish (farmed)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 1.1947172,
+        "farm": 8.056115,
+        "animalFeed": 1.8344203,
+        "processing": 0.04459863,
+        "transport": 0.24795863,
+        "retail": 0.08997562,
+        "packaging": 0.13753739,
+        "losses": 2.0271227
+      }
+    },
+    {
+      "entity": "Groundnuts",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.4851524,
+        "farm": 1.5759542,
+        "animalFeed": 0,
+        "processing": 0.41091752,
+        "transport": 0.13259722,
+        "retail": 0.046872605,
+        "packaging": 0.109439865,
+        "losses": 0.46907976
+      }
+    },
+    {
+      "entity": "Lamb & Mutton",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.648247,
+        "farm": 27.02575,
+        "animalFeed": 3.2831702,
+        "processing": 1.5395962,
+        "transport": 0.6788543,
+        "retail": 0.30081406,
+        "packaging": 0.34760362,
+        "losses": 5.8982344
+      }
+    },
+    {
+      "entity": "Maize",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.47516903,
+        "farm": 0.7172744,
+        "animalFeed": 0,
+        "processing": 0.07831917,
+        "transport": 0.090377115,
+        "retail": 0.039313,
+        "packaging": 0.09026754,
+        "losses": 0.21079122
+      }
+    },
+    {
+      "entity": "Milk",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.5122225,
+        "farm": 1.508862,
+        "animalFeed": 0.24381407,
+        "processing": 0.15418904,
+        "transport": 0.0932354,
+        "retail": 0.26514977,
+        "packaging": 0.100180455,
+        "losses": 0.2740663
+      }
+    },
+    {
+      "entity": "Nuts",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -3.257812,
+        "farm": 3.3744068,
+        "animalFeed": 0,
+        "processing": 0.051419526,
+        "transport": 0.10673449,
+        "retail": 0.04263857,
+        "packaging": 0.12374754,
+        "losses": -0.007999532
+      }
+    },
+    {
+      "entity": "Oatmeal",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.001931697,
+        "farm": 1.8723737,
+        "animalFeed": 0,
+        "processing": 0.057838235,
+        "transport": 0.09127615,
+        "retail": 0.039322365,
+        "packaging": 0.09028904,
+        "losses": 0.32741836
+      }
+    },
+    {
+      "entity": "Olive Oil",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.3236843,
+        "farm": 3.672172,
+        "animalFeed": 0,
+        "processing": 0.5671888,
+        "transport": 0.41411418,
+        "retail": 0.039322365,
+        "packaging": 0.7401167,
+        "losses": 0.31564602
+      }
+    },
+    {
+      "entity": "Onions & Leeks",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.004808972,
+        "farm": 0.211039,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.094781876,
+        "retail": 0.039249707,
+        "packaging": 0.044784978,
+        "losses": 0.102098525
+      }
+    },
+    {
+      "entity": "Other Fruit",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.1270353,
+        "farm": 0.37257898,
+        "animalFeed": 0,
+        "processing": 0.015557815,
+        "transport": 0.18316495,
+        "retail": 0.016432177,
+        "packaging": 0.041961204,
+        "losses": 0.2960216
+      }
+    },
+    {
+      "entity": "Other Pulses",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.033302445,
+        "farm": 1.0887148,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.09617697,
+        "retail": 0.039322365,
+        "packaging": 0.35322997,
+        "losses": 0.17563304
+      }
+    },
+    {
+      "entity": "Other Vegetables",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.001180576,
+        "farm": 0.17617308,
+        "animalFeed": 0,
+        "processing": 0.06040515,
+        "transport": 0.16554974,
+        "retail": 0.015135273,
+        "packaging": 0.041747507,
+        "losses": 0.071981326
+      }
+    },
+    {
+      "entity": "Palm Oil",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 2.7555852,
+        "farm": 1.875132,
+        "animalFeed": 0,
+        "processing": 1.1253257,
+        "transport": 0.18511687,
+        "retail": 0.038737673,
+        "packaging": 0.78810805,
+        "losses": 0.5487651
+      }
+    },
+    {
+      "entity": "Peas",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.000118777,
+        "farm": 0.71716,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.09506709,
+        "retail": 0.039322365,
+        "packaging": 0.04482198,
+        "losses": 0.078590736
+      }
+    },
+    {
+      "entity": "Pig Meat",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 2.2440686,
+        "farm": 2.4770977,
+        "animalFeed": 4.298476,
+        "processing": 0.41584185,
+        "transport": 0.50126386,
+        "retail": 0.27809602,
+        "packaging": 0.43228632,
+        "losses": 1.6585511
+      }
+    },
+    {
+      "entity": "Potatoes",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.001315101,
+        "farm": 0.19308342,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.09386716,
+        "retail": 0.039243545,
+        "packaging": 0.044549376,
+        "losses": 0.09070571
+      }
+    },
+    {
+      "entity": "Poultry Meat",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 3.5084288,
+        "farm": 0.9278218,
+        "animalFeed": 2.452357,
+        "processing": 0.6073727,
+        "transport": 0.3810783,
+        "retail": 0.24397661,
+        "packaging": 0.29270238,
+        "losses": 1.452086
+      }
+    },
+    {
+      "entity": "Rapeseed Oil",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.19557476,
+        "farm": 2.15663,
+        "animalFeed": 0,
+        "processing": 0.17787531,
+        "transport": 0.17514718,
+        "retail": 0.042540886,
+        "packaging": 0.7766378,
+        "losses": 0.24326657
+      }
+    },
+    {
+      "entity": "Rice",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.02187964,
+        "farm": 3.5539536,
+        "animalFeed": 0,
+        "processing": 0.065220036,
+        "transport": 0.09561911,
+        "retail": 0.06336215,
+        "packaging": 0.0838539,
+        "losses": 0.61151665
+      }
+    },
+    {
+      "entity": "Root Vegetables",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.013389332,
+        "farm": 0.15399402,
+        "animalFeed": 0,
+        "processing": 0,
+        "transport": 0.11376966,
+        "retail": 0.038855214,
+        "packaging": 0.04466214,
+        "losses": 0.06160968
+      }
+    },
+    {
+      "entity": "Shrimps (farmed)",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.33056307,
+        "farm": 13.453979,
+        "animalFeed": 4.0299387,
+        "processing": 0,
+        "transport": 0.33085158,
+        "retail": 0.3523611,
+        "packaging": 0.5361473,
+        "losses": 7.832022
+      }
+    },
+    {
+      "entity": "Soy milk",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.17997183,
+        "farm": 0.09276804,
+        "animalFeed": 0,
+        "processing": 0.1625091,
+        "transport": 0.10983519,
+        "retail": 0.27017248,
+        "packaging": 0.09839521,
+        "losses": 0.06152727
+      }
+    },
+    {
+      "entity": "Soybean Oil",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 2.8661838,
+        "farm": 1.406294,
+        "animalFeed": 0,
+        "processing": 0.2877758,
+        "transport": 0.2769503,
+        "retail": 0.039402757,
+        "packaging": 0.78606844,
+        "losses": 0.6617964
+      }
+    },
+    {
+      "entity": "Sunflower Oil",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.12242101,
+        "farm": 1.976378,
+        "animalFeed": 0,
+        "processing": 0.21071443,
+        "transport": 0.18454225,
+        "retail": 0.039322365,
+        "packaging": 0.7844647,
+        "losses": 0.2816357
+      }
+    },
+    {
+      "entity": "Tofu",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.9582296,
+        "farm": 0.49470147,
+        "animalFeed": 0,
+        "processing": 0.7938845,
+        "transport": 0.17692529,
+        "retail": 0.27017248,
+        "packaging": 0.17736058,
+        "losses": 0.29047042
+      }
+    },
+    {
+      "entity": "Tomatoes",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.37298727,
+        "farm": 0.7054468,
+        "animalFeed": 0,
+        "processing": 0.012381556,
+        "transport": 0.17711078,
+        "retail": 0.01669153,
+        "packaging": 0.14567137,
+        "losses": 0.6584174
+      }
+    },
+    {
+      "entity": "Wheat & Rye",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": 0.09713003,
+        "farm": 0.82030016,
+        "animalFeed": 0,
+        "processing": 0.21012877,
+        "transport": 0.12544097,
+        "retail": 0.05604907,
+        "packaging": 0.086838976,
+        "losses": 0.1779351
+      }
+    },
+    {
+      "entity": "Wine",
+      "code": null,
+      "year": 2018,
+      "values": {
+        "landUseChange": -0.061264314,
+        "farm": 0.6260269,
+        "animalFeed": 0,
+        "processing": 0.13862641,
+        "transport": 0.093284145,
+        "retail": 0.039322365,
+        "packaging": 0.7492315,
+        "losses": 0.20353575
+      }
+    }
+  ]
+}

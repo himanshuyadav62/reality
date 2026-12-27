@@ -1,0 +1,447 @@
+{
+  "id": "plastic-use-by-sector",
+  "title": "Global Plastic Use by Sector (Including Textiles & Packaging)",
+  "description": "Annual global plastic usage in tonnes across industrial sectors, highlighting synthetic textile fibers (fast fashion), packaging, and electronics.",
+  "category": "fashion",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/plastic-production-by-sector",
+    "dataUrl": "https://ourworldindata.org/grapher/plastic-production-by-sector.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/plastic-production-by-sector.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "OECD (2022)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:22:18.920Z",
+    "sourceLastUpdated": "2023-09-21"
+  },
+  "yearRange": {
+    "min": 1990,
+    "max": 2019
+  },
+  "entities": [
+    "World"
+  ],
+  "series": [
+    {
+      "key": "textiles",
+      "label": "Textile sector (synthetic fibers)",
+      "unit": "tonnes"
+    },
+    {
+      "key": "packaging",
+      "label": "Packaging",
+      "unit": "tonnes"
+    },
+    {
+      "key": "electronics",
+      "label": "Electronics",
+      "unit": "tonnes"
+    },
+    {
+      "key": "consumerProducts",
+      "label": "Consumer & institutional products",
+      "unit": "tonnes"
+    },
+    {
+      "key": "construction",
+      "label": "Building & construction",
+      "unit": "tonnes"
+    },
+    {
+      "key": "transportation",
+      "label": "Transportation",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "textiles": 11637000,
+        "packaging": 39820000,
+        "electronics": 5251000,
+        "consumerProducts": 13770000,
+        "construction": 21872000,
+        "transportation": 16924000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "textiles": 12129000,
+        "packaging": 41350000,
+        "electronics": 5444000,
+        "consumerProducts": 14277000,
+        "construction": 22684000,
+        "transportation": 17601000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "textiles": 12959000,
+        "packaging": 44021000,
+        "electronics": 5787000,
+        "consumerProducts": 15177000,
+        "construction": 24119000,
+        "transportation": 18766000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "textiles": 13560000,
+        "packaging": 45901000,
+        "electronics": 6024000,
+        "consumerProducts": 15801000,
+        "construction": 25116000,
+        "transportation": 19597000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "textiles": 14951000,
+        "packaging": 50433000,
+        "electronics": 6608000,
+        "consumerProducts": 17336000,
+        "construction": 27558000,
+        "transportation": 21564000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "textiles": 15596000,
+        "packaging": 52424000,
+        "electronics": 6858000,
+        "consumerProducts": 17993000,
+        "construction": 28606000,
+        "transportation": 22447000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "textiles": 16799000,
+        "packaging": 56273000,
+        "electronics": 7349000,
+        "consumerProducts": 19286000,
+        "construction": 30661000,
+        "transportation": 24129000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "textiles": 18125000,
+        "packaging": 60512000,
+        "electronics": 7890000,
+        "consumerProducts": 20708000,
+        "construction": 32922000,
+        "transportation": 25982000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "textiles": 19034000,
+        "packaging": 63337000,
+        "electronics": 8245000,
+        "consumerProducts": 21642000,
+        "construction": 34405000,
+        "transportation": 27231000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "textiles": 20558000,
+        "packaging": 68182000,
+        "electronics": 8861000,
+        "consumerProducts": 23263000,
+        "construction": 36978000,
+        "transportation": 29353000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "textiles": 21731000,
+        "packaging": 71837000,
+        "electronics": 9321000,
+        "consumerProducts": 24474000,
+        "construction": 38897000,
+        "transportation": 30967000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "textiles": 22355000,
+        "packaging": 73664000,
+        "electronics": 9542000,
+        "consumerProducts": 25060000,
+        "construction": 39820000,
+        "transportation": 31795000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "textiles": 23887000,
+        "packaging": 78464000,
+        "electronics": 10147000,
+        "consumerProducts": 26654000,
+        "construction": 42341000,
+        "transportation": 33908000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "textiles": 24985000,
+        "packaging": 81814000,
+        "electronics": 10562000,
+        "consumerProducts": 27751000,
+        "construction": 44072000,
+        "transportation": 35399000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "textiles": 26686000,
+        "packaging": 87116000,
+        "electronics": 11228000,
+        "consumerProducts": 29506000,
+        "construction": 46843000,
+        "transportation": 37737000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "textiles": 27556000,
+        "packaging": 89684000,
+        "electronics": 11540000,
+        "consumerProducts": 30332000,
+        "construction": 48135000,
+        "transportation": 38894000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "textiles": 29417000,
+        "packaging": 95452000,
+        "electronics": 12262000,
+        "consumerProducts": 32236000,
+        "construction": 51134000,
+        "transportation": 41443000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "textiles": 31191000,
+        "packaging": 100909000,
+        "electronics": 12941000,
+        "consumerProducts": 34029000,
+        "construction": 53952000,
+        "transportation": 43860000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "textiles": 29842000,
+        "packaging": 96262000,
+        "electronics": 12324000,
+        "consumerProducts": 32415000,
+        "construction": 51366000,
+        "transportation": 41886000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "textiles": 30729000,
+        "packaging": 98835000,
+        "electronics": 12633000,
+        "consumerProducts": 33233002,
+        "construction": 52633000,
+        "transportation": 43050000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "textiles": 33580000,
+        "packaging": 107333000,
+        "electronics": 13699000,
+        "consumerProducts": 36041000,
+        "construction": 57087000,
+        "transportation": 46863000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "textiles": 35171000,
+        "packaging": 111730000,
+        "electronics": 14240000,
+        "consumerProducts": 37465000,
+        "construction": 59350000,
+        "transportation": 48897000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "textiles": 36743000,
+        "packaging": 116018000,
+        "electronics": 14766000,
+        "consumerProducts": 38849000,
+        "construction": 61545000,
+        "transportation": 50890000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "textiles": 38564000,
+        "packaging": 121045000,
+        "electronics": 15383000,
+        "consumerProducts": 40476000,
+        "construction": 64123000,
+        "transportation": 53214000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "textiles": 39503000,
+        "packaging": 123263000,
+        "electronics": 15643000,
+        "consumerProducts": 41161000,
+        "construction": 65204004,
+        "transportation": 54310000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "textiles": 40518000,
+        "packaging": 128013000,
+        "electronics": 15942000,
+        "consumerProducts": 42235000,
+        "construction": 66882004,
+        "transportation": 55330000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "textiles": 41251000,
+        "packaging": 130901990,
+        "electronics": 15903000,
+        "consumerProducts": 42938000,
+        "construction": 68234000,
+        "transportation": 56049000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "textiles": 42036000,
+        "packaging": 134632000,
+        "electronics": 16264000,
+        "consumerProducts": 44026000,
+        "construction": 71105000,
+        "transportation": 57734000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "textiles": 42869000,
+        "packaging": 138448000,
+        "electronics": 16815000,
+        "consumerProducts": 45307000,
+        "construction": 74301000,
+        "transportation": 60075000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "textiles": 43875000,
+        "packaging": 142598990,
+        "electronics": 17305000,
+        "consumerProducts": 46662000,
+        "construction": 76893000,
+        "transportation": 62165000
+      }
+    }
+  ]
+}
