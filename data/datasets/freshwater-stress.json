@@ -1,0 +1,2090 @@
+{
+  "id": "freshwater-stress",
+  "title": "Freshwater Withdrawals as a Share of Internal Renewable Resources",
+  "description": "National water stress (%) across major cotton-, textile-, and agriculture-producing countries; values over 75% indicate high stress and over 100% indicate critical aquifer depletion.",
+  "category": "fashion",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/freshwater-withdrawals-as-a-share-of-internal-resources",
+    "dataUrl": "https://ourworldindata.org/grapher/freshwater-withdrawals-as-a-share-of-internal-resources.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/freshwater-withdrawals-as-a-share-of-internal-resources.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Food and Agriculture Organization of the United Nations",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:11.228Z",
+    "sourceLastUpdated": "2026-07-31"
+  },
+  "yearRange": {
+    "min": 2000,
+    "max": 2023
+  },
+  "entities": [
+    "Australia",
+    "Bangladesh",
+    "Brazil",
+    "China",
+    "Egypt",
+    "India",
+    "Pakistan",
+    "Turkey",
+    "United States",
+    "Uzbekistan",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "waterStressPct",
+      "label": "Freshwater stress",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 8.71
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 8.66
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 8.38
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 8.1
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 7.81
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 7.53
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 7.06
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 6.59
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 6.11
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 5.64
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 5.3
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 5.31
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 6.38
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 7.7
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 7.42
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 3.71
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 4.27
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 4.85
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 4.96
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 4.25
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 3.37
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 4.45
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 4.67
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 4.22
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Bangladesh",
+      "code": "BGD",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 5.72
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 2.65
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 2.67
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 2.68
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 2.7
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 2.71
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 2.73
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 2.74
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 2.94
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 3.14
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 3.34
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 3.54
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 3.42
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 3.3
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 2.97
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 3.07
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 3.02
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 3.14
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 3.11
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 1.46
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 1.48
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 1.48
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 1.48
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 1.5
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 1.43
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 40.43
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 40.31
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 40
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 38.74
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 40.39
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 40.98
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 42.16
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 42.31
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 42.95
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 43.34
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 43.74
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 44.28
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 44.45
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 44.8
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 44.09
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 44.1
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 43.6
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 43.54
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 43.3
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 43.21
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 41.52
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 42.23
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 42.52
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 41.59
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 103.88
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 104.42
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 104.95
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 105.49
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 107.04
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 107.44
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 108.35
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 110.21
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 115.94
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 116.85
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 115.75
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 112.57
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 114.75
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 115.12
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 113.3
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 113.66
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 113.66
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "Egypt",
+      "code": "EGY",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 112.93
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 62.68
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 64.23
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 65.78
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 67.32
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 64.21
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 64.59
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 64.97
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 65.35
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 65.73
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 66.11
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 66.49
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 66.43
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 66.37
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 66.31
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 66.24
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 66.18
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 66.12
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 66.06
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 65.99
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 65.93
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 65.87
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 65.87
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 65.87
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 65.87
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 105.86
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 106.64
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 98.29
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 110.8
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 115.9
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 102.87
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 116.87
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 115.23
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 112.57
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 112.32
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 113.66
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 110.1
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 115.26
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 112.57
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 119.54
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 120.8
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 122.55
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 122.67
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 118.24
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 108.65
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 116.31
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 112.97
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 109.99
+      }
+    },
+    {
+      "entity": "Pakistan",
+      "code": "PAK",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 98.12
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 31.2
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 30.41
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 29.62
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 28.83
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 29.37
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 29.9
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 30.44
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 30.8
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 31.17
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 33.52
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 34.88
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 36.2
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 37.52
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 38.06
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 38.6
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 39.89
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 44.28
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 43.67
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 45.38
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 46.3
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 46.13
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 43.38
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 47.89
+      }
+    },
+    {
+      "entity": "Turkey",
+      "code": "TUR",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 47.89
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 30.01
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 30.08
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 30.14
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 30.2
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 30.27
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 30.33
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 29.57
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 28.81
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 28.06
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 27.3
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 26.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 26.14
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 25.74
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 25.34
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 24.94
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 24.54
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 153.08
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 154.12
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 150.83
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 147.55
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 167.64
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 140.98
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 168.1
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 152.01
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 125.2
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 144.03
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 163.95
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 139.81
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 161.16
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 154.79
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 148.53
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 158.13
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 156.45
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 168.92
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 160.38
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 151.84
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 143.39
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 121.88
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 123.03
+      }
+    },
+    {
+      "entity": "Uzbekistan",
+      "code": "UZB",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 123.03
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "waterStressPct": 17.47
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "waterStressPct": 17.64
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "waterStressPct": 17.76
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "waterStressPct": 17.91
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "waterStressPct": 17.92
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "waterStressPct": 17.92
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "waterStressPct": 18.43
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "waterStressPct": 18.54
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "waterStressPct": 18.14
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "waterStressPct": 18.07
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "waterStressPct": 18.12
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "waterStressPct": 17.98
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "waterStressPct": 18.03
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "waterStressPct": 17.92
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "waterStressPct": 17.97
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "waterStressPct": 17.83
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "waterStressPct": 17.91
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "waterStressPct": 17.99
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "waterStressPct": 17.96
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "waterStressPct": 18.01
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "waterStressPct": 17.81
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "waterStressPct": 17.79
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "waterStressPct": 17.77
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "waterStressPct": 17.59
+      }
+    }
+  ]
+}

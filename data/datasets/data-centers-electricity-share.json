@@ -1,0 +1,361 @@
+{
+  "id": "data-centers-electricity-share",
+  "title": "Share of Total Electricity Demand Coming from Data Centers",
+  "description": "Percentage of total regional and national electricity consumption used by cloud and AI data centers.",
+  "category": "tech",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand",
+    "dataUrl": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/data-centers-share-electricity-demand.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "International Energy Agency (2025, 2026); Ember (2026)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:10.401Z",
+    "sourceLastUpdated": "2026-06-30"
+  },
+  "yearRange": {
+    "min": 2020,
+    "max": 2025
+  },
+  "entities": [
+    "Africa (IEA)",
+    "Asia Pacific (IEA)",
+    "Central and South America (IEA)",
+    "China",
+    "Europe (IEA)",
+    "Middle East (IEA)",
+    "North America (IEA)",
+    "United States",
+    "World",
+    "World excl. United States and China"
+  ],
+  "series": [
+    {
+      "key": "dataCenterSharePct",
+      "label": "Data center share of electricity demand",
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Africa (IEA)",
+      "code": "IEA_AFR",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 0.12848516
+      }
+    },
+    {
+      "entity": "Africa (IEA)",
+      "code": "IEA_AFR",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 0.13967681
+      }
+    },
+    {
+      "entity": "Africa (IEA)",
+      "code": "IEA_AFR",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 0.14496955
+      }
+    },
+    {
+      "entity": "Africa (IEA)",
+      "code": "IEA_AFR",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 0.24995314
+      }
+    },
+    {
+      "entity": "Asia Pacific (IEA)",
+      "code": "IEA_ASP",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 0.7189056
+      }
+    },
+    {
+      "entity": "Asia Pacific (IEA)",
+      "code": "IEA_ASP",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 0.8408042
+      }
+    },
+    {
+      "entity": "Asia Pacific (IEA)",
+      "code": "IEA_ASP",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 0.9321836
+      }
+    },
+    {
+      "entity": "Asia Pacific (IEA)",
+      "code": "IEA_ASP",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 1.0674341
+      }
+    },
+    {
+      "entity": "Central and South America (IEA)",
+      "code": "IEA_CSA",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 0.11703755
+      }
+    },
+    {
+      "entity": "Central and South America (IEA)",
+      "code": "IEA_CSA",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 0.08527997
+      }
+    },
+    {
+      "entity": "Central and South America (IEA)",
+      "code": "IEA_CSA",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 0.096574366
+      }
+    },
+    {
+      "entity": "Central and South America (IEA)",
+      "code": "IEA_CSA",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 0.11527643
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 0.7987601
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 0.8898899
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 1.0129217
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 1.1075455
+      }
+    },
+    {
+      "entity": "Europe (IEA)",
+      "code": "IEA_EUR",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 1.4439007
+      }
+    },
+    {
+      "entity": "Europe (IEA)",
+      "code": "IEA_EUR",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 1.7518435
+      }
+    },
+    {
+      "entity": "Europe (IEA)",
+      "code": "IEA_EUR",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 1.7685213
+      }
+    },
+    {
+      "entity": "Europe (IEA)",
+      "code": "IEA_EUR",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 1.8701056
+      }
+    },
+    {
+      "entity": "Middle East (IEA)",
+      "code": "IEA_MEA",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 0.0893597
+      }
+    },
+    {
+      "entity": "Middle East (IEA)",
+      "code": "IEA_MEA",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 0.09203735
+      }
+    },
+    {
+      "entity": "Middle East (IEA)",
+      "code": "IEA_MEA",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 0.101547584
+      }
+    },
+    {
+      "entity": "Middle East (IEA)",
+      "code": "IEA_MEA",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 0.28470466
+      }
+    },
+    {
+      "entity": "North America (IEA)",
+      "code": "IEA_NAM",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 2.2317514
+      }
+    },
+    {
+      "entity": "North America (IEA)",
+      "code": "IEA_NAM",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 3.0169368
+      }
+    },
+    {
+      "entity": "North America (IEA)",
+      "code": "IEA_NAM",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 3.4732153
+      }
+    },
+    {
+      "entity": "North America (IEA)",
+      "code": "IEA_NAM",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 4.1349845
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 2.6402705
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 3.6041856
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 4.1545305
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 4.9384785
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 1.0066096
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 1.2135375
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 1.3449625
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 1.5264845
+      }
+    },
+    {
+      "entity": "World excl. United States and China",
+      "code": null,
+      "year": 2020,
+      "values": {
+        "dataCenterSharePct": 0.66573197
+      }
+    },
+    {
+      "entity": "World excl. United States and China",
+      "code": null,
+      "year": 2023,
+      "values": {
+        "dataCenterSharePct": 0.7647388
+      }
+    },
+    {
+      "entity": "World excl. United States and China",
+      "code": null,
+      "year": 2024,
+      "values": {
+        "dataCenterSharePct": 0.7960854
+      }
+    },
+    {
+      "entity": "World excl. United States and China",
+      "code": null,
+      "year": 2025,
+      "values": {
+        "dataCenterSharePct": 0.8636905
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "leather-and-cattle-fashion",
+  "title": "Leather Goods & Cattle-Driven Fashion",
+  "everydayObject": "A leather jacket, pair of dress shoes, handbag, or car seat",
+  "category": "fashion",
+  "tags": ["leather", "deforestation", "animal-welfare", "tanneries"],
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "contentWarning": {
+    "required": true,
+    "severity": "moderate",
+    "label": "Covers mass cattle slaughter, rainforest clearing, and hazardous chemical tannery exposure.",
+    "blurMediaByDefault": true
+  },
+  "surface": {
+    "headline": "Timeless, natural, luxury craftsmanship",
+    "summary": "Fashion houses market leather as a durable, biodegradable heritage material—and casually dismiss it as a harmless leftover 'byproduct' of the meat industry.",
+    "commonPerceptions": [
+      "Leather has no extra impact because hides are merely waste from beef production.",
+      "Because leather comes from animal skin, it biodegrades cleanly like raw nature.",
+      "Luxury leather tags guarantee traceable, deforestation-free cattle ranches."
+    ]
+  },
+  "reality": {
+    "headline": "A high-value subsidy to the #1 driver of tropical deforestation, processed with toxic heavy metals",
+    "summary": "Hides are one of the most lucrative co-products of industrial cattle ranching—an industry that slaughtered over 304 million cattle in 2024 and drove more tropical deforestation than every other agricultural commodity combined—before chemical chrome tanning turns skins into persistent industrial waste.",
+    "keyFacts": [
+      {
+        "statement": "304.7 million cattle were slaughtered globally in 2024 alone, supplying both global beef and leather hide markets.",
+        "citationId": "owid-fao-slaughter"
+      },
+      {
+        "statement": "Cattle ranching (beef & hides) drove 52.1 million hectares of cumulative global deforestation from 2001 to 2023—1.91 million hectares in 2023 alone, more than palm oil, soy, and cocoa combined.",
+        "citationId": "owid-deforestation"
+      },
+      {
+        "statement": "Most commercial leather is chemically stabilized using chromium salts and synthetic finishes that prevent natural biodegradation and expose tannery workers and surrounding waterways in low-wage hubs to toxic effluent.",
+        "citationId": "fashion-transparency-index"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "id": "cattle-deforestation-cumulative",
+      "label": "Cattle-driven deforestation (2001–2023)",
+      "value": "52.1M",
+      "unit": "hectares lost",
+      "context": "Far larger than forestry (15.9M ha), palm oil (10.8M ha), or soy (6.5M ha) over the same period.",
+      "citationId": "owid-deforestation",
+      "datasetId": "deforestation-by-commodity"
+    },
+    {
+      "id": "cattle-slaughtered-2024",
+      "label": "Cattle slaughtered globally (2024)",
+      "value": "304.7M",
+      "unit": "cattle / year",
+      "context": "Hide sales bolster slaughterhouse profitability and help subsidize industrial cattle expansion.",
+      "citationId": "owid-fao-slaughter",
+      "datasetId": "animals-slaughtered-for-meat"
+    },
+    {
+      "id": "cattle-deforestation-2023",
+      "label": "Cattle forest loss in 2023 alone",
+      "value": "1.91M",
+      "unit": "hectares / year",
+      "context": "Beef and cattle co-products remained the single largest agricultural driver of global forest loss in 2023.",
+      "citationId": "owid-deforestation",
+      "datasetId": "deforestation-by-commodity"
+    }
+  ],
+  "supplyChain": [
+    {
+      "order": 1,
+      "stage": "Deforestation-Linked Ranching & Feedlots",
+      "locationHint": "Amazon/Cerrado (Brazil) & industrial feedlots globally",
+      "whatHappens": "Forests are cleared for pasture or cattle are finished in dense feedlots before slaughter.",
+      "hiddenCost": "Drives massive biodiversity loss, methane emissions, and land-grabbing while indirect cattle laundering obscures ranch origin.",
+      "citationId": "owid-deforestation"
+    },
+    {
+      "order": 2,
+      "stage": "Salting & Chromium Tanning",
+      "locationHint": "Major leather tanning hubs in South Asia, East Asia, Latin America & Europe",
+      "whatHappens": "Raw hides are stripped of hair with lime/sulfides and tanned with chromium salts, dyes, and polyurethane coatings to prevent rotting.",
+      "hiddenCost": "Hexavalent chromium exposure threatens tannery workers' health and contaminates local rivers where effluent treatment is weak.",
+      "citationId": "fashion-transparency-index"
+    },
+    {
+      "order": 3,
+      "stage": "Luxury Branding & High-Margin Retail",
+      "locationHint": "Global footwear, apparel & automotive brands",
+      "whatHappens": "Finished leather is stitched into high-markup accessories stamped with country-of-assembly labels.",
+      "hiddenCost": "Country-of-assembly labels mask where cattle were raised and where hides were chemically tanned.",
+      "citationId": "fashion-transparency-index"
+    }
+  ],
+  "charts": [
+    {
+      "datasetId": "deforestation-by-commodity",
+      "title": "Cattle vs. All Other Commodities in Global Deforestation (2001–2023)",
+      "subtitle": "Annual forest loss in hectares highlights how cattle dominates global commodity-driven deforestation.",
+      "recommendedChart": "area",
+      "defaultEntities": ["World", "Brazil", "South America"],
+      "seriesKeys": ["beef", "forestry", "palmOil", "soy", "cocoaAndCoffee"]
+    },
+    {
+      "datasetId": "animals-slaughtered-for-meat",
+      "title": "Global Cattle Slaughter Over Time (1961–2024)",
+      "subtitle": "Annual cattle slaughter counts worldwide and across leading beef/hide exporters.",
+      "recommendedChart": "line",
+      "defaultEntities": ["World", "China", "Brazil", "United States", "European Union (27)"],
+      "seriesKeys": ["cattle"]
+    }
+  ],
+  "alternatives": [
+    {
+      "title": "Buy secondhand or choose durable non-animal alternatives (cork, canvas, recycled textiles)",
+      "description": "Reusing existing durable goods or choosing plant/recycled materials avoids subsidizing cattle expansion—while steering clear of cheap disposable PVC pleather.",
+      "impactLevel": "individual"
+    },
+    {
+      "title": "Require full ranch-to-retail traceability for leather imports",
+      "description": "Support deforestation-free import laws that track hides all the way back to birth ranches (blocking indirect cattle laundering) and enforce strict tannery chemical standards.",
+      "impactLevel": "systemic",
+      "learnMoreUrl": "https://www.fashionrevolution.org/fashion-transparency-index/"
+    }
+  ],
+  "citations": [
+    {
+      "id": "owid-deforestation",
+      "title": "Drivers of deforestation by commodity (2001–2023)",
+      "publisher": "Singh & Persson (2026) via Our World in Data",
+      "year": 2026,
+      "url": "https://ourworldindata.org/grapher/drivers-deforestation-commodity",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "owid-fao-slaughter",
+      "title": "Land animals slaughtered for meat (1961–2024)",
+      "publisher": "Food and Agriculture Organization of the United Nations (FAO) via Our World in Data",
+      "year": 2025,
+      "url": "https://ourworldindata.org/grapher/animals-slaughtered-for-meat",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": "fashion-transparency-index",
+      "title": "Fashion Transparency Index – Traceability & Materials",
+      "publisher": "Fashion Revolution & Wikirate",
+      "year": 2023,
+      "url": "https://www.fashionrevolution.org/fashion-transparency-index/",
+      "license": "CC-BY-4.0",
+      "accessedAt": "2026-12-27"
+    }
+  ]
+}

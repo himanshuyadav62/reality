@@ -1,0 +1,4853 @@
+{
+  "id": "electricity-generation-mix",
+  "title": "Electricity Generation by Source (Fossil Fuels, Renewables, Nuclear)",
+  "description": "Annual electricity generation in terawatt-hours (TWh) across fossil fuels, renewables, and nuclear power worldwide and in major economies.",
+  "category": "tech",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/elec-fossil-nuclear-renewables",
+    "dataUrl": "https://ourworldindata.org/grapher/elec-fossil-nuclear-renewables.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/elec-fossil-nuclear-renewables.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Ember (2026) and other sources",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:10.558Z",
+    "sourceLastUpdated": "2026-06-30"
+  },
+  "yearRange": {
+    "min": 1985,
+    "max": 2025
+  },
+  "entities": [
+    "Africa",
+    "Asia",
+    "Brazil",
+    "China",
+    "Europe",
+    "European Union (27)",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States",
+    "World"
+  ],
+  "series": [
+    {
+      "key": "fossilTwh",
+      "label": "Fossil fuels",
+      "unit": "TWh"
+    },
+    {
+      "key": "renewablesTwh",
+      "label": "Renewables",
+      "unit": "TWh"
+    },
+    {
+      "key": "nuclearTwh",
+      "label": "Nuclear",
+      "unit": "TWh"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 201.73642,
+        "renewablesTwh": 49.718685,
+        "nuclearTwh": 5.315
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 207.61139,
+        "renewablesTwh": 51.804375,
+        "nuclearTwh": 8.803
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 222.49507,
+        "renewablesTwh": 49.714462,
+        "nuclearTwh": 6.167
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 229.0711,
+        "renewablesTwh": 54.219456,
+        "nuclearTwh": 10.493
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 237.48752,
+        "renewablesTwh": 56.893215,
+        "nuclearTwh": 11.099
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 250.26537,
+        "renewablesTwh": 58.055656,
+        "nuclearTwh": 8.449
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 252.4209,
+        "renewablesTwh": 61.46849,
+        "nuclearTwh": 9.144
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 258.5347,
+        "renewablesTwh": 58.70854,
+        "nuclearTwh": 9.288
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 272.8413,
+        "renewablesTwh": 57.62821,
+        "nuclearTwh": 7.255
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 281.67325,
+        "renewablesTwh": 58.44245,
+        "nuclearTwh": 9.697
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 289.33264,
+        "renewablesTwh": 60.780277,
+        "nuclearTwh": 11.301
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 304.57275,
+        "renewablesTwh": 63.568054,
+        "nuclearTwh": 11.775
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 320.3884,
+        "renewablesTwh": 65.230736,
+        "nuclearTwh": 12.647
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 322.0537,
+        "renewablesTwh": 68.381035,
+        "nuclearTwh": 13.601
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 330.7539,
+        "renewablesTwh": 72.40718,
+        "nuclearTwh": 12.837
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 350.57,
+        "renewablesTwh": 77.49,
+        "nuclearTwh": 13.01
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 365.43,
+        "renewablesTwh": 83.3,
+        "nuclearTwh": 10.72
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 387.68,
+        "renewablesTwh": 88.03,
+        "nuclearTwh": 11.99
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 410.61,
+        "renewablesTwh": 85.88,
+        "nuclearTwh": 12.66
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 435.76,
+        "renewablesTwh": 91.01,
+        "nuclearTwh": 13.37
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 455.51,
+        "renewablesTwh": 93.95,
+        "nuclearTwh": 11.29
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 478.79,
+        "renewablesTwh": 97.979996,
+        "nuclearTwh": 10.03
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 498.41,
+        "renewablesTwh": 100.5,
+        "nuclearTwh": 11.32
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 506.19,
+        "renewablesTwh": 102.5,
+        "nuclearTwh": 13
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 505.17,
+        "renewablesTwh": 106.6,
+        "nuclearTwh": 12.81
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 542.62,
+        "renewablesTwh": 116.26,
+        "nuclearTwh": 13.53
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 556.5,
+        "renewablesTwh": 119.28,
+        "nuclearTwh": 12.9
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 590.07,
+        "renewablesTwh": 122.41,
+        "nuclearTwh": 12.97
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 599.36,
+        "renewablesTwh": 127.44,
+        "nuclearTwh": 14.11
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 616.91,
+        "renewablesTwh": 137.36,
+        "nuclearTwh": 13.79
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 635.69,
+        "renewablesTwh": 142.1,
+        "nuclearTwh": 12.24
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 646.03,
+        "renewablesTwh": 144.74,
+        "nuclearTwh": 15.03
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 656.64,
+        "renewablesTwh": 154.79,
+        "nuclearTwh": 14.19
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 676.13,
+        "renewablesTwh": 168.04,
+        "nuclearTwh": 11.58
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 682.48,
+        "renewablesTwh": 180.23,
+        "nuclearTwh": 13.25
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 659.13,
+        "renewablesTwh": 192.06,
+        "nuclearTwh": 9.9
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 686.71,
+        "renewablesTwh": 206.7,
+        "nuclearTwh": 12.35
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 692.02,
+        "renewablesTwh": 221.05,
+        "nuclearTwh": 10.1
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 694.63,
+        "renewablesTwh": 228.16,
+        "nuclearTwh": 8.1
+      }
+    },
+    {
+      "entity": "Africa",
+      "code": "OWID_AFR",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 716.07,
+        "renewablesTwh": 237.9,
+        "nuclearTwh": 7.8
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 1465.0919,
+        "renewablesTwh": 361.88193,
+        "nuclearTwh": 215.2147
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 1562.1438,
+        "renewablesTwh": 365.3594,
+        "nuclearTwh": 228.92137
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 1687.3317,
+        "renewablesTwh": 378.16095,
+        "nuclearTwh": 271.00443
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 1814.2102,
+        "renewablesTwh": 433.11395,
+        "nuclearTwh": 255.73271
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 1967.0249,
+        "renewablesTwh": 444.32462,
+        "nuclearTwh": 266.97534
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 2123.2864,
+        "renewablesTwh": 463.0591,
+        "nuclearTwh": 287.1385
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 2246.2036,
+        "renewablesTwh": 468.43655,
+        "nuclearTwh": 306.66714
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 2405.133,
+        "renewablesTwh": 472.0652,
+        "nuclearTwh": 314.83002
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 2470.9443,
+        "renewablesTwh": 522.38116,
+        "nuclearTwh": 348.87616
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 2702.3567,
+        "renewablesTwh": 522.2678,
+        "nuclearTwh": 372.4386
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 2841.4036,
+        "renewablesTwh": 567.1081,
+        "nuclearTwh": 410.58524
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 3010.951,
+        "renewablesTwh": 563.8313,
+        "nuclearTwh": 433.6919
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 3169.797,
+        "renewablesTwh": 565.811,
+        "nuclearTwh": 461.36017
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 3245.1274,
+        "renewablesTwh": 599.98505,
+        "nuclearTwh": 480.0706
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 3461.5156,
+        "renewablesTwh": 589.2802,
+        "nuclearTwh": 488.14014
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 3693.79,
+        "renewablesTwh": 611.54,
+        "nuclearTwh": 501.31
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 3850.57,
+        "renewablesTwh": 658.77,
+        "nuclearTwh": 508.49002
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 4139.71,
+        "renewablesTwh": 685.55,
+        "nuclearTwh": 521.28
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 4557.9,
+        "renewablesTwh": 717.29,
+        "nuclearTwh": 463.75
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 4881.02,
+        "renewablesTwh": 834.96,
+        "nuclearTwh": 531.93
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 5281.45,
+        "renewablesTwh": 882.44,
+        "nuclearTwh": 555.52
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 5714.96,
+        "renewablesTwh": 969.77,
+        "nuclearTwh": 570.35004
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 6295.41,
+        "renewablesTwh": 1022.21,
+        "nuclearTwh": 547.11
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 6486.22,
+        "renewablesTwh": 1173.02,
+        "nuclearTwh": 531.16003
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 6724.57,
+        "renewablesTwh": 1169,
+        "nuclearTwh": 555.79
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 7324.14,
+        "renewablesTwh": 1369.72,
+        "nuclearTwh": 585.26
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 8034.5,
+        "renewablesTwh": 1420.4401,
+        "nuclearTwh": 485.5
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 8418.7295,
+        "renewablesTwh": 1645.99,
+        "nuclearTwh": 349.04
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 8845.2295,
+        "renewablesTwh": 1800.06,
+        "nuclearTwh": 350.66
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 9219.46,
+        "renewablesTwh": 2011.25,
+        "nuclearTwh": 377.63
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 9179.56,
+        "renewablesTwh": 2157.1602,
+        "nuclearTwh": 425.84
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 9540.41,
+        "renewablesTwh": 2342.47,
+        "nuclearTwh": 476.51
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 10032.069,
+        "renewablesTwh": 2566.6301,
+        "nuclearTwh": 502.94
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 10523.33,
+        "renewablesTwh": 2804.77,
+        "nuclearTwh": 562.43
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 10586.63,
+        "renewablesTwh": 3078.85,
+        "nuclearTwh": 655.24
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 10575.18,
+        "renewablesTwh": 3304.46,
+        "nuclearTwh": 665.58
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 11276.32,
+        "renewablesTwh": 3649.94,
+        "nuclearTwh": 730.12
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 11469.03,
+        "renewablesTwh": 4021.5698,
+        "nuclearTwh": 767.12
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 11950.39,
+        "renewablesTwh": 4285.61,
+        "nuclearTwh": 824.7
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 12238.74,
+        "renewablesTwh": 4911.29,
+        "nuclearTwh": 864.88
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 10.016052,
+        "renewablesTwh": 210.56706,
+        "nuclearTwh": 2.237
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 11.152684,
+        "renewablesTwh": 221.78162,
+        "nuclearTwh": 1.442
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 11.730592,
+        "renewablesTwh": 228.27237,
+        "nuclearTwh": 1.759
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 11.512184,
+        "renewablesTwh": 240.04893,
+        "nuclearTwh": 0.442
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 11.892286,
+        "renewablesTwh": 248.09332,
+        "nuclearTwh": 0.055
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 13.583602,
+        "renewablesTwh": 259.49884,
+        "nuclearTwh": 2.519
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 16.32803,
+        "renewablesTwh": 272.4905,
+        "nuclearTwh": 2.427
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 18.456326,
+        "renewablesTwh": 286.35547,
+        "nuclearTwh": 3.169
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 19.504225,
+        "renewablesTwh": 298.9794,
+        "nuclearTwh": 3.265
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 29.004713,
+        "renewablesTwh": 301.37802,
+        "nuclearTwh": 3.977
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 30.62,
+        "renewablesTwh": 312.26,
+        "nuclearTwh": 6.05
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 37.34,
+        "renewablesTwh": 276.93,
+        "nuclearTwh": 14.28
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 35.46,
+        "renewablesTwh": 296.42,
+        "nuclearTwh": 13.84
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 33.41,
+        "renewablesTwh": 317.62,
+        "nuclearTwh": 13.36
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 42.5,
+        "renewablesTwh": 333.38,
+        "nuclearTwh": 11.61
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 42.03,
+        "renewablesTwh": 351.19,
+        "nuclearTwh": 9.85
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 41.81,
+        "renewablesTwh": 363.89,
+        "nuclearTwh": 13.75
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 40.06,
+        "renewablesTwh": 392.74,
+        "nuclearTwh": 12.35
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 58.68,
+        "renewablesTwh": 390.53,
+        "nuclearTwh": 13.97
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 38.1,
+        "renewablesTwh": 415.11,
+        "nuclearTwh": 12.96
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 63.87,
+        "renewablesTwh": 437.41,
+        "nuclearTwh": 14.52
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 52.44,
+        "renewablesTwh": 463.66,
+        "nuclearTwh": 15.66
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 80.3,
+        "renewablesTwh": 456.16,
+        "nuclearTwh": 16.04
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 116.84,
+        "renewablesTwh": 438.54,
+        "nuclearTwh": 15.45
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 142.42,
+        "renewablesTwh": 432.75,
+        "nuclearTwh": 15.38
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 135.18,
+        "renewablesTwh": 431.31,
+        "nuclearTwh": 14.73
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 97.21,
+        "renewablesTwh": 465.82,
+        "nuclearTwh": 15.86
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 106.56,
+        "renewablesTwh": 467.02,
+        "nuclearTwh": 15.74
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 90.43,
+        "renewablesTwh": 495.29,
+        "nuclearTwh": 15.67
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 101.76,
+        "renewablesTwh": 515.44,
+        "nuclearTwh": 16.13
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 91.79,
+        "renewablesTwh": 522.92,
+        "nuclearTwh": 14.05
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 133.83,
+        "renewablesTwh": 507.87,
+        "nuclearTwh": 14.7
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 68.71,
+        "renewablesTwh": 593.89,
+        "nuclearTwh": 14.56
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 63.43,
+        "renewablesTwh": 630.19,
+        "nuclearTwh": 14.5
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 78.68,
+        "renewablesTwh": 651.26,
+        "nuclearTwh": 15.78
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 84.69,
+        "renewablesTwh": 649.97,
+        "nuclearTwh": 15.87
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 318.30246,
+        "renewablesTwh": 92.38756,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 354.98135,
+        "renewablesTwh": 94.548645,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 397.24274,
+        "renewablesTwh": 100.02428,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 436.042,
+        "renewablesTwh": 109.16802,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 466.40103,
+        "renewablesTwh": 118.40898,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 494.388,
+        "renewablesTwh": 126.812,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 552.78595,
+        "renewablesTwh": 124.76404,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 623.0066,
+        "renewablesTwh": 130.9334,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 657.80646,
+        "renewablesTwh": 152.17928,
+        "nuclearTwh": 1.604
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 744.7614,
+        "renewablesTwh": 168.2778,
+        "nuclearTwh": 14.756
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 799.97894,
+        "renewablesTwh": 194.21716,
+        "nuclearTwh": 12.833
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 877.3631,
+        "renewablesTwh": 189.60594,
+        "nuclearTwh": 14.338
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 922.2185,
+        "renewablesTwh": 198.91098,
+        "nuclearTwh": 14.418
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 951.15814,
+        "renewablesTwh": 201.73955,
+        "nuclearTwh": 14.1
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 1024.7584,
+        "renewablesTwh": 199.59074,
+        "nuclearTwh": 14.949
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 1113.3,
+        "renewablesTwh": 225.56,
+        "nuclearTwh": 16.74
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 1182.59,
+        "renewablesTwh": 280.73,
+        "nuclearTwh": 17.47
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 1337.47,
+        "renewablesTwh": 291.41,
+        "nuclearTwh": 25.13
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 1579.96,
+        "renewablesTwh": 287.28,
+        "nuclearTwh": 43.34
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 1795.41,
+        "renewablesTwh": 357.43,
+        "nuclearTwh": 50.47
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 2042.8,
+        "renewablesTwh": 404.37,
+        "nuclearTwh": 53.09
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 2364.16,
+        "renewablesTwh": 446.72,
+        "nuclearTwh": 54.84
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 2718.7,
+        "renewablesTwh": 500.71,
+        "nuclearTwh": 62.13
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 2762.29,
+        "renewablesTwh": 665.08,
+        "nuclearTwh": 68.39
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 2980.2,
+        "renewablesTwh": 664.39,
+        "nuclearTwh": 70.05
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 3346.04,
+        "renewablesTwh": 786.38,
+        "nuclearTwh": 74.74
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 3833.44,
+        "renewablesTwh": 792.38,
+        "nuclearTwh": 87.2
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 3889.66,
+        "renewablesTwh": 999.56,
+        "nuclearTwh": 98.32
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 4226.76,
+        "renewablesTwh": 1093.37,
+        "nuclearTwh": 111.5
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 4372,
+        "renewablesTwh": 1289.23,
+        "nuclearTwh": 133.22
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 4249.54,
+        "renewablesTwh": 1393.66,
+        "nuclearTwh": 171.38
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 4397.19,
+        "renewablesTwh": 1522.79,
+        "nuclearTwh": 213.18
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 4689.28,
+        "renewablesTwh": 1667.06,
+        "nuclearTwh": 248.1
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 5035.75,
+        "renewablesTwh": 1835.39,
+        "nuclearTwh": 295
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 5140.09,
+        "renewablesTwh": 2014.64,
+        "nuclearTwh": 348.7
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 5227.86,
+        "renewablesTwh": 2185.01,
+        "nuclearTwh": 366.2
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 5677.96,
+        "renewablesTwh": 2448.8,
+        "nuclearTwh": 407.5
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 5760.27,
+        "renewablesTwh": 2670.66,
+        "nuclearTwh": 417.78
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 6127.51,
+        "renewablesTwh": 2894.22,
+        "nuclearTwh": 434.72
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 6237.2,
+        "renewablesTwh": 3398.83,
+        "nuclearTwh": 450.85
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 6175.28,
+        "renewablesTwh": 3920.47,
+        "nuclearTwh": 487.61
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 2314.6348,
+        "renewablesTwh": 661.73944,
+        "nuclearTwh": 794.839
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 2374.5264,
+        "renewablesTwh": 650.6775,
+        "nuclearTwh": 844.0598
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 2431.9858,
+        "renewablesTwh": 685.40436,
+        "nuclearTwh": 893.6307
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 2412.3774,
+        "renewablesTwh": 712.36017,
+        "nuclearTwh": 981.0421
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 2501.896,
+        "renewablesTwh": 649.54114,
+        "nuclearTwh": 1023.1629
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 2517.3208,
+        "renewablesTwh": 665.7816,
+        "nuclearTwh": 1012.8706
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 2483.3052,
+        "renewablesTwh": 678.5329,
+        "nuclearTwh": 1037.9144
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 2347.8599,
+        "renewablesTwh": 697.7599,
+        "nuclearTwh": 1043.9802
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 2222.355,
+        "renewablesTwh": 715.7698,
+        "nuclearTwh": 1080.0144
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 2169.791,
+        "renewablesTwh": 729.4072,
+        "nuclearTwh": 1050.0826
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 2192.5151,
+        "renewablesTwh": 735.70435,
+        "nuclearTwh": 1076.607
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 2225.7197,
+        "renewablesTwh": 693.3534,
+        "nuclearTwh": 1141.0214
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 2196.3328,
+        "renewablesTwh": 724.3469,
+        "nuclearTwh": 1150.7856
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 2231.3767,
+        "renewablesTwh": 756.8561,
+        "nuclearTwh": 1137.3876
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 2240.4282,
+        "renewablesTwh": 775.7169,
+        "nuclearTwh": 1162.0802
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 2373.53,
+        "renewablesTwh": 800.83,
+        "nuclearTwh": 1179.51
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 2395.3901,
+        "renewablesTwh": 822.58,
+        "nuclearTwh": 1218.9
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 2464.42,
+        "renewablesTwh": 767.22003,
+        "nuclearTwh": 1237.04
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 2570.37,
+        "renewablesTwh": 743.87,
+        "nuclearTwh": 1255.11
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 2575.79,
+        "renewablesTwh": 818.99,
+        "nuclearTwh": 1267.15
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 2623.09,
+        "renewablesTwh": 850,
+        "nuclearTwh": 1259.25
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 2691.45,
+        "renewablesTwh": 859.57,
+        "nuclearTwh": 1264.37
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 2754.02,
+        "renewablesTwh": 906.27,
+        "nuclearTwh": 1215.79
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 2744.19,
+        "renewablesTwh": 954.91003,
+        "nuclearTwh": 1217.84
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 2518.55,
+        "renewablesTwh": 989.34,
+        "nuclearTwh": 1168.21
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 2612.74,
+        "renewablesTwh": 1064.96,
+        "nuclearTwh": 1202.51
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 2597.12,
+        "renewablesTwh": 1049.25,
+        "nuclearTwh": 1196.65
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 2530.3801,
+        "renewablesTwh": 1168.09,
+        "nuclearTwh": 1175.47
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 2397.87,
+        "renewablesTwh": 1275.3099,
+        "nuclearTwh": 1158.5499
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 2266.41,
+        "renewablesTwh": 1308.12,
+        "nuclearTwh": 1173.03
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 2279.1,
+        "renewablesTwh": 1341.11,
+        "nuclearTwh": 1163.22
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 2314.2,
+        "renewablesTwh": 1379.63,
+        "nuclearTwh": 1138.39
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 2314.15,
+        "renewablesTwh": 1394.13,
+        "nuclearTwh": 1138.84
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 2236.48,
+        "renewablesTwh": 1489.93,
+        "nuclearTwh": 1141.49
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 2153.11,
+        "renewablesTwh": 1526.59,
+        "nuclearTwh": 1139.93
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 1942.14,
+        "renewablesTwh": 1666,
+        "nuclearTwh": 1050.22
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 2060.3801,
+        "renewablesTwh": 1693.67,
+        "nuclearTwh": 1111.5499
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 2088.08,
+        "renewablesTwh": 1665.6,
+        "nuclearTwh": 971.37
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 1818.43,
+        "renewablesTwh": 1824.12,
+        "nuclearTwh": 913.69
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 1750.39,
+        "renewablesTwh": 1954.77,
+        "nuclearTwh": 945.56
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 1760.1599,
+        "renewablesTwh": 1922.25,
+        "nuclearTwh": 943.83
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 1118.3114,
+        "renewablesTwh": 315.67374,
+        "nuclearTwh": 554.66595
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 1131.3228,
+        "renewablesTwh": 299.712,
+        "nuclearTwh": 610.60706
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 1151.3939,
+        "renewablesTwh": 327.77206,
+        "nuclearTwh": 635.927
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 1131.7025,
+        "renewablesTwh": 346.30917,
+        "nuclearTwh": 684.00275
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 1203.6321,
+        "renewablesTwh": 286.0426,
+        "nuclearTwh": 721.20917
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 1218.88,
+        "renewablesTwh": 301.91,
+        "nuclearTwh": 729.11
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 1231.02,
+        "renewablesTwh": 314.86002,
+        "nuclearTwh": 749.29
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 1200.37,
+        "renewablesTwh": 328.28,
+        "nuclearTwh": 750.51
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 1168.16,
+        "renewablesTwh": 338.54,
+        "nuclearTwh": 772.85
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 1193.53,
+        "renewablesTwh": 350.51,
+        "nuclearTwh": 770.46
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 1238.33,
+        "renewablesTwh": 352.74,
+        "nuclearTwh": 791.87
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 1279.85,
+        "renewablesTwh": 355.33,
+        "nuclearTwh": 831.28
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 1273.76,
+        "renewablesTwh": 366.69,
+        "nuclearTwh": 839.47003
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 1311.08,
+        "renewablesTwh": 384.69998,
+        "nuclearTwh": 833.35
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 1319.22,
+        "renewablesTwh": 386.33,
+        "nuclearTwh": 848.25
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 1355.33,
+        "renewablesTwh": 406.9,
+        "nuclearTwh": 859.95
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 1373.68,
+        "renewablesTwh": 436.34,
+        "nuclearTwh": 888.89996
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 1429.79,
+        "renewablesTwh": 389.99,
+        "nuclearTwh": 902.34
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 1495.32,
+        "renewablesTwh": 397.43,
+        "nuclearTwh": 907.18
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 1498.9299,
+        "renewablesTwh": 440.16,
+        "nuclearTwh": 928.46
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 1524.84,
+        "renewablesTwh": 443.47,
+        "nuclearTwh": 916.08
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 1550.68,
+        "renewablesTwh": 467.19,
+        "nuclearTwh": 914.44
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 1579.3,
+        "renewablesTwh": 496.17,
+        "nuclearTwh": 872.24
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 1534.4,
+        "renewablesTwh": 540.65,
+        "nuclearTwh": 884.73004
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 1412.36,
+        "renewablesTwh": 571.06,
+        "nuclearTwh": 824.92
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 1438.32,
+        "renewablesTwh": 652.75,
+        "nuclearTwh": 854.47
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 1424.96,
+        "renewablesTwh": 645.95,
+        "nuclearTwh": 837.77
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 1362.64,
+        "renewablesTwh": 728.87,
+        "nuclearTwh": 811.95
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 1270.56,
+        "renewablesTwh": 806.9,
+        "nuclearTwh": 806.23
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 1174.18,
+        "renewablesTwh": 837.16,
+        "nuclearTwh": 812.57
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 1227.74,
+        "renewablesTwh": 855.94,
+        "nuclearTwh": 786.69
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 1252.13,
+        "renewablesTwh": 871.32,
+        "nuclearTwh": 767.95
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 1289.36,
+        "renewablesTwh": 874.22,
+        "nuclearTwh": 759.39996
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 1205.35,
+        "renewablesTwh": 941.33,
+        "nuclearTwh": 761.94
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 1130.32,
+        "renewablesTwh": 978.84,
+        "nuclearTwh": 765.34
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 1009.79,
+        "renewablesTwh": 1059.79,
+        "nuclearTwh": 683.51
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 1066.4501,
+        "renewablesTwh": 1076.83,
+        "nuclearTwh": 731.70996
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 1088.25,
+        "renewablesTwh": 1079.98,
+        "nuclearTwh": 609.26
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 864.5,
+        "renewablesTwh": 1226.1,
+        "nuclearTwh": 619.60004
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 792.17004,
+        "renewablesTwh": 1331.49,
+        "nuclearTwh": 649.55
+      }
+    },
+    {
+      "entity": "European Union (27)",
+      "code": "OWID_EU27",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 809.7,
+        "renewablesTwh": 1334.98,
+        "nuclearTwh": 652.41003
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 370.69,
+        "renewablesTwh": 19.1,
+        "nuclearTwh": 152.47
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 371.81,
+        "renewablesTwh": 16.98,
+        "nuclearTwh": 147.23
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 355.24,
+        "renewablesTwh": 19.73,
+        "nuclearTwh": 158.8
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 346.92,
+        "renewablesTwh": 20.52,
+        "nuclearTwh": 153.28
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 346.92,
+        "renewablesTwh": 23.43,
+        "nuclearTwh": 150.7
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 351.71,
+        "renewablesTwh": 25.92,
+        "nuclearTwh": 153.09
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 361.66,
+        "renewablesTwh": 26.55,
+        "nuclearTwh": 160.02
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 352.99,
+        "renewablesTwh": 23.05,
+        "nuclearTwh": 170.33
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 362.74,
+        "renewablesTwh": 24.88,
+        "nuclearTwh": 161.64
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 350.56,
+        "renewablesTwh": 28.71,
+        "nuclearTwh": 170
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 363.93,
+        "renewablesTwh": 35.41,
+        "nuclearTwh": 169.61
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 369.76,
+        "renewablesTwh": 37.88,
+        "nuclearTwh": 171.3
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 374.43,
+        "renewablesTwh": 44.49,
+        "nuclearTwh": 164.84
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 390.3,
+        "renewablesTwh": 46.67,
+        "nuclearTwh": 165.06
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 384.56,
+        "renewablesTwh": 57.97,
+        "nuclearTwh": 167.07
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 386.86,
+        "renewablesTwh": 63.43,
+        "nuclearTwh": 163.05
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 390.37,
+        "renewablesTwh": 72.56,
+        "nuclearTwh": 167.27
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 401.13,
+        "renewablesTwh": 89.44,
+        "nuclearTwh": 140.53
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 389.43,
+        "renewablesTwh": 94.37,
+        "nuclearTwh": 148.49
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 356.95,
+        "renewablesTwh": 96.08,
+        "nuclearTwh": 134.93
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 378.24,
+        "renewablesTwh": 105.41,
+        "nuclearTwh": 140.56
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 372.6,
+        "renewablesTwh": 124.43,
+        "nuclearTwh": 107.97
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 376.95,
+        "renewablesTwh": 143.4,
+        "nuclearTwh": 99.46
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 380.45,
+        "renewablesTwh": 151.95,
+        "nuclearTwh": 97.29
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 359.69,
+        "renewablesTwh": 161.93,
+        "nuclearTwh": 97.13
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 359.24,
+        "renewablesTwh": 188.14,
+        "nuclearTwh": 91.79
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 367.76,
+        "renewablesTwh": 189.13,
+        "nuclearTwh": 84.63
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 352.46,
+        "renewablesTwh": 215.68,
+        "nuclearTwh": 76.32
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 333.35,
+        "renewablesTwh": 222.93,
+        "nuclearTwh": 76
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 283.85,
+        "renewablesTwh": 241.17,
+        "nuclearTwh": 75.07
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 250.88,
+        "renewablesTwh": 251.49,
+        "nuclearTwh": 64.38
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 277.2,
+        "renewablesTwh": 232.5,
+        "nuclearTwh": 69.13
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 280.63,
+        "renewablesTwh": 251.54,
+        "nuclearTwh": 34.71
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 222.4,
+        "renewablesTwh": 277.1,
+        "nuclearTwh": 7.22
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 205.13,
+        "renewablesTwh": 290.86,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "Germany",
+      "code": "DEU",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 204.73,
+        "renewablesTwh": 295.74,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 130.065,
+        "renewablesTwh": 51.813046,
+        "nuclearTwh": 4.507788
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 145.088,
+        "renewablesTwh": 52.568764,
+        "nuclearTwh": 5.020438
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 169.386,
+        "renewablesTwh": 48.962532,
+        "nuclearTwh": 5.3209577
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 180.61299,
+        "renewablesTwh": 54.614944,
+        "nuclearTwh": 6.076675
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 205.05501,
+        "renewablesTwh": 63.369778,
+        "nuclearTwh": 4.021654
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 214.903,
+        "renewablesTwh": 66.46495,
+        "nuclearTwh": 6.3948717
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 240.91699,
+        "renewablesTwh": 74.12687,
+        "nuclearTwh": 5.413765
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 260.481,
+        "renewablesTwh": 70.26861,
+        "nuclearTwh": 6.4037104
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 284.87,
+        "renewablesTwh": 71.079315,
+        "nuclearTwh": 6.2269344
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 302.238,
+        "renewablesTwh": 80.783676,
+        "nuclearTwh": 4.9453087
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 342.552,
+        "renewablesTwh": 76.98215,
+        "nuclearTwh": 7.6146264
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 364.10602,
+        "renewablesTwh": 70.69813,
+        "nuclearTwh": 8.401279
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 386.895,
+        "renewablesTwh": 72.18674,
+        "nuclearTwh": 10.071813
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 407.69702,
+        "renewablesTwh": 86.010315,
+        "nuclearTwh": 11.371117
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 449.247,
+        "renewablesTwh": 85.38759,
+        "nuclearTwh": 12.727872
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 475.35,
+        "renewablesTwh": 80.27,
+        "nuclearTwh": 15.77
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 491.01,
+        "renewablesTwh": 76.19,
+        "nuclearTwh": 18.89
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 517.51,
+        "renewablesTwh": 72.78,
+        "nuclearTwh": 19.35
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 545.36,
+        "renewablesTwh": 74.63,
+        "nuclearTwh": 18.14
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 567.86,
+        "renewablesTwh": 109.2,
+        "nuclearTwh": 21.26
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 579.32,
+        "renewablesTwh": 107.47,
+        "nuclearTwh": 17.73
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 599.24,
+        "renewablesTwh": 127.56,
+        "nuclearTwh": 17.63
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 636.68,
+        "renewablesTwh": 141.75,
+        "nuclearTwh": 17.83
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 674.27,
+        "renewablesTwh": 138.91,
+        "nuclearTwh": 15.23
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 728.56,
+        "renewablesTwh": 133.25,
+        "nuclearTwh": 16.82
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 771.78,
+        "renewablesTwh": 141.53,
+        "nuclearTwh": 23.08
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 828.16,
+        "renewablesTwh": 171.94,
+        "nuclearTwh": 32.22
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 893.45,
+        "renewablesTwh": 161.83,
+        "nuclearTwh": 33.14
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 924.93,
+        "renewablesTwh": 182.99,
+        "nuclearTwh": 33.31
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 1025.49,
+        "renewablesTwh": 198.5,
+        "nuclearTwh": 34.69
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 1080.58,
+        "renewablesTwh": 191.67,
+        "nuclearTwh": 38.31
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 1155.63,
+        "renewablesTwh": 201.4,
+        "nuclearTwh": 37.9
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 1199.02,
+        "renewablesTwh": 225.96,
+        "nuclearTwh": 37.41
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 1276.52,
+        "renewablesTwh": 256.08,
+        "nuclearTwh": 39.05
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 1273.78,
+        "renewablesTwh": 282.04,
+        "nuclearTwh": 45.16
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 1221.66,
+        "renewablesTwh": 297.16,
+        "nuclearTwh": 44.61
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 1319.35,
+        "renewablesTwh": 315.45,
+        "nuclearTwh": 43.92
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 1394.07,
+        "renewablesTwh": 364.35,
+        "nuclearTwh": 46.19
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 1500.09,
+        "renewablesTwh": 369.97,
+        "nuclearTwh": 48.2
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 1578.43,
+        "renewablesTwh": 403.39,
+        "nuclearTwh": 54.7
+      }
+    },
+    {
+      "entity": "India",
+      "code": "IND",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 1526.79,
+        "renewablesTwh": 500.98,
+        "nuclearTwh": 53.83
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 411.23752,
+        "renewablesTwh": 95.57348,
+        "nuclearTwh": 159.578
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 410.4529,
+        "renewablesTwh": 94.61936,
+        "nuclearTwh": 165.36972
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 434.16455,
+        "renewablesTwh": 89.57947,
+        "nuclearTwh": 188.605
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 467.1795,
+        "renewablesTwh": 106.27756,
+        "nuclearTwh": 173.89693
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 498.25082,
+        "renewablesTwh": 108.78798,
+        "nuclearTwh": 185.8142
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 579.75256,
+        "renewablesTwh": 98.23612,
+        "nuclearTwh": 194.57127
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 585.3626,
+        "renewablesTwh": 106.067856,
+        "nuclearTwh": 208.69353
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 598.27527,
+        "renewablesTwh": 91.90662,
+        "nuclearTwh": 217.03513
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 561.3502,
+        "renewablesTwh": 104.162834,
+        "nuclearTwh": 247.69992
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 637.0835,
+        "renewablesTwh": 77.96449,
+        "nuclearTwh": 258.248
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 618.4401,
+        "renewablesTwh": 93.1286,
+        "nuclearTwh": 286.88828
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 628.6187,
+        "renewablesTwh": 92.477104,
+        "nuclearTwh": 296.50116
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 616.7552,
+        "renewablesTwh": 102.97489,
+        "nuclearTwh": 321.15695
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 614.7362,
+        "renewablesTwh": 105.40195,
+        "nuclearTwh": 325.97385
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 649.53784,
+        "renewablesTwh": 100.533195,
+        "nuclearTwh": 317.23492
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 679.52,
+        "renewablesTwh": 101.03,
+        "nuclearTwh": 319.12
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 664.28,
+        "renewablesTwh": 98.32,
+        "nuclearTwh": 320.54
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 690.17,
+        "renewablesTwh": 98.64,
+        "nuclearTwh": 314.26
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 750.38,
+        "renewablesTwh": 112.13,
+        "nuclearTwh": 230.08
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 722.89,
+        "renewablesTwh": 112.43,
+        "nuclearTwh": 285.87
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 757.24,
+        "renewablesTwh": 102.79,
+        "nuclearTwh": 293.04
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 745.59,
+        "renewablesTwh": 114.47,
+        "nuclearTwh": 304.29
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 799.34,
+        "renewablesTwh": 101.76,
+        "nuclearTwh": 279.01
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 829.98,
+        "renewablesTwh": 101.98,
+        "nuclearTwh": 251.74
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 742.09,
+        "renewablesTwh": 97.28,
+        "nuclearTwh": 274.65
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 745.44,
+        "renewablesTwh": 118.24,
+        "nuclearTwh": 292.36
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 827.77,
+        "renewablesTwh": 113.5,
+        "nuclearTwh": 162.93
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 977.56,
+        "renewablesTwh": 111.33,
+        "nuclearTwh": 17.99
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 952.61,
+        "renewablesTwh": 120.55,
+        "nuclearTwh": 14.6
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 928.82,
+        "renewablesTwh": 133.9,
+        "nuclearTwh": 0
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 871.58,
+        "renewablesTwh": 154.02,
+        "nuclearTwh": 4.52
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 894.25,
+        "renewablesTwh": 151.77,
+        "nuclearTwh": 17.68
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 884.49,
+        "renewablesTwh": 163.3,
+        "nuclearTwh": 29.07
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 858.48,
+        "renewablesTwh": 175.34,
+        "nuclearTwh": 49.11
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 805.35,
+        "renewablesTwh": 176.41,
+        "nuclearTwh": 65.64
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 775,
+        "renewablesTwh": 193.03,
+        "nuclearTwh": 43
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 765.31,
+        "renewablesTwh": 208.14,
+        "nuclearTwh": 61.22
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 775.61,
+        "renewablesTwh": 213.19,
+        "nuclearTwh": 51.77
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 706.41,
+        "renewablesTwh": 222.86,
+        "nuclearTwh": 77.46
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 698.37,
+        "renewablesTwh": 233.11,
+        "nuclearTwh": 84.91
+      }
+    },
+    {
+      "entity": "Japan",
+      "code": "JPN",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 693.04,
+        "renewablesTwh": 242.73,
+        "nuclearTwh": 94.09
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 228.366,
+        "renewablesTwh": 3.9552102,
+        "nuclearTwh": 61.095
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 234.33899,
+        "renewablesTwh": 4.76931,
+        "nuclearTwh": 59.079
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 240.724,
+        "renewablesTwh": 4.1868,
+        "nuclearTwh": 55.238
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 236.545,
+        "renewablesTwh": 4.88561,
+        "nuclearTwh": 63.456
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 234.32901,
+        "renewablesTwh": 4.7773,
+        "nuclearTwh": 71.734
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 248.27,
+        "renewablesTwh": 5.73,
+        "nuclearTwh": 65.75
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 247.1,
+        "renewablesTwh": 5.24,
+        "nuclearTwh": 70.54
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 237.92,
+        "renewablesTwh": 6.31,
+        "nuclearTwh": 76.81
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 228.04,
+        "renewablesTwh": 5.72,
+        "nuclearTwh": 89.35
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 231.3,
+        "renewablesTwh": 6.98,
+        "nuclearTwh": 88.28
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 241.78,
+        "renewablesTwh": 6.68,
+        "nuclearTwh": 88.96
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 250.51,
+        "renewablesTwh": 5.69,
+        "nuclearTwh": 94.67
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 245.34,
+        "renewablesTwh": 7.18,
+        "nuclearTwh": 98.15
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 254.57,
+        "renewablesTwh": 8.65,
+        "nuclearTwh": 99.49
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 263.4,
+        "renewablesTwh": 9.62,
+        "nuclearTwh": 95.13
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 282.09,
+        "renewablesTwh": 9.91,
+        "nuclearTwh": 85.06
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 285.14,
+        "renewablesTwh": 9.54,
+        "nuclearTwh": 90.09
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 288.27,
+        "renewablesTwh": 11.12,
+        "nuclearTwh": 87.85
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 298.83,
+        "renewablesTwh": 10.69,
+        "nuclearTwh": 88.69
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 299.78,
+        "renewablesTwh": 14.14,
+        "nuclearTwh": 80
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 299.8,
+        "renewablesTwh": 16.93,
+        "nuclearTwh": 81.62
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 303.72,
+        "renewablesTwh": 18.1,
+        "nuclearTwh": 75.45
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 314.1,
+        "renewablesTwh": 19.68,
+        "nuclearTwh": 63.03
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 314.53,
+        "renewablesTwh": 21.94,
+        "nuclearTwh": 52.49
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 282.42,
+        "renewablesTwh": 25.24,
+        "nuclearTwh": 69.1
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 293.74,
+        "renewablesTwh": 26.18,
+        "nuclearTwh": 62.14
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 263.79,
+        "renewablesTwh": 35.2,
+        "nuclearTwh": 68.98
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 252.22,
+        "renewablesTwh": 41.24,
+        "nuclearTwh": 70.41
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 234.46,
+        "renewablesTwh": 53.21,
+        "nuclearTwh": 70.61
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 209.82,
+        "renewablesTwh": 64.51,
+        "nuclearTwh": 63.75
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 185.17,
+        "renewablesTwh": 83.36,
+        "nuclearTwh": 70.34
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 184.44,
+        "renewablesTwh": 83.01,
+        "nuclearTwh": 71.73
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 168.99,
+        "renewablesTwh": 98.89,
+        "nuclearTwh": 70.34
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 158.56,
+        "renewablesTwh": 110.14,
+        "nuclearTwh": 65.06
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 151.27,
+        "renewablesTwh": 119.74,
+        "nuclearTwh": 56.18
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 126.43,
+        "renewablesTwh": 133.63,
+        "nuclearTwh": 50.24
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 139.31,
+        "renewablesTwh": 122.49,
+        "nuclearTwh": 46.1
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 142.12,
+        "renewablesTwh": 135.06,
+        "nuclearTwh": 47.4
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 116.26,
+        "renewablesTwh": 135.67,
+        "nuclearTwh": 40.6
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 99.65,
+        "renewablesTwh": 143.92,
+        "nuclearTwh": 40.59
+      }
+    },
+    {
+      "entity": "United Kingdom",
+      "code": "GBR",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 104.01,
+        "renewablesTwh": 151.92,
+        "nuclearTwh": 36.38
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 1929.3295,
+        "renewablesTwh": 323.59183,
+        "nuclearTwh": 403.88498
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 1904.2202,
+        "renewablesTwh": 335.69504,
+        "nuclearTwh": 435.82953
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 1994.5104,
+        "renewablesTwh": 298.0898,
+        "nuclearTwh": 479.232
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 2088.5515,
+        "renewablesTwh": 270.78876,
+        "nuclearTwh": 554.7085
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 2267.343,
+        "renewablesTwh": 325.96497,
+        "nuclearTwh": 557.2155
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 2261.9565,
+        "renewablesTwh": 352.9278,
+        "nuclearTwh": 607.22284
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 2261.573,
+        "renewablesTwh": 351.3368,
+        "nuclearTwh": 644.80536
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 2299.6826,
+        "renewablesTwh": 319.56662,
+        "nuclearTwh": 651.34344
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 2398.6462,
+        "renewablesTwh": 349.687,
+        "nuclearTwh": 642.4118
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 2441.0027,
+        "renewablesTwh": 329.67996,
+        "nuclearTwh": 674.1472
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 2466.5684,
+        "renewablesTwh": 378.1956,
+        "nuclearTwh": 708.84436
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 2522.6,
+        "renewablesTwh": 416.1835,
+        "nuclearTwh": 710.2406
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 2613.2473,
+        "renewablesTwh": 425.64716,
+        "nuclearTwh": 661.7307
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 2738.7798,
+        "renewablesTwh": 391.28732,
+        "nuclearTwh": 709.1601
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 2763.0857,
+        "renewablesTwh": 388.13458,
+        "nuclearTwh": 766.5833
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 2697.28,
+        "renewablesTwh": 350.93,
+        "nuclearTwh": 753.89
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 2678.68,
+        "renewablesTwh": 280.06,
+        "nuclearTwh": 768.83
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 2727.83,
+        "renewablesTwh": 336.34,
+        "nuclearTwh": 780.06
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 2756.03,
+        "renewablesTwh": 349.18,
+        "nuclearTwh": 763.73
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 2818.28,
+        "renewablesTwh": 345.14,
+        "nuclearTwh": 788.53
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 2899.96,
+        "renewablesTwh": 353.04,
+        "nuclearTwh": 781.99
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 2878.56,
+        "renewablesTwh": 381.16,
+        "nuclearTwh": 787.22
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 2988.24,
+        "renewablesTwh": 347.91,
+        "nuclearTwh": 806.42
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 2924.21,
+        "renewablesTwh": 377.11,
+        "nuclearTwh": 806.21
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 2725.41,
+        "renewablesTwh": 415.56,
+        "nuclearTwh": 798.85
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 2882.49,
+        "renewablesTwh": 424.48,
+        "nuclearTwh": 806.97
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 2788.93,
+        "renewablesTwh": 509.74,
+        "nuclearTwh": 790.2
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 2779.02,
+        "renewablesTwh": 492.32,
+        "nuclearTwh": 769.33
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 2746.21,
+        "renewablesTwh": 520.38,
+        "nuclearTwh": 789.02
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 2752.01,
+        "renewablesTwh": 546.83,
+        "nuclearTwh": 797.17
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 2730.32,
+        "renewablesTwh": 556.49,
+        "nuclearTwh": 797.18
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 2656.96,
+        "renewablesTwh": 624.91,
+        "nuclearTwh": 805.69
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 2540.17,
+        "renewablesTwh": 707.19,
+        "nuclearTwh": 804.95
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 2661.3,
+        "renewablesTwh": 733.17,
+        "nuclearTwh": 807.08
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 2588.21,
+        "renewablesTwh": 760.76,
+        "nuclearTwh": 809.41
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 2431.9,
+        "renewablesTwh": 821.4,
+        "nuclearTwh": 789.88
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 2512.39,
+        "renewablesTwh": 861.58,
+        "nuclearTwh": 779.65
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 2557.21,
+        "renewablesTwh": 958.14,
+        "nuclearTwh": 771.54
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 2514.3,
+        "renewablesTwh": 964.74,
+        "nuclearTwh": 774.87
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 2552.53,
+        "renewablesTwh": 1056.63,
+        "nuclearTwh": 781.86
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 2576.21,
+        "renewablesTwh": 1158.8,
+        "nuclearTwh": 784.78
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1985,
+      "values": {
+        "fossilTwh": 6285.474,
+        "renewablesTwh": 2058.0222,
+        "nuclearTwh": 1488.9216
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1986,
+      "values": {
+        "fossilTwh": 6439.9746,
+        "renewablesTwh": 2091.6704,
+        "nuclearTwh": 1594.7357
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1987,
+      "values": {
+        "fossilTwh": 6757.7617,
+        "renewablesTwh": 2124.9143,
+        "nuclearTwh": 1734.7332
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1988,
+      "values": {
+        "fossilTwh": 6998.179,
+        "renewablesTwh": 2192.8516,
+        "nuclearTwh": 1891.2493
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1989,
+      "values": {
+        "fossilTwh": 7455.736,
+        "renewablesTwh": 2195.1714,
+        "nuclearTwh": 1945.0106
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1990,
+      "values": {
+        "fossilTwh": 7615.056,
+        "renewablesTwh": 2279.8623,
+        "nuclearTwh": 2000.596
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1991,
+      "values": {
+        "fossilTwh": 7722.659,
+        "renewablesTwh": 2335.394,
+        "nuclearTwh": 2096.3098
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1992,
+      "values": {
+        "fossilTwh": 7807.9443,
+        "renewablesTwh": 2344.6682,
+        "nuclearTwh": 2112.223
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1993,
+      "values": {
+        "fossilTwh": 7858.747,
+        "renewablesTwh": 2483.0566,
+        "nuclearTwh": 2184.9646
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1994,
+      "values": {
+        "fossilTwh": 8119.2275,
+        "renewablesTwh": 2504.306,
+        "nuclearTwh": 2225.9788
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "fossilTwh": 8335.384,
+        "renewablesTwh": 2638.9375,
+        "nuclearTwh": 2322.5298
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "fossilTwh": 8627.083,
+        "renewablesTwh": 2677.4287,
+        "nuclearTwh": 2406.615
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "fossilTwh": 8911.245,
+        "renewablesTwh": 2735.5405,
+        "nuclearTwh": 2390.0642
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "fossilTwh": 9214.59,
+        "renewablesTwh": 2765.8862,
+        "nuclearTwh": 2431.1948
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "fossilTwh": 9498.799,
+        "renewablesTwh": 2799.2424,
+        "nuclearTwh": 2523.7056
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "fossilTwh": 9878.7,
+        "renewablesTwh": 2859.62,
+        "nuclearTwh": 2540.46
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "fossilTwh": 10090.69,
+        "renewablesTwh": 2796.97,
+        "nuclearTwh": 2613.17
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "fossilTwh": 10520.95,
+        "renewablesTwh": 2874.16,
+        "nuclearTwh": 2654.78
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "fossilTwh": 11126.7,
+        "renewablesTwh": 2900.26,
+        "nuclearTwh": 2601.05
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "fossilTwh": 11564.04,
+        "renewablesTwh": 3131.54,
+        "nuclearTwh": 2719.41
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "fossilTwh": 12125.64,
+        "renewablesTwh": 3281.47,
+        "nuclearTwh": 2726.97
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "fossilTwh": 12643.34,
+        "renewablesTwh": 3434.06,
+        "nuclearTwh": 2761.59
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "fossilTwh": 13467.15,
+        "renewablesTwh": 3543.32,
+        "nuclearTwh": 2703.49
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "fossilTwh": 13606.9,
+        "renewablesTwh": 3801.02,
+        "nuclearTwh": 2694.72
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "fossilTwh": 13404.28,
+        "renewablesTwh": 3882.47,
+        "nuclearTwh": 2656.76
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "fossilTwh": 14344.52,
+        "renewablesTwh": 4193.32,
+        "nuclearTwh": 2725.91
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "fossilTwh": 14963.73,
+        "renewablesTwh": 4397.96,
+        "nuclearTwh": 2610.34
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "fossilTwh": 15360.23,
+        "renewablesTwh": 4723.21,
+        "nuclearTwh": 2432.22
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "fossilTwh": 15679.04,
+        "renewablesTwh": 5027.47,
+        "nuclearTwh": 2448.52
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "fossilTwh": 15961.62,
+        "renewablesTwh": 5286.72,
+        "nuclearTwh": 2498.73
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "fossilTwh": 15956.78,
+        "renewablesTwh": 5512.64,
+        "nuclearTwh": 2532.93
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "fossilTwh": 16262.99,
+        "renewablesTwh": 5860.47,
+        "nuclearTwh": 2571.05
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "fossilTwh": 16622.48,
+        "renewablesTwh": 6224.33,
+        "nuclearTwh": 2594.23
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "fossilTwh": 17166.19,
+        "renewablesTwh": 6639.6,
+        "nuclearTwh": 2658.7
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "fossilTwh": 17082.73,
+        "renewablesTwh": 6995.61,
+        "nuclearTwh": 2754.08
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "fossilTwh": 16595.87,
+        "renewablesTwh": 7479.17,
+        "nuclearTwh": 2648.33
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "fossilTwh": 17555.37,
+        "renewablesTwh": 7941.26,
+        "nuclearTwh": 2762.44
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "fossilTwh": 17756.13,
+        "renewablesTwh": 8521.99,
+        "nuclearTwh": 2639.64
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "fossilTwh": 17972.15,
+        "renewablesTwh": 8995.45,
+        "nuclearTwh": 2697.74
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "fossilTwh": 18275.51,
+        "renewablesTwh": 9877.61,
+        "nuclearTwh": 2777.11
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2025,
+      "values": {
+        "fossilTwh": 18234.29,
+        "renewablesTwh": 10726.49,
+        "nuclearTwh": 2811.57
+      }
+    }
+  ]
+}

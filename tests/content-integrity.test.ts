@@ -16,7 +16,7 @@ describe("synced datasets and curated topics integrity", () => {
       getDatasetManifest(),
     ]);
 
-    assert.ok(datasets.length >= 19, "Expected at least 19 open datasets");
+    assert.ok(datasets.length >= 25, "Expected at least 25 open datasets");
     assert.equal(manifest.datasets.length, datasets.length);
 
     for (const entry of manifest.datasets) {
@@ -28,13 +28,13 @@ describe("synced datasets and curated topics integrity", () => {
 
   it("covers all four broad everyday categories with validated topics", async () => {
     const topics = await getAllTopics();
-    assert.ok(topics.length >= 10, "Expected at least 10 flagship topics");
+    assert.ok(topics.length >= 15, "Expected at least 15 flagship topics");
 
     for (const category of ["food", "fashion", "tech", "plastics"] as const) {
       const matching = await getTopicsByCategory(category);
       assert.ok(
-        matching.length >= 1,
-        `Expected at least 1 topic in category '${category}'`,
+        matching.length >= 2,
+        `Expected at least 2 topics in category '${category}'`,
       );
     }
 

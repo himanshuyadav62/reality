@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:28:58.413Z",
+  "generatedAt": "2026-12-27T11:33:11.229Z",
   "datasets": [
     {
       "id": "animals-slaughtered-for-meat",
@@ -13,8 +13,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "625d499f1967ee517cd90f8e118570a8f526f02b867421733164c1dba5817b74",
-      "fetchedAt": "2026-12-27T11:28:54.999Z"
+      "sha256": "77aca9cab7ed44bb9c05d945766ba1f5d6d0b7c132197b36c9012793ec71cab0",
+      "fetchedAt": "2026-12-27T11:33:06.505Z"
     },
     {
       "id": "capture-vs-aquaculture",
@@ -28,8 +28,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "f413587e5b76daf32070798c4e138082feb98abf74bdca943b44d1d1b38a1acb",
-      "fetchedAt": "2026-12-27T11:28:58.410Z"
+      "sha256": "d675678379654144976209fb399243ea484ff2825b3001e87a1b2bdedfb6bd88",
+      "fetchedAt": "2026-12-27T11:33:10.245Z"
     },
     {
       "id": "child-labor-by-sector",
@@ -43,8 +43,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "67588c238b25a027dd31b14b7fc8cc8499a7c24e1eb2f60e03c6c94d106c71a5",
-      "fetchedAt": "2026-12-27T11:28:56.242Z"
+      "sha256": "1c9aa82f1ec082b356165c25d3e6a3d702c406f3a0d0079165e2064be126c84f",
+      "fetchedAt": "2026-12-27T11:33:07.587Z"
     },
     {
       "id": "child-labor-prevalence",
@@ -58,8 +58,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "dd33fc98c674614b5a1e9da19a9416985404f82c64b4d68b1707f7a90a569938",
-      "fetchedAt": "2026-12-27T11:28:56.069Z"
+      "sha256": "771809e3b5b3e00993410d296d9f4fddbc7abcf61f4fa2cbd0318ab752597e19",
+      "fetchedAt": "2026-12-27T11:33:07.430Z"
     },
     {
       "id": "cobalt-production",
@@ -73,8 +73,8 @@
         "max": 2025
       },
       "license": "CC-BY-4.0",
-      "sha256": "b8d1e239a3a396b6ad351fee5d96949cb016644bf439877f0479294232de3846",
-      "fetchedAt": "2026-12-27T11:28:56.415Z"
+      "sha256": "98594235bcb81315c195ca212313d64ed572c1e15e639e231bbe865e7f209322",
+      "fetchedAt": "2026-12-27T11:33:07.743Z"
     },
     {
       "id": "cocoa-bean-production",
@@ -88,8 +88,8 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "fb4f4cf4db311376156eac04dce9e2194f742ad8566442e5eea3bdba3a1293fb",
-      "fetchedAt": "2026-12-27T11:28:57.521Z"
+      "sha256": "ef3d261bfc3a86bc2c931a7529b27ee24cdbb6816f755d71efdd511dee4a75c7",
+      "fetchedAt": "2026-12-27T11:33:09.381Z"
     },
     {
       "id": "coffee-bean-production",
@@ -103,8 +103,23 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "0c63b19ca5f15e6def720f5af29102e209b2bda81c33e319fc7498a8532c20e8",
-      "fetchedAt": "2026-12-27T11:28:57.675Z"
+      "sha256": "22dd986054c21e623bbf5f99f79ce58b6237a6de0c7296498a4c06694b4bba8b",
+      "fetchedAt": "2026-12-27T11:33:09.548Z"
+    },
+    {
+      "id": "data-centers-electricity-share",
+      "file": "data-centers-electricity-share.json",
+      "category": "tech",
+      "title": "Share of Total Electricity Demand Coming from Data Centers",
+      "recordCount": 40,
+      "entityCount": 10,
+      "yearRange": {
+        "min": 2020,
+        "max": 2025
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "33108011705b73150ef40fab4f6a1f838f62f740c85765a474169150edb17911",
+      "fetchedAt": "2026-12-27T11:33:10.401Z"
     },
     {
       "id": "deforestation-by-commodity",
@@ -118,8 +133,23 @@
         "max": 2023
       },
       "license": "CC-BY-4.0",
-      "sha256": "02c4a6c68a4a912bad3e2eb1a584439cf63a9cb7427561988e8d7df04e380cfa",
-      "fetchedAt": "2026-12-27T11:28:58.060Z"
+      "sha256": "4a1d1ce373bc0c0fe5056e68791159a8aaea7de4bc0c4c239976fe1f7621391b",
+      "fetchedAt": "2026-12-27T11:33:09.895Z"
+    },
+    {
+      "id": "electricity-generation-mix",
+      "file": "electricity-generation-mix.json",
+      "category": "tech",
+      "title": "Electricity Generation by Source (Fossil Fuels, Renewables, Nuclear)",
+      "recordCount": 480,
+      "entityCount": 12,
+      "yearRange": {
+        "min": 1985,
+        "max": 2025
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "2766431da9fca39260b23c1882cc03ffa3dc0300423c6ba7bb834b1861d7f823",
+      "fetchedAt": "2026-12-27T11:33:10.558Z"
     },
     {
       "id": "environmental-footprint-milks",
@@ -133,8 +163,8 @@
         "max": 2013
       },
       "license": "CC-BY-4.0",
-      "sha256": "24bb7456f858681b749cb479f2480012061ad6cd9e7913a7a7864970dd277c56",
-      "fetchedAt": "2026-12-27T11:28:57.176Z"
+      "sha256": "1b1512172025dcc98fe34bb0fb74f94646f507782d61b83331899d40f8f7adb7",
+      "fetchedAt": "2026-12-27T11:33:08.429Z"
     },
     {
       "id": "ewaste-recycling-rate",
@@ -148,8 +178,8 @@
         "max": 2022
       },
       "license": "CC-BY-4.0",
-      "sha256": "5a49880430b923dc4d7aa71b0313e1880780d246b86e34c36e04ed5c96a7847b",
-      "fetchedAt": "2026-12-27T11:28:56.576Z"
+      "sha256": "f1abc1c5aa467982365db212be540aeefed97f002dcb42036f1754bd24083f36",
+      "fetchedAt": "2026-12-27T11:33:07.898Z"
     },
     {
       "id": "fish-stocks-status",
@@ -163,8 +193,8 @@
         "max": 2023
       },
       "license": "CC-BY-4.0",
-      "sha256": "4ab6f3c181d006324482127d233e88cdbe70804eb1badb7571561c12ab9fc4c6",
-      "fetchedAt": "2026-12-27T11:28:58.234Z"
+      "sha256": "0c270b663b22fbe0885e8af6b1a200f011e072cff050ed0e1de6463231176523",
+      "fetchedAt": "2026-12-27T11:33:10.059Z"
     },
     {
       "id": "food-emissions-supply-chain",
@@ -178,8 +208,23 @@
         "max": 2018
       },
       "license": "CC-BY-4.0",
-      "sha256": "745cdde912cef4157b502a9005c35ce05943e58bb5215c2ff6d59aa8eb74da21",
-      "fetchedAt": "2026-12-27T11:28:55.631Z"
+      "sha256": "a02c20df4544390f1a76b588aa044e3b8fb4564754e9b374d0f32bca990ebe8c",
+      "fetchedAt": "2026-12-27T11:33:07.061Z"
+    },
+    {
+      "id": "freshwater-stress",
+      "file": "freshwater-stress.json",
+      "category": "fashion",
+      "title": "Freshwater Withdrawals as a Share of Internal Renewable Resources",
+      "recordCount": 256,
+      "entityCount": 11,
+      "yearRange": {
+        "min": 2000,
+        "max": 2023
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "40fec16d502227e50e83e103d70d6701250ae3e36262dd02b1f03ae6c8c2f977",
+      "fetchedAt": "2026-12-27T11:33:11.228Z"
     },
     {
       "id": "global-plastics-production",
@@ -193,8 +238,8 @@
         "max": 2019
       },
       "license": "CC-BY-4.0",
-      "sha256": "6a63ae8488a501cff56c56edee5ff97fad2b8a7b3eaa0bad7b849192b9bb16f5",
-      "fetchedAt": "2026-12-27T11:28:56.754Z"
+      "sha256": "dc151ee50e474dfc64d1773387d3f631b2b7095a0d89c8b9a0a1cddf37640f17",
+      "fetchedAt": "2026-12-27T11:33:08.065Z"
     },
     {
       "id": "hen-pain-by-system",
@@ -208,8 +253,8 @@
         "max": 2021
       },
       "license": "CC-BY-4.0",
-      "sha256": "62cab33badecb7fc9cae63e23a88b5b5a00f47bad45a99201f844b703b2cc5aa",
-      "fetchedAt": "2026-12-27T11:28:55.423Z"
+      "sha256": "29ab064e855e1bc7a41c6a8d5489e0acc9ba1993473ae7287b11320104c10a95",
+      "fetchedAt": "2026-12-27T11:33:06.884Z"
     },
     {
       "id": "laying-hens-housing",
@@ -223,8 +268,23 @@
         "max": 2025
       },
       "license": "CC-BY-4.0",
-      "sha256": "73ca2530135a99f367ab2b2a16864fb138b75913423d831046d18994faec5e6e",
-      "fetchedAt": "2026-12-27T11:28:55.218Z"
+      "sha256": "ed94b238c4edefdfc08ddbdcb8e4d8554804c32f62007096e517a0d04de28bd3",
+      "fetchedAt": "2026-12-27T11:33:06.703Z"
+    },
+    {
+      "id": "lithium-production",
+      "file": "lithium-production.json",
+      "category": "tech",
+      "title": "Global Mined Lithium Production (1995–2025)",
+      "recordCount": 558,
+      "entityCount": 18,
+      "yearRange": {
+        "min": 1995,
+        "max": 2025
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "e6a8f44f0961051599cfd89d03f9ffcb6cbcfcb980e524d35a60512a2156981b",
+      "fetchedAt": "2026-12-27T11:33:10.705Z"
     },
     {
       "id": "milk-production-tonnes",
@@ -238,8 +298,23 @@
         "max": 2024
       },
       "license": "CC-BY-4.0",
-      "sha256": "2f1d8ce64f0ee0057a72a8bc6c5771044da4c50e9f1424252e4463a4cd316860",
-      "fetchedAt": "2026-12-27T11:28:57.361Z"
+      "sha256": "7ad44c8ae10e97675e0e9c61749aa240bec6309b83168502374f3ea63013cf53",
+      "fetchedAt": "2026-12-27T11:33:08.607Z"
+    },
+    {
+      "id": "ocean-plastic-emissions",
+      "file": "ocean-plastic-emissions.json",
+      "category": "plastics",
+      "title": "Annual Plastic Waste Emitted to the Ocean",
+      "recordCount": 19,
+      "entityCount": 19,
+      "yearRange": {
+        "min": 2019,
+        "max": 2019
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "44a20268d9f7d3e554deb2945e0eef55f8b6f63d772d22121ca441fff4d80b41",
+      "fetchedAt": "2026-12-27T11:33:10.931Z"
     },
     {
       "id": "palm-oil-production",
@@ -253,8 +328,8 @@
         "max": 2023
       },
       "license": "CC-BY-4.0",
-      "sha256": "9d15e9cc2c4d868614a965be493d96b0a74515358eb4d5bc3596e63dceb0e071",
-      "fetchedAt": "2026-12-27T11:28:57.835Z"
+      "sha256": "2927e05aa2ba6d84918ce24cc29cc75e7e5f76b2ca2fb55d73f555d7ae2c2d51",
+      "fetchedAt": "2026-12-27T11:33:09.692Z"
     },
     {
       "id": "plastic-use-by-sector",
@@ -268,8 +343,8 @@
         "max": 2019
       },
       "license": "CC-BY-4.0",
-      "sha256": "28463901d32dfb9c7189c741170d0848619b200ca65bc5a7999f5f0fa11447e7",
-      "fetchedAt": "2026-12-27T11:28:55.840Z"
+      "sha256": "98c80d5e0ed4bd5e686e327b8b2a1867dcea1f352b140d65c5ba289515f8aa10",
+      "fetchedAt": "2026-12-27T11:33:07.269Z"
     },
     {
       "id": "plastic-waste-fate-share",
@@ -283,8 +358,23 @@
         "max": 2019
       },
       "license": "CC-BY-4.0",
-      "sha256": "4ace42e61acb1eea8293703a5e931dae5dfedf4e003ff15aa02fa2271a990143",
-      "fetchedAt": "2026-12-27T11:28:56.979Z"
+      "sha256": "13deda68bb332d3a859752bd435c68df42c40bbc9d09814b5881e5ce4611fc69",
+      "fetchedAt": "2026-12-27T11:33:08.251Z"
+    },
+    {
+      "id": "plastic-waste-per-capita",
+      "file": "plastic-waste-per-capita.json",
+      "category": "plastics",
+      "title": "Per Capita Plastic Waste Generation",
+      "recordCount": 14,
+      "entityCount": 14,
+      "yearRange": {
+        "min": 2010,
+        "max": 2010
+      },
+      "license": "CC-BY-4.0",
+      "sha256": "7f8a738245cd3e74deda989f90ae747d0cdcf57e60bdac87061f9410c16ca5a8",
+      "fetchedAt": "2026-12-27T11:33:11.082Z"
     }
   ]
 }

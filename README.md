@@ -14,8 +14,8 @@ Designed to plug directly into a static-first **Next.js (App Router)** site host
 - `src/lib/load-data.ts` — Typed filesystem loaders (`getAllTopics`, `getTopicBySlug`, `getTopicsByCategory`, `getDatasetById`, `getDatasetManifest`) ready for Next.js Server Components and `generateStaticParams`.
 - `scripts/sync-datasets.ts` — Fetches live CSV + metadata JSON from open-data providers, normalizes and validates them, and writes snapshots + SHA-256 `manifest.json` into `data/datasets/`.
 - `scripts/validate-content.ts` — CI / pre-build check validating all dataset checksums, topic schemas, and cross-references between topic charts/metrics and dataset entities/series.
-- `data/datasets/` — 19 live-synced CC BY open datasets (~1.14 MB total, well within Vercel Hobby static limits).
-- `data/topics/` — 10 curated flagship topics spanning Food & Animal Welfare, Fashion & Labor, Tech & Electronics, and Plastics & Packaging.
+- `data/datasets/` — 25 live-synced CC BY open datasets (~1.37 MB total, well within Vercel Hobby static limits).
+- `data/topics/` — 15 curated flagship topics spanning Food & Animal Welfare (7), Fashion & Labor (3), Tech & Electronics (3), and Plastics & Packaging (2).
 
 ## Commands
 
@@ -55,6 +55,12 @@ pnpm check
 | `deforestation-by-commodity` | `food` | Singh & Persson (2026) (2001–2023) |
 | `fish-stocks-status` | `food` | UN FAO (1974–2023) |
 | `capture-vs-aquaculture` | `food` | UN FAO via World Bank (1960–2024) |
+| `data-centers-electricity-share` | `tech` | International Energy Agency (IEA) (2020–2025) |
+| `electricity-generation-mix` | `tech` | Ember & Energy Institute (1985–2025) |
+| `lithium-production` | `tech` | Energy Institute Statistical Review of World Energy (1995–2025) |
+| `ocean-plastic-emissions` | `plastics` | Meijer et al. (2021), *Science Advances* |
+| `plastic-waste-per-capita` | `plastics` | Jambeck et al. (2015), *Science* |
+| `freshwater-stress` | `fashion` | UN FAO (2000–2023) |
 
 ## Adding a New Dataset or Topic
 

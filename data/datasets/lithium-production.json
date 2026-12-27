@@ -1,0 +1,4513 @@
+{
+  "id": "lithium-production",
+  "title": "Global Mined Lithium Production (1995–2025)",
+  "description": "Annual mined lithium production in tonnes across major producing countries and global regions powering EV and gadget batteries.",
+  "category": "tech",
+  "provenance": {
+    "provider": "our-world-in-data",
+    "sourceUrl": "https://ourworldindata.org/grapher/lithium-production",
+    "dataUrl": "https://ourworldindata.org/grapher/lithium-production.csv?v=1&csvType=full&useColumnShortNames=false",
+    "metadataUrl": "https://ourworldindata.org/grapher/lithium-production.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "attribution": "Energy Institute – Statistical Review of World Energy (2026)",
+    "license": "CC-BY-4.0",
+    "fetchedAt": "2026-12-27T11:33:10.705Z",
+    "sourceLastUpdated": "2026-06-30"
+  },
+  "yearRange": {
+    "min": 1995,
+    "max": 2025
+  },
+  "entities": [
+    "Argentina",
+    "Asia",
+    "Australia",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "China",
+    "Europe",
+    "High-income countries",
+    "Lower-middle-income countries",
+    "North America",
+    "Oceania",
+    "Portugal",
+    "South America",
+    "United States",
+    "Upper-middle-income countries",
+    "World",
+    "Zimbabwe"
+  ],
+  "series": [
+    {
+      "key": "lithiumTonnes",
+      "label": "Lithium production",
+      "unit": "tonnes"
+    }
+  ],
+  "records": [
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 8
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 8
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 8
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 1130
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 200
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 200
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 200
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 946
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 960
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 1970
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 1980
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 2900
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 3000
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 3170
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 2220
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 2950
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 2950
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 2700
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 2500
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 3200
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 3600
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 5800
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 5700
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 6400
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 6300
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 5900
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 5966.9123
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 6377.9364000000005
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 8630
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 13800
+      }
+    },
+    {
+      "entity": "Argentina",
+      "code": "ARG",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 23000
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 320
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 2800
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 2900
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 3000
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 2300
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 2500
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 2630
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 2820
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 2820
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 3010
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 3290
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 3760
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 3950
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 4140
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 4500
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 4700
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 2300
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 2000
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 2300
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 6800
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 7100
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 10800
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 13300
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 14000
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 22600
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 35700
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 41400
+      }
+    },
+    {
+      "entity": "Asia",
+      "code": "OWID_ASI",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 62000
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 2233.4814
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 3882.1355999999996
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 1576.6063
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 1179.9950999999999
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 1505.7013
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 1825.6938
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 2225.7889999999998
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 2204.2165
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 3500
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 3301.4052
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 4839.464999999999
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 6190.2847
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 6836.29
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 6676.0015
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 5504.1165
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 8465.379
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 11700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 12700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 10117.35
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 12374.94
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 11928.996
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 14000
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 21300
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 57000
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 45000
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 39700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 55300
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 74700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 91700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 82700
+      }
+    },
+    {
+      "entity": "Australia",
+      "code": "AUS",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 92000
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 32
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 32
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 32
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 32
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 32
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 30
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 220
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 224
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 240
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 242
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 242
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 242
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 180
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 320
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 150
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 400
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 147.69797
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 224.93218000000002
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 269.46384
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 1047.5034
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 2171.6533
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 1420
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 1700
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 2630
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 5260
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 10200
+      }
+    },
+    {
+      "entity": "Brazil",
+      "code": "BRA",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 12000
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 660
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 690
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 1600
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 710
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 710
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 707
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 710
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 707
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 707
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 707
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 707
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 690
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 310
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 20.287454
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 66
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 200
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 0
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 520
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 3240
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 4820
+      }
+    },
+    {
+      "entity": "Canada",
+      "code": "CAN",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 5600
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 2000
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 2663.6677
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 4554.5335
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 5462.648999999999
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 5705.1554
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 6737.877
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 5883.362
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 6620.0967
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 7827.012500000001
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 8340.688999999998
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 8205.998
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 8877.119
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 10320.197
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 9818.884
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 5117.530000000001
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 8879.804999999998
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 11890.828000000001
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 12325.488
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 10505.053
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 10834.172
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 9809.592
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 13595.976
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 14233.599
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 16974.504
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 19241.287
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 21630.358
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 28242
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 48821.04
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 48098.717000000004
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 55836
+      }
+    },
+    {
+      "entity": "Chile",
+      "code": "CHL",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 63812.572
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 320
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 2800
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 2900
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 3000
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 2300
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 2400
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 2500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 2630
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 2820
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 2820
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 3010
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 3290
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 3760
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 3950
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 4140
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 4500
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 4700
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 2300
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 2000
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 2300
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 6800
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 7100
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 10800
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 13300
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 14000
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 22600
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 35700
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 41400
+      }
+    },
+    {
+      "entity": "China",
+      "code": "CHN",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 62000
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 180
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 222.92999999999998
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 140.28
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 173.565
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 244.875
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 369.09
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 430.44
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 392.775
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 427.45933
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 521.32004
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 523.3165600000001
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 560.384
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 601.635
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 563.0118
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 310.47
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 299.10179999999997
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 261.885
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 256.79928
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 386.37
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 761.1492
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 1152.2738
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 898.67806
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 347.775
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "Europe",
+      "code": "OWID_EUR",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 8553.481
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 11395.803
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 11911.139500000001
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 9002.644
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 9643.786
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 10913.850999999999
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 10482.716
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 11276.188
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 13906.102
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 14279.534
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 15645.239
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 17701.861999999997
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 19884.808
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 19208.202
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 12992.029999999999
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 18946.82
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 25153.84
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 26335.958000000002
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 21791.504
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 24391.285
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 22895.388
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 28882.345
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 37260.746
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 78426.78
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 66239.97
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 62578.133
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 85381.23
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 125035.94
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 144033.62000000002
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 144656.56000000003
+      }
+    },
+    {
+      "entity": "High-income countries",
+      "code": "OWID_HIC",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 163107.67
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 520
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 500
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 740
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 640
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 480
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 240
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 260
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 600
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 300
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 500
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 400
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 470
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 470
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 1060
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 800
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 1600
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 1200
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 417
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 710
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 1030
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 14900
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 20000
+      }
+    },
+    {
+      "entity": "Lower-middle-income countries",
+      "code": "OWID_LMC",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 28000
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 4160
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 4690
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 5600
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 2200
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 2210
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 2210
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 2200
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 2207
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 2210
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 2207
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 2207
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 2207
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 2207
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 2190
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 1810
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 870
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 920.28743
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 965.99996
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 3300.0002
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 1100
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 939.234
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 1134.9077
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 3854.9078
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 5740.5634
+      }
+    },
+    {
+      "entity": "North America",
+      "code": "OWID_NAM",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 6915.0896
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 2233.4814
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 3882.1355999999996
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 1576.6063
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 1179.9950999999999
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 1505.7013
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 1825.6938
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 2225.7889999999998
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 2204.2165
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 3500
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 3301.4052
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 4839.464999999999
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 6190.2847
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 6836.29
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 6676.0015
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 5504.1165
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 8465.379
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 11700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 12700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 10117.35
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 12374.94
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 11928.996
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 14000
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 21300
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 57000
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 45000
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 39700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 55300
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 74700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 91700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 82700
+      }
+    },
+    {
+      "entity": "Oceania",
+      "code": "OWID_OCE",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 92000
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 180
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 160
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 222.92999999999998
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 140.28
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 173.565
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 244.875
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 369.09
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 430.44
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 392.775
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 427.45933
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 521.32004
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 523.3165600000001
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 560.384
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 601.635
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 563.0118
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 310.47
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 299.10179999999997
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 261.885
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 256.79928
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 386.37
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 761.1492
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 1152.2738
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 898.67806
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 347.775
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "Portugal",
+      "code": "PRT",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 380
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 2040
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 2703.6676
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 4594.5334
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 6624.648999999999
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 5937.1552
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 6967.8769999999995
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 6303.362
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 7790.096799999999
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 9027.013
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 10552.689
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 10427.999
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 12019.119
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 13500.197
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 13148.884
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 7497.530000000001
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 11989.804
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 15160.829
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 15175.488
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 13405.052
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 14194.172
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 13557.29
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 19620.909
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 20203.061999999998
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 24422.009
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 27712.94
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 28950.357
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 35908.913
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 57828.98
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 61988.71599999999
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 79836
+      }
+    },
+    {
+      "entity": "South America",
+      "code": "OWID_SAM",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 98812.58
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 3500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 4000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 4000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 1500
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 870
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 939.234
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 614.9077
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 614.9077
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 920.563
+      }
+    },
+    {
+      "entity": "United States",
+      "code": "USA",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 1315.0900000000001
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 359.99998
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 2840
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 2940
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 4162
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 2532
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 2630
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 2820.0002
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 3570.0002
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 3700
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 4842
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 5042
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 5962
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 6190
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 6620
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 6140
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 7060
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 7410
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 7350
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 7600
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 5660
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 5747.697999999999
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 8324.932
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 12769.464
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 14547.503
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 19271.654000000002
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 20620
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 21666.912
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 31607.936999999998
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 49590
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 65400.00000000001
+      }
+    },
+    {
+      "entity": "Upper-middle-income countries",
+      "code": "OWID_UMC",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 97000
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 9485.481
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 14783.803
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 15591.14
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 14192.644
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 12875.787
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 14283.851
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 14002.716
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 15486.188
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 18086.102
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 19361.534
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 20947.239
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 24263.863
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 26374.807
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 26328.201
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 19532.03
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 26476.818000000003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 33033.84
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 34745.956
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 30391.504
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 30951.284
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 29543.085000000003
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 38217.278
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 50850.212
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 95104.28
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 86881.62
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 83695.14
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 107879.66
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 157979.7
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 212321.69
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 234144.36000000002
+      }
+    },
+    {
+      "entity": "World",
+      "code": "OWID_WRL",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 292300.72000000003
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 1995,
+      "values": {
+        "lithiumTonnes": 520
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 1996,
+      "values": {
+        "lithiumTonnes": 500
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 1997,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 1998,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 1999,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2000,
+      "values": {
+        "lithiumTonnes": 740
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2001,
+      "values": {
+        "lithiumTonnes": 700
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2002,
+      "values": {
+        "lithiumTonnes": 640
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2003,
+      "values": {
+        "lithiumTonnes": 480
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2004,
+      "values": {
+        "lithiumTonnes": 240
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2005,
+      "values": {
+        "lithiumTonnes": 260
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2006,
+      "values": {
+        "lithiumTonnes": 600
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2007,
+      "values": {
+        "lithiumTonnes": 300
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2008,
+      "values": {
+        "lithiumTonnes": 500
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2009,
+      "values": {
+        "lithiumTonnes": 400
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2010,
+      "values": {
+        "lithiumTonnes": 470
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2011,
+      "values": {
+        "lithiumTonnes": 470
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2012,
+      "values": {
+        "lithiumTonnes": 1060
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2013,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2014,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2015,
+      "values": {
+        "lithiumTonnes": 900
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2016,
+      "values": {
+        "lithiumTonnes": 1000
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2017,
+      "values": {
+        "lithiumTonnes": 800
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2018,
+      "values": {
+        "lithiumTonnes": 1600
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2019,
+      "values": {
+        "lithiumTonnes": 1200
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2020,
+      "values": {
+        "lithiumTonnes": 417
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2021,
+      "values": {
+        "lithiumTonnes": 710
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2022,
+      "values": {
+        "lithiumTonnes": 1030
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2023,
+      "values": {
+        "lithiumTonnes": 14900
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2024,
+      "values": {
+        "lithiumTonnes": 20000
+      }
+    },
+    {
+      "entity": "Zimbabwe",
+      "code": "ZWE",
+      "year": 2025,
+      "values": {
+        "lithiumTonnes": 28000
+      }
+    }
+  ]
+}

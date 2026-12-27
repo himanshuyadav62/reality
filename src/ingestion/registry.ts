@@ -512,4 +512,175 @@ export const OWID_DATASET_REGISTRY: OwidDatasetSpec[] = [
     fallbackAttribution:
       "Food and Agriculture Organization of the United Nations (FAO) via World Bank – processed by Our World in Data",
   },
+  {
+    id: "data-centers-electricity-share",
+    owidSlug: "data-centers-share-electricity-demand",
+    title: "Share of Total Electricity Demand Coming from Data Centers",
+    description:
+      "Percentage of total regional and national electricity consumption used by cloud and AI data centers.",
+    category: "tech",
+    columns: [
+      {
+        csvColumn: "Share of total electricity demand coming from data centers",
+        key: "dataCenterSharePct",
+        label: "Data center share of electricity demand",
+        unit: "%",
+      },
+    ],
+    fallbackAttribution:
+      "International Energy Agency (IEA) – processed by Our World in Data",
+  },
+  {
+    id: "electricity-generation-mix",
+    owidSlug: "elec-fossil-nuclear-renewables",
+    title: "Electricity Generation by Source (Fossil Fuels, Renewables, Nuclear)",
+    description:
+      "Annual electricity generation in terawatt-hours (TWh) across fossil fuels, renewables, and nuclear power worldwide and in major economies.",
+    category: "tech",
+    entities: [
+      "World",
+      "United States",
+      "China",
+      "European Union (27)",
+      "India",
+      "Germany",
+      "United Kingdom",
+      "Japan",
+      "Brazil",
+      "Africa",
+      "Asia",
+      "Europe",
+    ],
+    minYear: 1985,
+    columns: [
+      { csvColumn: "Fossil fuels", key: "fossilTwh", label: "Fossil fuels", unit: "TWh" },
+      { csvColumn: "Renewables", key: "renewablesTwh", label: "Renewables", unit: "TWh" },
+      { csvColumn: "Nuclear", key: "nuclearTwh", label: "Nuclear", unit: "TWh" },
+    ],
+    fallbackAttribution:
+      "Ember & Energy Institute – processed by Our World in Data",
+  },
+  {
+    id: "lithium-production",
+    owidSlug: "lithium-production",
+    title: "Global Mined Lithium Production (1995–2025)",
+    description:
+      "Annual mined lithium production in tonnes across major producing countries and global regions powering EV and gadget batteries.",
+    category: "tech",
+    columns: [
+      {
+        csvColumn: "Lithium Production",
+        key: "lithiumTonnes",
+        label: "Lithium production",
+        unit: "tonnes",
+      },
+    ],
+    fallbackAttribution:
+      "Energy Institute Statistical Review of World Energy (2026) – processed by Our World in Data",
+  },
+  {
+    id: "ocean-plastic-emissions",
+    owidSlug: "plastic-waste-emitted-to-the-ocean",
+    title: "Annual Plastic Waste Emitted to the Ocean",
+    description:
+      "Estimated annual tonnes of plastic waste entering the ocean by continent and major emitting or high-consumption countries (excluding exported waste).",
+    category: "plastics",
+    entities: [
+      "Asia",
+      "Africa",
+      "South America",
+      "North America",
+      "Europe",
+      "Oceania",
+      "Philippines",
+      "India",
+      "Malaysia",
+      "China",
+      "Indonesia",
+      "Brazil",
+      "Vietnam",
+      "Bangladesh",
+      "Thailand",
+      "Nigeria",
+      "United States",
+      "United Kingdom",
+      "Japan",
+    ],
+    columns: [
+      {
+        csvColumn: "Plastic waste emitted to the ocean",
+        key: "oceanPlasticTonnes",
+        label: "Plastic emitted to ocean",
+        unit: "tonnes",
+      },
+    ],
+    fallbackAttribution:
+      "Meijer et al. (2021), Science Advances – processed by Our World in Data",
+  },
+  {
+    id: "plastic-waste-per-capita",
+    owidSlug: "plastic-waste-per-capita",
+    title: "Per Capita Plastic Waste Generation",
+    description:
+      "Daily plastic waste generated per person (kg/day) across major high- and middle-income economies.",
+    category: "plastics",
+    entities: [
+      "United States",
+      "United Kingdom",
+      "Germany",
+      "France",
+      "Japan",
+      "Australia",
+      "Canada",
+      "China",
+      "India",
+      "Brazil",
+      "Indonesia",
+      "Philippines",
+      "Nigeria",
+      "South Africa",
+    ],
+    columns: [
+      {
+        csvColumn: "Per capita plastic waste",
+        key: "plasticWasteKgPerDay",
+        label: "Per capita plastic waste",
+        unit: "kg/person/day",
+      },
+    ],
+    fallbackAttribution:
+      "Jambeck et al. (2015), Science – processed by Our World in Data",
+  },
+  {
+    id: "freshwater-stress",
+    owidSlug: "freshwater-withdrawals-as-a-share-of-internal-resources",
+    title: "Freshwater Withdrawals as a Share of Internal Renewable Resources",
+    description:
+      "National water stress (%) across major cotton-, textile-, and agriculture-producing countries; values over 75% indicate high stress and over 100% indicate critical aquifer depletion.",
+    category: "fashion",
+    entities: [
+      "World",
+      "Uzbekistan",
+      "Pakistan",
+      "Egypt",
+      "India",
+      "China",
+      "Turkey",
+      "United States",
+      "Australia",
+      "Bangladesh",
+      "Brazil",
+    ],
+    columns: [
+      {
+        csvColumn:
+          "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%) - No breakdown",
+        key: "waterStressPct",
+        label: "Freshwater stress",
+        unit: "%",
+      },
+    ],
+    fallbackAttribution:
+      "Food and Agriculture Organization of the United Nations (FAO) – processed by Our World in Data",
+  },
 ];
