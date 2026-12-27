@@ -5,7 +5,7 @@ import {
   NormalizedDatasetSchema,
   type Topic,
   TopicSchema,
-} from "../src/schema/index.js";
+} from "../src/schema/index";
 
 function makeValidTopic(): Topic {
   return {

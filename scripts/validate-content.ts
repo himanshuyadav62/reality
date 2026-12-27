@@ -6,8 +6,8 @@ import {
   getAllTopics,
   getDataPaths,
   getDatasetManifest,
-} from "../src/lib/load-data.js";
-import type { NormalizedDataset } from "../src/schema/index.js";
+} from "../src/lib/load-data";
+import type { NormalizedDataset } from "../src/schema/index";
 
 async function main() {
   const paths = getDataPaths();

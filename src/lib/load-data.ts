@@ -8,28 +8,32 @@ import {
   NormalizedDatasetSchema,
   type Topic,
   TopicSchema,
-} from "../schema/index.js";
+} from "../schema/index";
 
-const DEFAULT_DATA_DIR = path.resolve(process.cwd(), "data");
-
-export function getDataPaths(dataDir = DEFAULT_DATA_DIR) {
+export function getDataPaths(dataDir?: string) {
+  const root = dataDir ?? path.join(process.cwd(), "data");
   return {
-    root: dataDir,
-    topicsDir: path.join(dataDir, "topics"),
-    datasetsDir: path.join(dataDir, "datasets"),
-    manifestPath: path.join(dataDir, "datasets", "manifest.json"),
+    root,
+    topicsDir: path.join(root, "topics"),
+    datasetsDir: path.join(root, "datasets"),
+    manifestPath: path.join(root, "datasets", "manifest.json"),
   };
 }
 
-export async function getAllTopics(dataDir = DEFAULT_DATA_DIR): Promise<Topic[]> {
-  const { topicsDir } = getDataPaths(dataDir);
-  const files = (await readdir(topicsDir))
+export async function getAllTopics(dataDir?: string): Promise<Topic[]> {
+  const topicsDir = dataDir
+    ? path.join(dataDir, "topics")
+    : path.join(process.cwd(), "data", "topics");
+  const files = (await readdir(/*turbopackIgnore: true*/ topicsDir))
     .filter((name) => name.endsWith(".json"))
     .sort((a, b) => a.localeCompare(b));
 
   const topics = await Promise.all(
     files.map(async (file) => {
-      const raw = await readFile(path.join(topicsDir, file), "utf8");
+      const raw = await readFile(
+        /*turbopackIgnore: true*/ path.join(topicsDir, file),
+        "utf8",
+      );
       const parsed = TopicSchema.parse(JSON.parse(raw));
       const expectedFile = `${parsed.slug}.json`;
       if (file !== expectedFile) {
@@ -46,12 +50,13 @@ export async function getAllTopics(dataDir = DEFAULT_DATA_DIR): Promise<Topic[]>
 
 export async function getTopicBySlug(
   slug: string,
-  dataDir = DEFAULT_DATA_DIR,
+  dataDir?: string,
 ): Promise<Topic | null> {
-  const { topicsDir } = getDataPaths(dataDir);
-  const filePath = path.join(topicsDir, `${slug}.json`);
+  const filePath = dataDir
+    ? path.join(dataDir, "topics", `${slug}.json`)
+    : path.join(process.cwd(), "data", "topics", `${slug}.json`);
   try {
-    const raw = await readFile(filePath, "utf8");
+    const raw = await readFile(/*turbopackIgnore: true*/ filePath, "utf8");
     return TopicSchema.parse(JSON.parse(raw));
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") {
@@ -63,7 +68,7 @@ export async function getTopicBySlug(
 
 export async function getTopicsByCategory(
   category: Category,
-  dataDir = DEFAULT_DATA_DIR,
+  dataDir?: string,
 ): Promise<Topic[]> {
   const all = await getAllTopics(dataDir);
   return all.filter((topic) => topic.category === category);
@@ -71,12 +76,13 @@ export async function getTopicsByCategory(
 
 export async function getDatasetById(
   id: string,
-  dataDir = DEFAULT_DATA_DIR,
+  dataDir?: string,
 ): Promise<NormalizedDataset | null> {
-  const { datasetsDir } = getDataPaths(dataDir);
-  const filePath = path.join(datasetsDir, `${id}.json`);
+  const filePath = dataDir
+    ? path.join(dataDir, "datasets", `${id}.json`)
+    : path.join(process.cwd(), "data", "datasets", `${id}.json`);
   try {
-    const raw = await readFile(filePath, "utf8");
+    const raw = await readFile(/*turbopackIgnore: true*/ filePath, "utf8");
     return NormalizedDatasetSchema.parse(JSON.parse(raw));
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") {
@@ -87,25 +93,32 @@ export async function getDatasetById(
 }
 
 export async function getAllDatasets(
-  dataDir = DEFAULT_DATA_DIR,
+  dataDir?: string,
 ): Promise<NormalizedDataset[]> {
-  const { datasetsDir } = getDataPaths(dataDir);
-  const files = (await readdir(datasetsDir))
+  const datasetsDir = dataDir
+    ? path.join(dataDir, "datasets")
+    : path.join(process.cwd(), "data", "datasets");
+  const files = (await readdir(/*turbopackIgnore: true*/ datasetsDir))
     .filter((name) => name.endsWith(".json") && name !== "manifest.json")
     .sort((a, b) => a.localeCompare(b));
 
   return Promise.all(
     files.map(async (file) => {
-      const raw = await readFile(path.join(datasetsDir, file), "utf8");
+      const raw = await readFile(
+        /*turbopackIgnore: true*/ path.join(datasetsDir, file),
+        "utf8",
+      );
       return NormalizedDatasetSchema.parse(JSON.parse(raw));
     }),
   );
 }
 
 export async function getDatasetManifest(
-  dataDir = DEFAULT_DATA_DIR,
+  dataDir?: string,
 ): Promise<DatasetManifest> {
-  const { manifestPath } = getDataPaths(dataDir);
-  const raw = await readFile(manifestPath, "utf8");
+  const manifestPath = dataDir
+    ? path.join(dataDir, "datasets", "manifest.json")
+    : path.join(process.cwd(), "data", "datasets", "manifest.json");
+  const raw = await readFile(/*turbopackIgnore: true*/ manifestPath, "utf8");
   return DatasetManifestSchema.parse(JSON.parse(raw));
 }

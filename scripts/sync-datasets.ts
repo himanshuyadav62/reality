@@ -1,13 +1,13 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { fetchOwidDataset } from "../src/ingestion/owid.js";
-import { OWID_DATASET_REGISTRY } from "../src/ingestion/registry.js";
+import { fetchOwidDataset } from "../src/ingestion/owid";
+import { OWID_DATASET_REGISTRY } from "../src/ingestion/registry";
 import {
   type DatasetManifest,
   type DatasetManifestEntry,
   DatasetManifestSchema,
-} from "../src/schema/index.js";
+} from "../src/schema/index";
 
 interface CliOptions {
   dryRun: boolean;

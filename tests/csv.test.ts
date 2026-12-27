@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { parseCsv } from "../src/ingestion/csv.js";
+import { parseCsv } from "../src/ingestion/csv";
 
 describe("parseCsv", () => {
   it("parses standard CSV rows and trims headers", () => {

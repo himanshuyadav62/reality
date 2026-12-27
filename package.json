@@ -1,10 +1,13 @@
 {
-  "name": "reality-data",
-  "version": "0.1.0",
+  "name": "reality",
+  "version": "0.2.0",
   "private": true,
-  "description": "Data schemas, open-dataset ingestion scripts, and validated content for the Reality (Surface vs. Reality) web project.",
+  "description": "Reality (Surface vs. Reality) — interactive data journalism revealing the documented human, animal, and environmental costs behind everyday things.",
   "type": "module",
   "scripts": {
+    "dev": "next dev",
+    "build": "pnpm validate && next build",
+    "start": "next start",
     "sync:data": "tsx scripts/sync-datasets.ts",
     "sync:data:dry": "tsx scripts/sync-datasets.ts --dry-run",
     "validate": "tsx scripts/validate-content.ts",
@@ -13,10 +16,21 @@
     "check": "pnpm typecheck && pnpm validate && pnpm test"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
     "zod": "^3.24.2"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^22.10.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3"
   }

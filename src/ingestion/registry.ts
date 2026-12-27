@@ -1,4 +1,4 @@
-import type { OwidDatasetSpec } from "./owid.js";
+import type { OwidDatasetSpec } from "./owid";
 
 /**
  * Curated open datasets spanning Food & Animal Welfare, Fashion & Labor,

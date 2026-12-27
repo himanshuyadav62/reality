@@ -7,7 +7,7 @@ import {
   IsoDateSchema,
   MediaAssetSchema,
   SlugSchema,
-} from "./common.js";
+} from "./common";
 
 export const CitedFactSchema = z.object({
   statement: z.string().min(10).max(400),

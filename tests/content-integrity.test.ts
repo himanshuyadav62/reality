@@ -7,7 +7,7 @@ import {
   getDatasetManifest,
   getTopicBySlug,
   getTopicsByCategory,
-} from "../src/lib/load-data.js";
+} from "../src/lib/load-data";
 
 describe("synced datasets and curated topics integrity", () => {
   it("loads all synced datasets and matches manifest", async () => {

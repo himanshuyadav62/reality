@@ -4,8 +4,8 @@ import {
   type DatasetSeriesMeta,
   type NormalizedDataset,
   NormalizedDatasetSchema,
-} from "../schema/index.js";
-import { parseCsv } from "./csv.js";
+} from "../schema/index";
+import { parseCsv } from "./csv";
 
 export interface OwidColumnMapping {
   csvColumn: string;

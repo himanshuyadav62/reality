@@ -4,7 +4,7 @@ import {
   HttpsUrlSchema,
   LicenseSchema,
   SlugSchema,
-} from "./common.js";
+} from "./common";
 
 export const DatasetSeriesMetaSchema = z.object({
   key: z.string().min(1),

@@ -1,69 +1,57 @@
 # reality
 
-Data layer, strict TypeScript/Zod schemas, and automated open-dataset ingestion pipeline for the **Reality** ("Surface vs. Reality") web project—revealing the documented human, animal, and environmental reality behind everyday products.
+An interactive open-data web app revealing the documented animal, human, and environmental realities behind everyday food, fashion, tech, and plastics—built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Recharts**, and **Zod**, and optimized for **Vercel's Hobby plan**.
 
-Designed to plug directly into a static-first **Next.js (App Router)** site hosted on **Vercel**.
+## Features
+
+- **Surface vs. Reality Interactive Archive (`/`)**: Above-the-fold curtain preview, category filters, instant search, per-card and global **Reveal Reality** toggles across 15 everyday investigations.
+- **Topic Deep-Dive Dossiers (`/topics/[slug]`)**: Statically pre-rendered (`generateStaticParams`) with consent-first content warnings, interactive Surface-vs-Reality reveal, key verified metrics, interactive Recharts visualizations driven by live-synced open datasets, stage-by-stage supply-chain timelines, constructive alternatives, and numbered primary citations.
+- **Pre-Rendered Social Share Cards (`/topics/[slug]/opengraph-image`)**: 1200×630 PNG Open Graph cards generated at build time for every topic.
+- **A Day in Your Life (`/daily-life`)**: Interactive daily routine builder mapping ordinary habits to their connected supply chains.
+- **Data & Methodology (`/methodology`)**: Editorial standards and live table of all **25 synced CC BY datasets** with SHA-256 verification hashes and primary source links.
+- **Vercel Hobby Optimizations**: Full static pre-rendering (`35/35` routes), `images: { unoptimized: true }` to avoid the 5,000/mo image transformation cap, `@vercel/analytics` wired in `src/app/layout.tsx`, and total dataset snapshots kept at ~1.37 MB.
 
 ## Structure
 
-- `src/schema/` — Strict Zod schemas and inferred TypeScript types:
-  - `common.ts` — Categories (`food`, `fashion`, `tech`, `plastics`), licenses, content warnings, citations, and media attribution.
-  - `dataset.ts` — `NormalizedDatasetSchema` and `DatasetManifestSchema` for open-data snapshots.
-  - `topic.ts` — `TopicSchema` enforcing internal referential integrity (all `citationId` references must exist, supply-chain steps are sequential, graphic media requires `contentWarning.required` and `blurMediaByDefault`).
-- `src/ingestion/` — Zero-dependency RFC-4180 CSV parser (`csv.ts`), Our World in Data Chart Data API fetcher (`owid.ts`), and declarative dataset registry (`registry.ts`).
-- `src/lib/load-data.ts` — Typed filesystem loaders (`getAllTopics`, `getTopicBySlug`, `getTopicsByCategory`, `getDatasetById`, `getDatasetManifest`) ready for Next.js Server Components and `generateStaticParams`.
-- `scripts/sync-datasets.ts` — Fetches live CSV + metadata JSON from open-data providers, normalizes and validates them, and writes snapshots + SHA-256 `manifest.json` into `data/datasets/`.
-- `scripts/validate-content.ts` — CI / pre-build check validating all dataset checksums, topic schemas, and cross-references between topic charts/metrics and dataset entities/series.
-- `data/datasets/` — 25 live-synced CC BY open datasets (~1.37 MB total, well within Vercel Hobby static limits).
-- `data/topics/` — 15 curated flagship topics spanning Food & Animal Welfare (7), Fashion & Labor (3), Tech & Electronics (3), and Plastics & Packaging (2).
+- `src/app/` — Next.js App Router pages, layout, global styles, and static Open Graph image route.
+- `src/components/` — Interactive client components (`HeroSpotlight`, `TopicExplorer`, `SurfaceRealityReveal`, `DatasetChart`, `DailyLifeExplorer`) and layout chrome.
+- `src/schema/` — Strict Zod schemas (`common.ts`, `dataset.ts`, `topic.ts`) enforcing citation integrity, sequential supply-chain stages, and content-warning safeguards.
+- `src/ingestion/` — RFC-4180 CSV parser (`csv.ts`), Our World in Data Chart Data API fetcher (`owid.ts`), and declarative 25-dataset registry (`registry.ts`).
+- `src/lib/` — Typed filesystem loaders (`load-data.ts`) and number/category formatters (`format.ts`).
+- `scripts/` — `sync-datasets.ts` (live open-data sync + SHA-256 manifest) and `validate-content.ts` (pre-build integrity validator).
+- `data/datasets/` — 25 live-synced CC BY open datasets (~1.37 MB total).
+- `data/topics/` — 15 curated flagship topics across Food & Animal Welfare (7), Fashion & Labor (3), Tech & Electronics (3), and Plastics & Packaging (2).
 
 ## Commands
 
 ```bash
 pnpm install
 
-# Refresh all open dataset snapshots from live sources
+# Run local Next.js dev server
+pnpm dev
+
+# Validate all datasets & topics, then build production static bundle
+pnpm build
+
+# Refresh all 25 open dataset snapshots from live sources
 pnpm sync:data
 
 # Preview a single dataset sync without writing files
-pnpm sync:data -- --dry-run --only=animals-slaughtered-for-meat
+pnpm sync:data --dry-run --only=animals-slaughtered-for-meat
 
 # Run TypeScript check, cross-file content validation, and unit/integrity tests
 pnpm check
 ```
 
-## Datasets Included
+## Deploying on Vercel (Hobby Plan)
 
-| Dataset ID | Category | Primary Source (via Our World in Data, CC BY) |
-| :--- | :--- | :--- |
-| `animals-slaughtered-for-meat` | `food` | UN FAO (1961–2024) |
-| `laying-hens-housing` | `food` | European Commission, USDA, Defra, Welfare Footprint Institute |
-| `hen-pain-by-system` | `food` | Welfare Footprint Institute (2021) |
-| `food-emissions-supply-chain` | `food` | Poore & Nemecek (2018), *Science* |
-| `plastic-use-by-sector` | `fashion` | OECD Global Plastics Outlook (1990–2019) |
-| `child-labor-prevalence` | `fashion` | ILO & UNICEF (2000–2024) |
-| `child-labor-by-sector` | `fashion` | ILO & UNICEF (2024) |
-| `cobalt-production` | `tech` | Energy Institute Statistical Review of World Energy (1995–2025) |
-| `ewaste-recycling-rate` | `tech` | UNSD & UNEP (2010–2022) |
-| `global-plastics-production` | `plastics` | Geyer et al. (2017) & OECD (2022) |
-| `plastic-waste-fate-share` | `plastics` | OECD Global Plastics Outlook (2000–2019) |
-| `environmental-footprint-milks` | `food` | Poore & Nemecek (2018), *Science* |
-| `milk-production-tonnes` | `food` | UN FAO (1961–2024) |
-| `cocoa-bean-production` | `food` | UN FAO (1961–2024) |
-| `coffee-bean-production` | `food` | UN FAO (1961–2024) |
-| `palm-oil-production` | `food` | UN FAO (1961–2023) |
-| `deforestation-by-commodity` | `food` | Singh & Persson (2026) (2001–2023) |
-| `fish-stocks-status` | `food` | UN FAO (1974–2023) |
-| `capture-vs-aquaculture` | `food` | UN FAO via World Bank (1960–2024) |
-| `data-centers-electricity-share` | `tech` | International Energy Agency (IEA) (2020–2025) |
-| `electricity-generation-mix` | `tech` | Ember & Energy Institute (1985–2025) |
-| `lithium-production` | `tech` | Energy Institute Statistical Review of World Energy (1995–2025) |
-| `ocean-plastic-emissions` | `plastics` | Meijer et al. (2021), *Science Advances* |
-| `plastic-waste-per-capita` | `plastics` | Jambeck et al. (2015), *Science* |
-| `freshwater-stress` | `fashion` | UN FAO (2000–2023) |
+1. Merge this repository branch to `main`.
+2. In the [Vercel Dashboard](https://vercel.com/new), import your GitHub repository (`reality`).
+3. Keep the default Next.js settings (`Build Command: pnpm build`, `Install Command: pnpm install`).
+4. Click **Deploy** — Vercel will run `pnpm validate && next build`, pre-render all 35 static routes and Open Graph cards onto its CDN, and enable Web Analytics automatically.
 
 ## Adding a New Dataset or Topic
 
-1. Add a new `OwidDatasetSpec` entry in `src/ingestion/registry.ts` and run `pnpm sync:data`.
-2. Add a new JSON file in `data/topics/<slug>.json` matching `TopicSchema`.
-3. Run `pnpm check` to verify schemas, citations, checksums, and chart bindings.
+1. Add an `OwidDatasetSpec` entry in `src/ingestion/registry.ts` and run `pnpm sync:data`.
+2. Add a JSON file in `data/topics/<slug>.json` matching `TopicSchema`.
+3. Run `pnpm check && pnpm build` to verify schemas, citations, checksums, chart bindings, and static generation.
