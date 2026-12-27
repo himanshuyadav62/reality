@@ -3,7 +3,12 @@
   "title": "Everyday Coffee",
   "everydayObject": "A daily cup of coffee, espresso, or single-serve pod",
   "category": "food",
-  "tags": ["coffee", "deforestation", "smallholders", "emissions"],
+  "tags": [
+    "coffee",
+    "deforestation",
+    "smallholders",
+    "emissions"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -18,7 +23,16 @@
       "Coffee is just a roasted plant bean, so its climate footprint is negligible.",
       "Paying $5 for a cafe drink means the coffee farmer earns a healthy profit.",
       "Most coffee grows naturally under intact shade-grown forest canopies."
-    ]
+    ],
+    "media": {
+      "url": "/media/daily-coffee-footprint/surface.jpg",
+      "alt": "Ceramic cup of cappuccino with latte art on a cafe counter",
+      "caption": "What we see: a routine morning coffee poured in seconds at a neighborhood cafe.",
+      "credit": "Jonathan McIntosh / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappuccino_at_Sightglass_Coffee.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "High per-kilogram emissions, sun-grown forest clearing, and squeezed smallholder farmers",
@@ -36,7 +50,16 @@
         "statement": "Combined cocoa and coffee cultivation drove 3.98 million hectares of tropical forest loss between 2001 and 2023, including 117,592 hectares in 2023 alone.",
         "citationId": "owid-deforestation"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/daily-coffee-footprint/reality.jpg",
+      "alt": "Industrial concrete wet-processing separation vats filled with thousands of harvested coffee cherries",
+      "caption": "Documented reality: water-intensive industrial coffee separation vats where cherries are washed and pulped before export.",
+      "credit": "Ronchy / Wikimedia Commons (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_Processing_Seperation_vats.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -107,7 +130,9 @@
         "Indonesia",
         "Ethiopia"
       ],
-      "seriesKeys": ["coffeeTonnes"]
+      "seriesKeys": [
+        "coffeeTonnes"
+      ]
     },
     {
       "datasetId": "food-emissions-supply-chain",

@@ -3,7 +3,12 @@
   "title": "Hidden Palm Oil in Everyday Goods",
   "everydayObject": "Packaged cookies, instant noodles, shampoo, soap, or lipstick",
   "category": "food",
-  "tags": ["palm-oil", "deforestation", "biodiversity", "packaged-goods"],
+  "tags": [
+    "palm-oil",
+    "deforestation",
+    "biodiversity",
+    "packaged-goods"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -18,7 +23,16 @@
       "Palm oil is only found in cooking oil bottles, not in everyday snacks or toiletries.",
       "Swapping palm oil blindly for any other vegetable oil automatically prevents deforestation.",
       "Tropical deforestation from palm oil is an unsolvable trend that never responds to policy."
-    ]
+    ],
+    "media": {
+      "url": "/media/palm-oil-and-deforestation/surface.jpg",
+      "alt": "Brightly lit supermarket grocery aisle stocked with packaged snacks, oils, and household products",
+      "caption": "What we see: everyday packaged groceries, cosmetics, and soaps — roughly half contain palm oil derivatives.",
+      "credit": "Raysonho / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EmpressWalkLoblaws-Vivid.jpg",
+      "license": "CC0-1.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "54-fold industrial expansion that cleared over 10 million hectares of tropical forest—yet proves accountability can work",
@@ -36,7 +50,16 @@
         "statement": "Palm oil drove 10.78 million hectares of cumulative tropical deforestation from 2001 to 2023—yet annual palm-oil forest loss fell sharply to 147,967 hectares in 2023 following forest moratoria and zero-deforestation commitments.",
         "citationId": "owid-deforestation"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/palm-oil-and-deforestation/reality.jpg",
+      "alt": "Aerial photograph of a small fragment of Bornean tropical rainforest encircled by terraced industrial oil palm plantations",
+      "caption": "Documented reality: an aerial view in Borneo showing an isolated patch of native rainforest surrounded by endless rows of monoculture oil palm.",
+      "credit": "T. R. Shankar Raman / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oil_palm_and_rainforest_fragment_Borneo.JPG",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -99,16 +122,35 @@
       "title": "Explosion of Global Palm Oil Production (1961–2023)",
       "subtitle": "Annual production in tonnes shows overwhelming concentration in Indonesia and Malaysia.",
       "recommendedChart": "area",
-      "defaultEntities": ["World", "Indonesia", "Malaysia", "Thailand", "Colombia"],
-      "seriesKeys": ["palmOilTonnes"]
+      "defaultEntities": [
+        "World",
+        "Indonesia",
+        "Malaysia",
+        "Thailand",
+        "Colombia"
+      ],
+      "seriesKeys": [
+        "palmOilTonnes"
+      ]
     },
     {
       "datasetId": "deforestation-by-commodity",
       "title": "Global Commodity-Driven Deforestation Trends (2001–2023)",
       "subtitle": "Comparing palm oil against beef, soy, forestry, and cocoa/coffee—showing both historical damage and recent declines after moratoria.",
       "recommendedChart": "line",
-      "defaultEntities": ["World", "Indonesia", "Malaysia", "Brazil"],
-      "seriesKeys": ["beef", "forestry", "palmOil", "soy", "cocoaAndCoffee"]
+      "defaultEntities": [
+        "World",
+        "Indonesia",
+        "Malaysia",
+        "Brazil"
+      ],
+      "seriesKeys": [
+        "beef",
+        "forestry",
+        "palmOil",
+        "soy",
+        "cocoaAndCoffee"
+      ]
     }
   ],
   "alternatives": [

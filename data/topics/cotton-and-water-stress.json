@@ -3,7 +3,12 @@
   "title": "Conventional Cotton & Water-Stressed Textiles",
   "everydayObject": "A pair of everyday denim jeans or a '100% natural cotton' basic tee",
   "category": "fashion",
-  "tags": ["cotton", "water-stress", "textiles", "agriculture"],
+  "tags": [
+    "cotton",
+    "water-stress",
+    "textiles",
+    "agriculture"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -18,7 +23,16 @@
       "Anything labeled '100% cotton' has a low environmental footprint because it grows on plants.",
       "Cotton grows mostly from rainfall without draining local drinking water supplies.",
       "Cheap basic tees carry fewer supply-chain labor risks than flashy luxury items."
-    ]
+    ],
+    "media": {
+      "url": "/media/cotton-and-water-stress/surface.jpg",
+      "alt": "Close-up of blue woven cotton denim fabric and a copper rivet on a pair of jeans",
+      "caption": "What we see: an ordinary pair of cotton jeans — a single pair requires thousands of liters of water to grow and dye.",
+      "credit": "Marcos Andre / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_copper_rivet_on_jeans.jpg",
+      "license": "CC-BY-2.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Thirsty monocultures concentrated in critically water-stressed basins",
@@ -36,7 +50,16 @@
         "statement": "Intensive pesticide use, synthetic fertilizers, and water-heavy denim dyeing compound cotton's local ecological toll when garments are bought in bulk and worn briefly.",
         "citationId": "fashion-transparency-index"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/cotton-and-water-stress/reality.jpg",
+      "alt": "NASA satellite photograph showing the dried salt basin of the Aral Sea shrunk to a fraction of its original size",
+      "caption": "Documented reality: NASA Earth Observatory view of the desiccated Aral Sea after decades of river diversion for industrial cotton irrigation.",
+      "credit": "NASA Earth Observatory (Public Domain)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aral_Sea_August_2017.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -109,7 +132,9 @@
         "United States",
         "World"
       ],
-      "seriesKeys": ["waterStressPct"]
+      "seriesKeys": [
+        "waterStressPct"
+      ]
     },
     {
       "datasetId": "child-labor-by-sector",
@@ -122,7 +147,11 @@
         "Eastern and South-Eastern Asia (UN SDG)",
         "Sub-Saharan Africa (UN SDG)"
       ],
-      "seriesKeys": ["agriculture", "industry", "services"]
+      "seriesKeys": [
+        "agriculture",
+        "industry",
+        "services"
+      ]
     }
   ],
   "alternatives": [

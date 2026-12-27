@@ -3,7 +3,12 @@
   "title": "Everyday Chocolate & Cocoa",
   "everydayObject": "A supermarket chocolate bar, cocoa snack, or holiday candy",
   "category": "food",
-  "tags": ["chocolate", "cocoa", "deforestation", "child-labor"],
+  "tags": [
+    "chocolate",
+    "cocoa",
+    "deforestation",
+    "child-labor"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -19,7 +24,16 @@
       "Plant-based treats like dark chocolate automatically have a low climate footprint.",
       "Major confectionery brands guarantee their cocoa is free from child labor and deforestation.",
       "Cocoa farmers earn a steady share of the multi-billion-dollar retail chocolate industry."
-    ]
+    ],
+    "media": {
+      "url": "/media/chocolate-cocoa-supply-chain/surface.jpg",
+      "alt": "Broken squares of glossy dark chocolate stacked together",
+      "caption": "What we see: an inexpensive sweet treat wrapped in foil at every checkout counter.",
+      "credit": "Wikimedia Commons contributor",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate02.jpg",
+      "license": "CC-BY-SA-3.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "One of the highest-emission foods on Earth, tied to tropical forest loss and farmer poverty",
@@ -37,7 +51,16 @@
         "statement": "Between 2001 and 2023, cocoa and coffee expansion drove nearly 4.0 million hectares of tropical deforestation worldwide, while child labor remains concentrated in agriculture (60.6% globally; 19.8% overall child labor prevalence across Africa).",
         "citationId": "owid-deforestation"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/chocolate-cocoa-supply-chain/reality.jpg",
+      "alt": "Satellite view of Tai National Park rainforest in Ivory Coast surrounded on all sides by cleared plantation land",
+      "caption": "Documented reality: Copernicus satellite view showing Ivory Coast's Tai rainforest reduced to a sharp island surrounded by cleared agricultural and cocoa land.",
+      "credit": "European Space Agency (ESA)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ta%C3%AF_National_Park_in_the_Ivory_Coast_surrounded_by_plantations_ESA24058509.jpeg",
+      "license": "CC-BY-3.0",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -107,7 +130,9 @@
         "Indonesia",
         "Ecuador"
       ],
-      "seriesKeys": ["cocoaTonnes"]
+      "seriesKeys": [
+        "cocoaTonnes"
+      ]
     },
     {
       "datasetId": "deforestation-by-commodity",
@@ -122,7 +147,9 @@
         "Peru",
         "Colombia"
       ],
-      "seriesKeys": ["cocoaAndCoffee"]
+      "seriesKeys": [
+        "cocoaAndCoffee"
+      ]
     }
   ],
   "alternatives": [

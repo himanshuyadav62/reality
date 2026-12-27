@@ -3,13 +3,18 @@
   "title": "Battery-Cage Eggs",
   "everydayObject": "A carton of standard grocery-store eggs",
   "category": "food",
-  "tags": ["animal-welfare", "eggs", "battery-cages", "confinement"],
+  "tags": [
+    "animal-welfare",
+    "eggs",
+    "battery-cages",
+    "confinement"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
     "required": true,
-    "severity": "moderate",
-    "label": "Includes welfare-science estimates of chronic pain and confinement in industrial egg farming.",
+    "severity": "graphic",
+    "label": "Includes documentary photography and descriptions of battery-cage confinement and male chick culling in industrial egg production.",
     "blurMediaByDefault": true
   },
   "surface": {
@@ -19,7 +24,16 @@
       "Hens naturally lay an egg every day in comfortable coops.",
       "Because eggs do not require slaughtering the hen immediately, welfare harm is minimal.",
       "Labels like 'farm fresh' or 'natural' guarantee hens are kept out of cages."
-    ]
+    ],
+    "media": {
+      "url": "/media/battery-cage-eggs/surface.jpg",
+      "alt": "Ten brown eggs neatly arranged inside an open cardboard supermarket egg carton",
+      "caption": "What we see: a tidy cardboard carton of grocery eggs, disconnected from how hens are housed.",
+      "credit": "Ischa1 / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eierdoosmet10eierengevuld2010.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Hundreds of millions of hens spend their entire lives in wire cages smaller than a sheet of paper",
@@ -37,7 +51,16 @@
         "statement": "Male chicks hatched in egg-laying breeds cannot lay eggs and do not grow quickly enough for meat, leading to routine day-one culling in most countries.",
         "citationId": "owid-animal-welfare"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/battery-cage-eggs/reality.jpg",
+      "alt": "Laying hens packed shoulder-to-shoulder behind metal wire bars inside multi-tier industrial battery cages",
+      "caption": "Documented reality: egg-laying hens confined in stacked wire battery cages with worn feathers and almost no space to turn or spread wings.",
+      "credit": "Maqi / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battery-farm.jpg",
+      "license": "CC-BY-SA-3.0",
+      "isGraphic": true
+    }
   },
   "metrics": [
     {
@@ -100,8 +123,16 @@
       "title": "Lifetime Hours of Pain by Egg Housing System",
       "subtitle": "Comparison of annoying, hurtful, and disabling pain hours per hen across housing systems (Welfare Footprint Institute).",
       "recommendedChart": "stacked-bar",
-      "defaultEntities": ["Battery cages", "Furnished cages", "Cage-free aviary"],
-      "seriesKeys": ["annoying", "hurtful", "disabling"]
+      "defaultEntities": [
+        "Battery cages",
+        "Furnished cages",
+        "Cage-free aviary"
+      ],
+      "seriesKeys": [
+        "annoying",
+        "hurtful",
+        "disabling"
+      ]
     },
     {
       "datasetId": "laying-hens-housing",
@@ -116,7 +147,10 @@
         "China",
         "India"
       ],
-      "seriesKeys": ["inCages", "cageFree"],
+      "seriesKeys": [
+        "inCages",
+        "cageFree"
+      ],
       "note": "Latest reported year varies by country (2017–2025 depending on official statistics)."
     }
   ],

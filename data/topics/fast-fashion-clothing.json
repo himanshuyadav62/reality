@@ -3,14 +3,19 @@
   "title": "Fast-Fashion Clothing",
   "everydayObject": "A trendy $10 shirt or ultra-cheap seasonal outfit",
   "category": "fashion",
-  "tags": ["fast-fashion", "labor-rights", "synthetic-fibers", "supply-chain"],
+  "tags": [
+    "fast-fashion",
+    "labor-rights",
+    "synthetic-fibers",
+    "supply-chain"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
-    "required": false,
-    "severity": "mild",
-    "label": "Discusses labor exploitation and child labor in global agricultural and textile supply chains.",
-    "blurMediaByDefault": false
+    "required": true,
+    "severity": "moderate",
+    "label": "Includes documentary photography from the 2013 Rana Plaza garment factory disaster and data on hazardous textile labor.",
+    "blurMediaByDefault": true
   },
   "surface": {
     "headline": "Affordable, constantly refreshed personal style",
@@ -19,7 +24,16 @@
       "Low clothing prices come mainly from efficient modern automation.",
       "Most everyday garments are made from natural, biodegradable fibers.",
       "Major global brands know and audit every farm and factory making their clothes."
-    ]
+    ],
+    "media": {
+      "url": "/media/fast-fashion-clothing/surface.jpg",
+      "alt": "Brightly illuminated fast-fashion retail storefront displaying mannequins in seasonal outfits at night",
+      "caption": "What we see: gleaming retail windows rotating cheap, disposable clothing trends every few weeks.",
+      "credit": "Theekogauhl / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_Queen%27s_Road_H%26M_Department_Store_clothing_fashion_figures_night_Aug-2012.JPG",
+      "license": "CC-BY-SA-3.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Fossil-fuel plastics and opaque, low-wage global supply chains",
@@ -37,7 +51,16 @@
         "statement": "Fashion Revolution's Fashion Transparency Index shows that most of the world's 250 largest apparel brands still disclose limited evidence of living wages or full traceability down to raw-material suppliers.",
         "citationId": "fashion-transparency-index"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/fast-fashion-clothing/reality.jpg",
+      "alt": "Emergency responders and volunteers climbing ladders into the collapsed concrete floors of the Rana Plaza garment factory in Bangladesh",
+      "caption": "Documented reality: rescue efforts after the 2013 Rana Plaza garment factory collapse in Savar, Bangladesh, which killed 1,134 apparel workers.",
+      "credit": "Animesh Biswas, Aminur Rahman & Saidur Rahman Mashreky / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rescue-at-Rana-Plaza-collapse.jpg",
+      "license": "CC-BY-4.0",
+      "isGraphic": true
+    }
   },
   "metrics": [
     {
@@ -108,8 +131,15 @@
       "title": "Growth of Synthetic Plastics in Textiles vs. Other Sectors (1990–2019)",
       "subtitle": "Annual global plastic consumption in tonnes shows textiles becoming one of the fastest-growing polymer sectors.",
       "recommendedChart": "line",
-      "defaultEntities": ["World"],
-      "seriesKeys": ["textiles", "packaging", "consumerProducts", "electronics"]
+      "defaultEntities": [
+        "World"
+      ],
+      "seriesKeys": [
+        "textiles",
+        "packaging",
+        "consumerProducts",
+        "electronics"
+      ]
     },
     {
       "datasetId": "child-labor-by-sector",
@@ -122,7 +152,11 @@
         "Central and Southern Asia (UN SDG)",
         "Eastern and South-Eastern Asia (UN SDG)"
       ],
-      "seriesKeys": ["agriculture", "industry", "services"]
+      "seriesKeys": [
+        "agriculture",
+        "industry",
+        "services"
+      ]
     }
   ],
   "alternatives": [

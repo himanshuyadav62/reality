@@ -3,7 +3,12 @@
   "title": "AI Prompts & Cloud Data Centers",
   "everydayObject": "An instant AI chat query, cloud photo backup, or 4K video stream",
   "category": "tech",
-  "tags": ["ai", "data-centers", "electricity", "fossil-fuels"],
+  "tags": [
+    "ai",
+    "data-centers",
+    "electricity",
+    "fossil-fuels"
+  ],
   "publishedAt": "2026-12-27",
   "updatedAt": "2026-12-27",
   "contentWarning": {
@@ -18,7 +23,16 @@
       "Digital services and AI prompts use negligible real-world electricity.",
       "Big tech 'renewable matching' claims mean data centers already run 24/7 on zero-carbon power.",
       "Compute growth is automatically offset by chip efficiency gains."
-    ]
+    ],
+    "media": {
+      "url": "/media/ai-and-cloud-data-centers/surface.jpg",
+      "alt": "Minimalist silver laptop open on a clean desk",
+      "caption": "What we see: an effortless chat box or cloud upload that feels weightless and invisible.",
+      "credit": "Bram Naus / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_2016_(Unsplash).jpg",
+      "license": "CC0-1.0",
+      "isGraphic": false
+    }
   },
   "reality": {
     "headline": "Massive physical warehouses pulling an ever-larger slice of fossil-heavy power grids",
@@ -36,7 +50,16 @@
         "statement": "High-density AI server racks require continuous cooling—frequently drawing millions of liters of local freshwater per facility and delaying coal or gas plant retirements near hyperscale hubs.",
         "citationId": "owid-iea-datacenters"
       }
-    ]
+    ],
+    "media": {
+      "url": "/media/ai-and-cloud-data-centers/reality.jpg",
+      "alt": "Aerial view of a sprawling hyperscale cloud data center campus flanked by cooling towers, backup generators, and power substations",
+      "caption": "Documented reality: an industrial hyperscale data center complex consuming continuous utility-scale electricity and cooling water.",
+      "credit": "Tedder / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+      "license": "CC-BY-SA-4.0",
+      "isGraphic": false
+    }
   },
   "metrics": [
     {
@@ -106,15 +129,26 @@
         "World",
         "China"
       ],
-      "seriesKeys": ["dataCenterSharePct"]
+      "seriesKeys": [
+        "dataCenterSharePct"
+      ]
     },
     {
       "datasetId": "electricity-generation-mix",
       "title": "What Still Powers Global & US Electricity Grids (1985–2025)",
       "subtitle": "Annual electricity generation in TWh comparing fossil fuels, renewables, and nuclear power.",
       "recommendedChart": "area",
-      "defaultEntities": ["World", "United States", "China", "European Union (27)"],
-      "seriesKeys": ["fossilTwh", "renewablesTwh", "nuclearTwh"]
+      "defaultEntities": [
+        "World",
+        "United States",
+        "China",
+        "European Union (27)"
+      ],
+      "seriesKeys": [
+        "fossilTwh",
+        "renewablesTwh",
+        "nuclearTwh"
+      ]
     }
   ],
   "alternatives": [
