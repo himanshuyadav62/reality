@@ -3,6 +3,7 @@
 import { ArrowRight, Eye, EyeOff, ShieldAlert } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
+import { DocumentaryMedia } from "@/components/DocumentaryMedia";
 import { CATEGORY_STYLES } from "@/lib/format";
 import type { Topic } from "@/schema";
 
@@ -96,23 +97,32 @@ export function HeroSpotlight({ featuredTopics }: HeroSpotlightProps) {
           </button>
         </div>
 
-        <div className="p-5 sm:p-7">
+        <div className="p-5 sm:p-6">
           {!revealed ? (
-            <div className="space-y-5">
+            <div className="space-y-4">
+              {active.surface.media && (
+                <DocumentaryMedia
+                  media={active.surface.media}
+                  theme="surface"
+                  variant="spotlight"
+                  blurByDefault={false}
+                />
+              )}
+
               <div>
                 <p className="font-mono text-xs uppercase tracking-wider text-surface-muted">
                   Everyday Object
                 </p>
-                <p className="mt-1 font-serif text-2xl font-semibold tracking-tight text-surface-ink sm:text-3xl">
+                <p className="mt-1 font-serif text-xl font-semibold tracking-tight text-surface-ink sm:text-2xl">
                   {active.everydayObject}
                 </p>
               </div>
 
-              <div className="rounded-lg border border-surface-border bg-surface-bg/70 p-4">
+              <div className="rounded-lg border border-surface-border bg-surface-bg/70 p-3.5">
                 <p className="text-sm font-semibold text-surface-ink">
                   &ldquo;{active.surface.headline}&rdquo;
                 </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-surface-muted">
+                <p className="mt-1 text-sm leading-relaxed text-surface-muted">
                   {active.surface.summary}
                 </p>
               </div>
@@ -121,7 +131,7 @@ export function HeroSpotlight({ featuredTopics }: HeroSpotlightProps) {
                 {active.contentWarning.required ? (
                   <span className="inline-flex items-center gap-1.5 text-xs text-surface-muted">
                     <ShieldAlert className="h-3.5 w-3.5 text-amber-600" />
-                    Content notice applies when revealed
+                    Sensitive photo blurred by default
                   </span>
                 ) : (
                   <span className="text-xs text-surface-muted">
@@ -133,43 +143,52 @@ export function HeroSpotlight({ featuredTopics }: HeroSpotlightProps) {
                   onClick={() => setRevealed(true)}
                   className="inline-flex cursor-pointer items-center gap-1.5 text-sm font-semibold text-reality-accent hover:underline"
                 >
-                  See what the data shows
+                  See what sits behind it
                   <ArrowRight className="h-4 w-4" />
                 </button>
               </div>
             </div>
           ) : (
-            <div className="space-y-5">
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-                <div className="max-w-lg space-y-2">
+            <div className="space-y-4">
+              {active.reality.media && (
+                <DocumentaryMedia
+                  media={active.reality.media}
+                  theme="reality"
+                  variant="spotlight"
+                  blurByDefault={
+                    active.reality.media.isGraphic ||
+                    active.contentWarning.blurMediaByDefault
+                  }
+                  warningLabel={active.contentWarning.label}
+                />
+              )}
+
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                <div className="max-w-lg space-y-1.5">
                   <p className="font-mono text-xs uppercase tracking-wider text-reality-accent">
                     Documented Reality — {active.title}
                   </p>
-                  <p className="font-serif text-2xl font-semibold tracking-tight text-reality-ink sm:text-3xl">
+                  <p className="font-serif text-xl font-semibold tracking-tight text-reality-ink sm:text-2xl">
                     {active.reality.headline}
                   </p>
                 </div>
 
                 {leadMetric && (
-                  <div className="shrink-0 rounded-lg border border-reality-accent/40 bg-reality-accent/10 px-4 py-3 sm:text-right">
-                    <p className="font-mono text-2xl font-bold text-reality-ink sm:text-3xl">
+                  <div className="shrink-0 rounded-lg border border-reality-accent/40 bg-reality-accent/10 px-3.5 py-2.5 sm:text-right">
+                    <p className="font-mono text-2xl font-bold text-reality-ink">
                       {leadMetric.value}
                     </p>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-reality-accent">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-reality-accent">
                       {leadMetric.label}
                     </p>
                   </div>
                 )}
               </div>
 
-              <p className="text-sm leading-relaxed text-reality-muted">
-                {active.reality.summary}
-              </p>
-
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-reality-border pt-4">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-reality-border pt-3.5">
                 <span className="font-mono text-xs text-reality-muted">
-                  {active.charts.length} interactive charts &middot;{" "}
-                  {active.supplyChain.length} supply-chain stages &middot;{" "}
+                  {active.charts.length} charts &middot;{" "}
+                  {active.supplyChain.length} stages &middot;{" "}
                   {active.citations.length} citations
                 </span>
                 <Link

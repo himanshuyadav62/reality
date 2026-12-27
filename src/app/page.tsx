@@ -5,9 +5,10 @@ import { TopicExplorer } from "@/components/TopicExplorer";
 import { getAllTopics, getDatasetManifest } from "@/lib/load-data";
 
 const SPOTLIGHT_SLUGS = [
+  "battery-cage-eggs",
   "factory-farmed-meat",
   "smartphone-cobalt-and-ewaste",
-  "single-use-plastics",
+  "ocean-plastics-and-bottled-drinks",
 ];
 
 export default async function HomePage() {

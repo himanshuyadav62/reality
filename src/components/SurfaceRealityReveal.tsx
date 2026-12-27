@@ -2,6 +2,7 @@
 
 import { Eye, EyeOff, ShieldAlert } from "lucide-react";
 import { useState } from "react";
+import { DocumentaryMedia } from "@/components/DocumentaryMedia";
 import type { Topic } from "@/schema";
 
 interface SurfaceRealityRevealProps {
@@ -59,34 +60,47 @@ export function SurfaceRealityReveal({
       </div>
 
       {mode === "surface" ? (
-        <div className="grid gap-6 bg-surface-card p-6 sm:p-8 lg:grid-cols-12">
-          <div className="space-y-4 lg:col-span-7">
-            <p className="font-mono text-xs uppercase tracking-[0.16em] text-surface-muted">
-              The Surface Narrative
-            </p>
-            <h2 className="font-serif text-2xl font-semibold tracking-tight text-surface-ink sm:text-3xl">
-              &ldquo;{topic.surface.headline}&rdquo;
-            </h2>
-            <p className="text-base leading-relaxed text-surface-muted">
-              {topic.surface.summary}
-            </p>
-            <div className="pt-2">
-              <button
-                type="button"
-                onClick={() => setMode("reality")}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-reality-bg px-5 py-2.5 text-sm font-semibold text-reality-ink transition-colors hover:bg-reality-accent"
-              >
-                <Eye className="h-4 w-4" />
-                Lift the Curtain — See the Reality
-              </button>
+        <div className="space-y-6 bg-surface-card p-6 sm:p-8">
+          <div className="grid items-start gap-6 lg:grid-cols-12">
+            <div className="space-y-4 lg:col-span-6">
+              <p className="font-mono text-xs uppercase tracking-[0.16em] text-surface-muted">
+                The Surface Narrative
+              </p>
+              <h2 className="font-serif text-2xl font-semibold tracking-tight text-surface-ink sm:text-3xl">
+                &ldquo;{topic.surface.headline}&rdquo;
+              </h2>
+              <p className="text-base leading-relaxed text-surface-muted">
+                {topic.surface.summary}
+              </p>
+              <div className="pt-2">
+                <button
+                  type="button"
+                  onClick={() => setMode("reality")}
+                  className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-reality-bg px-5 py-2.5 text-sm font-semibold text-reality-ink transition-colors hover:bg-reality-accent"
+                >
+                  <Eye className="h-4 w-4" />
+                  Lift the Curtain — See the Reality
+                </button>
+              </div>
             </div>
+
+            {topic.surface.media && (
+              <div className="lg:col-span-6">
+                <DocumentaryMedia
+                  media={topic.surface.media}
+                  theme="surface"
+                  variant="full"
+                  blurByDefault={false}
+                />
+              </div>
+            )}
           </div>
 
-          <div className="rounded-xl border border-surface-border bg-surface-bg p-5 lg:col-span-5">
+          <div className="rounded-xl border border-surface-border bg-surface-bg p-5">
             <p className="font-mono text-xs uppercase tracking-wider text-surface-muted">
               Common Perceptions
             </p>
-            <ul className="mt-3 space-y-2.5">
+            <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {topic.surface.commonPerceptions.map((perception) => (
                 <li
                   key={perception}
@@ -134,24 +148,41 @@ export function SurfaceRealityReveal({
           </div>
         </div>
       ) : (
-        <div className="grid gap-6 bg-reality-bg p-6 text-reality-ink sm:p-8 lg:grid-cols-12">
-          <div className="space-y-4 lg:col-span-6">
-            <p className="font-mono text-xs uppercase tracking-[0.16em] text-reality-accent">
-              Documented Reality
-            </p>
-            <h2 className="font-serif text-2xl font-semibold tracking-tight text-reality-ink sm:text-3xl">
-              {topic.reality.headline}
-            </h2>
-            <p className="text-base leading-relaxed text-reality-muted">
-              {topic.reality.summary}
-            </p>
+        <div className="space-y-6 bg-reality-bg p-6 text-reality-ink sm:p-8">
+          <div className="grid items-start gap-6 lg:grid-cols-12">
+            <div className="space-y-4 lg:col-span-6">
+              <p className="font-mono text-xs uppercase tracking-[0.16em] text-reality-accent">
+                Documented Reality
+              </p>
+              <h2 className="font-serif text-2xl font-semibold tracking-tight text-reality-ink sm:text-3xl">
+                {topic.reality.headline}
+              </h2>
+              <p className="text-base leading-relaxed text-reality-muted">
+                {topic.reality.summary}
+              </p>
+            </div>
+
+            {topic.reality.media && (
+              <div className="lg:col-span-6">
+                <DocumentaryMedia
+                  media={topic.reality.media}
+                  theme="reality"
+                  variant="full"
+                  blurByDefault={
+                    topic.reality.media.isGraphic ||
+                    topic.contentWarning.blurMediaByDefault
+                  }
+                  warningLabel={topic.contentWarning.label}
+                />
+              </div>
+            )}
           </div>
 
-          <div className="rounded-xl border border-reality-border bg-reality-card p-5 lg:col-span-6">
+          <div className="rounded-xl border border-reality-border bg-reality-card p-5">
             <p className="font-mono text-xs uppercase tracking-wider text-reality-accent">
               Verified Key Findings
             </p>
-            <ol className="mt-3 space-y-3.5">
+            <ol className="mt-3 grid gap-3.5 md:grid-cols-2">
               {topic.reality.keyFacts.map((fact, idx) => {
                 const citationNum = citationIndexById[fact.citationId];
                 return (

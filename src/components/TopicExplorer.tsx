@@ -3,6 +3,7 @@
 import { ArrowRight, Eye, EyeOff, Search, ShieldAlert, X } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { DocumentaryMedia } from "@/components/DocumentaryMedia";
 import { CATEGORY_STYLES } from "@/lib/format";
 import { CATEGORY_META, type Category, type Topic } from "@/schema";
 
@@ -190,6 +191,10 @@ export function TopicExplorer({ topics }: TopicExplorerProps) {
             const style = CATEGORY_STYLES[topic.category];
             const leadMetric = topic.metrics[0];
 
+            const cardMedia = isRevealed
+              ? topic.reality.media
+              : topic.surface.media;
+
             return (
               <article
                 key={topic.slug}
@@ -199,7 +204,21 @@ export function TopicExplorer({ topics }: TopicExplorerProps) {
                     : "border-surface-border bg-surface-card text-surface-ink hover:border-surface-ink/35 hover:shadow-sm"
                 }`}
               >
-                <div className="space-y-4 p-5">
+                <div>
+                  {cardMedia && (
+                    <DocumentaryMedia
+                      media={cardMedia}
+                      theme={isRevealed ? "reality" : "surface"}
+                      variant="card"
+                      blurByDefault={
+                        isRevealed &&
+                        (cardMedia.isGraphic ||
+                          topic.contentWarning.blurMediaByDefault)
+                      }
+                    />
+                  )}
+
+                  <div className="space-y-4 p-5">
                   <div className="flex items-center justify-between gap-2">
                     <span
                       className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-medium ${
@@ -301,6 +320,7 @@ export function TopicExplorer({ topics }: TopicExplorerProps) {
                       </h3>
                     </div>
                   )}
+                  </div>
                 </div>
 
                 <div
